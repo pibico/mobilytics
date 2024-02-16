@@ -188,3 +188,21 @@ user_data_fields = [
 #	"mobilytics.auth.validate"
 # ]
 
+fixtures = [
+  "Property Setter",
+  {
+    "dt": "Custom Field",
+    "filters": {"fieldname": ["like", "gm_%"]}
+  },
+  "Project",
+  "GM Region",
+  "GM Province",
+  "GM Maintenance Type",
+  "GM Preventive Maintenance" ,
+  "GM Asset Family",
+  "GM System",
+  "GM Asset Class",
+  "GM Asset Range",
+  "GM Activity Type",
+  "GM Data Type"
+]

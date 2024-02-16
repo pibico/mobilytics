@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{asset_class}-{standard}-{###}",
+ "creation": "2024-01-02 17:10:25.930587",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "asset_class",
+  "standard",
+  "cb_01",
+  "system",
+  "equipment",
+  "serial",
+  "customer",
+  "section_break_9s4es",
+  "plan_item"
+ ],
+ "fields": [
+  {
+   "fieldname": "asset_class",
+   "fieldtype": "Link",
+   "label": "Asset Class",
+   "options": "GM Asset Class",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "standard",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Standard"
+  },
+  {
+   "depends_on": "eval:!doc.standard;",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "section_break_9s4es",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "plan_item",
+   "fieldtype": "Table",
+   "label": "Plan Item",
+   "options": "GM Plan Item"
+  },
+  {
+   "fetch_from": "asset_class.serial",
+   "fieldname": "serial",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "serial",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "asset_class.system",
+   "fieldname": "system",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "System",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "asset_class.equipment",
+   "fieldname": "equipment",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Equipment",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-23 17:35:58.400802",
+ "modified_by": "Administrator",
+ "module": "GMAO Settings",
+ "name": "GM Asset Range",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO User",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

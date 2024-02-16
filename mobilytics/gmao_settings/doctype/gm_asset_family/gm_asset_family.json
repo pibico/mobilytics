@@ -1,0 +1,132 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{standard}-{title}",
+ "creation": "2024-01-01 21:41:37.464956",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "description",
+  "identifier",
+  "cb_01",
+  "standard",
+  "date",
+  "bulletin",
+  "sb_01",
+  "datasheet",
+  "sb_02",
+  "readings"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "identifier",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Identifier"
+  },
+  {
+   "fieldname": "cb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "standard",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Standard",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date"
+  },
+  {
+   "fieldname": "bulletin",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Official Bulletin"
+  },
+  {
+   "fieldname": "sb_01",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "datasheet",
+   "fieldtype": "Table",
+   "label": "Data Sheet",
+   "options": "GM Data Item"
+  },
+  {
+   "fieldname": "sb_02",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "readings",
+   "fieldtype": "Table",
+   "label": "Readings",
+   "options": "GM Reading Item"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 21:52:41.189506",
+ "modified_by": "Administrator",
+ "module": "GMAO Settings",
+ "name": "GM Asset Family",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO User",
+   "share": 1
+  }
+ ],
+ "search_fields": "standard,title,description",
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

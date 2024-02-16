@@ -1,0 +1,303 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:work_order_number",
+ "creation": "2024-02-16 11:04:54.485890",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_order_number",
+  "work_description",
+  "work_status",
+  "work_priority",
+  "cb_details",
+  "intervention",
+  "start_intervention",
+  "end_intervention",
+  "maintenance_type",
+  "abbreviation",
+  "responsible",
+  "resource_name",
+  "sb_project",
+  "project",
+  "project_code",
+  "project_name",
+  "cb_01",
+  "customer",
+  "adress",
+  "sb_00",
+  "html_customer",
+  "customer_signature",
+  "cb_00",
+  "html_company",
+  "company_signature",
+  "complete",
+  "sb_01",
+  "worktime",
+  "workers_assigned",
+  "sb_mat",
+  "material_item",
+  "sb_02",
+  "assets_to_review",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project.project_name",
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Project Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project.customer",
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Customer",
+   "read_only": 1
+  },
+  {
+   "fieldname": "intervention",
+   "fieldtype": "Link",
+   "label": "Intervention",
+   "options": "GM Intervention"
+  },
+  {
+   "fieldname": "html_customer",
+   "fieldtype": "HTML",
+   "options": "<p>Firma Cliente</p>"
+  },
+  {
+   "fieldname": "customer_signature",
+   "fieldtype": "Signature",
+   "label": "Customer Signature"
+  },
+  {
+   "fieldname": "cb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "intervention.start_intervention",
+   "fieldname": "start_intervention",
+   "fieldtype": "Datetime",
+   "label": "Intervention Start"
+  },
+  {
+   "fieldname": "end_intervention",
+   "fieldtype": "Datetime",
+   "label": "Intervention End"
+  },
+  {
+   "fieldname": "maintenance_type",
+   "fieldtype": "Link",
+   "label": "Maintenance Type",
+   "options": "GM Maintenance Type"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "GM Work Order",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "worktime",
+   "fieldtype": "Duration",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "html_company",
+   "fieldtype": "HTML",
+   "options": "<p>Firma I-Lanza</p>"
+  },
+  {
+   "fieldname": "company_signature",
+   "fieldtype": "Signature",
+   "label": "Company Signature"
+  },
+  {
+   "default": "0",
+   "fieldname": "complete",
+   "fieldtype": "Check",
+   "label": "Completed"
+  },
+  {
+   "fieldname": "sb_01",
+   "fieldtype": "Section Break",
+   "label": "Manpower"
+  },
+  {
+   "fieldname": "workers_assigned",
+   "fieldtype": "Table",
+   "label": "Workers Assignment",
+   "options": "GM Worker Item"
+  },
+  {
+   "fieldname": "sb_02",
+   "fieldtype": "Section Break",
+   "label": "Assets"
+  },
+  {
+   "fieldname": "assets_to_review",
+   "fieldtype": "Table",
+   "label": "Assets Intervention",
+   "options": "GM Inspection Item"
+  },
+  {
+   "fetch_from": "maintenance_type.abbreviation",
+   "fieldname": "abbreviation",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Abbreviation"
+  },
+  {
+   "fieldname": "work_order_number",
+   "fieldtype": "Data",
+   "label": "Work Order Number",
+   "unique": 1
+  },
+  {
+   "fieldname": "sb_00",
+   "fieldtype": "Section Break",
+   "label": "Signatures"
+  },
+  {
+   "fieldname": "cb_00",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_description",
+   "fieldtype": "Small Text",
+   "label": "Work Description"
+  },
+  {
+   "fieldname": "work_priority",
+   "fieldtype": "Select",
+   "label": "Work Priority",
+   "options": "\nHigh\nMedium\nLow"
+  },
+  {
+   "fieldname": "work_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Work Status",
+   "options": "\nOpen\nCancelled\nAssigned\nIn Progress\nNot Billable\nFinished"
+  },
+  {
+   "fieldname": "cb_details",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sb_project",
+   "fieldtype": "Section Break",
+   "label": "Project Details"
+  },
+  {
+   "fetch_from": "project.gm_address",
+   "fieldname": "adress",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Address",
+   "options": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "responsible",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Responsible",
+   "options": "GM Worker"
+  },
+  {
+   "fetch_from": "responsible.resource_name",
+   "fieldname": "resource_name",
+   "fieldtype": "Data",
+   "label": "Resource Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project.gm_project_code",
+   "fieldname": "project_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Project Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_mat",
+   "fieldtype": "Section Break",
+   "label": "Materials"
+  },
+  {
+   "fieldname": "material_item",
+   "fieldtype": "Table",
+   "label": "Material Details",
+   "options": "GM Material Item"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-02-16 16:28:03.315641",
+ "modified_by": "Administrator",
+ "module": "Mobilytics AIoT",
+ "name": "GM Work Order",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

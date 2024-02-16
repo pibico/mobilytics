@@ -1,0 +1,86 @@
+[
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:02:07.320741",
+  "name": "N\u00famero de serie",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "N\u00famero de serie",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:02:00.220259",
+  "name": "Refrigerante",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "Refrigerante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:01:44.838298",
+  "name": "Modelo",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "Modelo",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:01:39.152991",
+  "name": "Fabricante",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "Fabricante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:00:05.442665",
+  "name": "Lugar de Instalaci\u00f3n",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "Lugar de Instalaci\u00f3n",
+  "uom": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:22:53.681237",
+  "name": "Fecha de Fabricaci\u00f3n",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "Fecha de Fabricaci\u00f3n",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 10:23:23.623339",
+  "name": "Capacidad de Deshumidificaci\u00f3n",
+  "parent": null,
+  "parentfield": null,
+  "parenttype": null,
+  "title": "Capacidad de Deshumidificaci\u00f3n",
+  "uom": "l/h"
+ }
+]

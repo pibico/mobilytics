@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-01-02 17:16:18.401528",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "schedule",
+  "activity",
+  "cb_01",
+  "mandatory",
+  "def_value",
+  "min_value",
+  "max_value",
+  "cb_02",
+  "response",
+  "options",
+  "remarks",
+  "scheduled_time"
+ ],
+ "fields": [
+  {
+   "fieldname": "schedule",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Schedule",
+   "options": "GM Preventive Maintenance"
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Text",
+   "label": "Activity"
+  },
+  {
+   "fieldname": "cb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "mandatory",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Mandatory"
+  },
+  {
+   "fieldname": "def_value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Default Value"
+  },
+  {
+   "fieldname": "min_value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Min Value"
+  },
+  {
+   "fieldname": "max_value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Max Value"
+  },
+  {
+   "fieldname": "cb_02",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "response",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Response",
+   "options": "\nCheck\nText\nInt\nFloat\nData\nSelect\nRead Only"
+  },
+  {
+   "fieldname": "scheduled_time",
+   "fieldtype": "Int",
+   "label": "Scheduled Time (min)"
+  },
+  {
+   "fieldname": "options",
+   "fieldtype": "Data",
+   "label": "Options"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-01-09 17:31:47.690086",
+ "modified_by": "Administrator",
+ "module": "GMAO Settings",
+ "name": "GM Plan Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

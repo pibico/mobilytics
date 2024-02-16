@@ -1,0 +1,71 @@
+GMAO Settings,Ajustes GMAO
+GM Settings,Ajustes GMAO
+GM Maintenance Type,Tipo de Mantenimiento
+GM Preventive Maintenance,Tipo de Preventivo
+GM Region,Región/Comunidad
+GM Province,Provincia
+Serial,N.Serie
+Prefix,Prefijo Contador
+Digits,Dígitos Contador
+Prefix Counter,Siguiente Contador
+GM Asset Family,Familia Activos
+Data Sheet,Ficha Técnica
+GM Asset,Activo
+GM Asset Class,Clase de Activo
+Asset Class,Clase de Activo
+Series Prefix,Prefijo Contador
+Contact,Contacto
+User Permission,Permiso de Usuario
+Access Log,Registro de Acceso
+Activity Log,Registro de Actividad
+Route History,Histórico de Rutas
+Integrations,Integraciones
+Settings,Ajustes
+Logs,Registros
+Activity,Actividad
+ID Asset Class,Identificador Clase Activo
+Asset Class Description,Descripción Clase Activo
+ID Asset,Identificador Activo
+Asset Description,Descripción Activo
+Project,Obra
+Project Name,Descripción Obra
+Project Type,Tipo de Obra
+Projects,Obras
+Project Code,Código Obra
+GM Schedule,Revisión de Mantenimiento
+Schedule,Revisión de Mantenimiento
+Maintenance Type,Tipo de Mantenimiento
+GM Type,Tipo de Mantenimiento
+Asset Family,Familia de Activo
+Rule,Norma
+Official Bulletin,Boletin Oficial
+Data Fields,Ficha Técnica
+GM Plan Fields,Actividades de Revisión
+Plan Fields,Actividades de Revisión
+GM Asset Group,Grupo de Activos
+Asset Group,Grupo de Activos
+GM Activity Sheet,Plantilla de Revisión
+Activity Sheet,Plantilla de Revisión
+Activity,Trabajo
+Identifier,ID
+Time,Tiempo
+Time in minutes,Duración en minutos
+GM Intervention,Intervención
+Maintentance Calendar,Calendario de Mantenimiento
+GM Work Order,Parte de Trabajo
+GM Inspection Log,Registro de Revisión
+Inspection Log,Registro de Mantenimiento
+Create Inspection Logs,Crear Registros de Mantenimiento
+Works,Trabajos
+Workers,Operarios
+GM Company,Empresa
+Company,Empresa
+GM Asset Range,Gama de Mantenimiento
+GM System,Sistema
+System,Sistema
+Plan Item,Actividades de Revisión
+Scheduled Time,Tiempo Planificado
+Maintenance,Mantenimiento
+Site,Obra
+Intervention,Calendario de Intervenciones
+GM Data Type,Tipo de Dato

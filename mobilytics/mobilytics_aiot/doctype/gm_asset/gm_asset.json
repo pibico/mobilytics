@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{id_asset}-{asset_desc}",
+ "creation": "2024-02-14 10:41:38.954502",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "id_asset_class",
+  "asset_family",
+  "project",
+  "project_name",
+  "address",
+  "address_html",
+  "cb_01",
+  "preffix",
+  "id_asset",
+  "asset_desc",
+  "disabled",
+  "sb_01",
+  "data_sheet"
+ ],
+ "fields": [
+  {
+   "fieldname": "id_asset_class",
+   "fieldtype": "Link",
+   "label": "ID Asset Class",
+   "options": "GM Asset Class",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "id_asset_class.asset_family",
+   "fieldname": "asset_family",
+   "fieldtype": "Data",
+   "label": "Asset Family",
+   "read_only": 1
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "project.project_name",
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Project Name",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "fieldname": "cb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "id_asset_class.serial",
+   "fieldname": "preffix",
+   "fieldtype": "Data",
+   "label": "Preffix",
+   "read_only": 1
+  },
+  {
+   "fieldname": "id_asset",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "ID Asset",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "asset_desc",
+   "fieldtype": "Data",
+   "label": "Asset Description"
+  },
+  {
+   "fieldname": "sb_01",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "data_sheet",
+   "fieldtype": "Table",
+   "label": "Data Sheet",
+   "options": "GM Datasheet Item"
+  },
+  {
+   "fetch_from": "project.gm_address",
+   "fieldname": "address",
+   "fieldtype": "Link",
+   "label": "Address",
+   "options": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_html",
+   "fieldtype": "HTML",
+   "label": "Address HTML",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-02-14 16:42:03.969104",
+ "modified_by": "Administrator",
+ "module": "Mobilytics AIoT",
+ "name": "GM Asset",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO User",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

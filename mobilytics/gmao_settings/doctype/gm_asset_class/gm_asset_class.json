@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:title",
+ "creation": "2024-01-01 20:49:20.887572",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "asset_family",
+  "system",
+  "equipment",
+  "serial",
+  "title",
+  "disable",
+  "xb_01",
+  "prefix",
+  "digits",
+  "prefix_counter"
+ ],
+ "fields": [
+  {
+   "fieldname": "serial",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Serial",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "xb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "prefix",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Prefix"
+  },
+  {
+   "fieldname": "digits",
+   "fieldtype": "Int",
+   "label": "Digits"
+  },
+  {
+   "fieldname": "prefix_counter",
+   "fieldtype": "Int",
+   "label": "Prefix Counter"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "asset_family",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Asset Family",
+   "options": "GM Asset Family"
+  },
+  {
+   "fieldname": "system",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "System",
+   "options": "GM System"
+  },
+  {
+   "fieldname": "equipment",
+   "fieldtype": "Data",
+   "label": "Equipment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-23 17:28:01.684517",
+ "modified_by": "Administrator",
+ "module": "GMAO Settings",
+ "name": "GM Asset Class",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "GMAO User",
+   "share": 1
+  }
+ ],
+ "search_fields": "serial,title",
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

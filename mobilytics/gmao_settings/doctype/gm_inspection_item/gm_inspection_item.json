@@ -1,0 +1,49 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-02-16 11:41:02.930422",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "asset",
+  "inspection_log",
+  "maintenance_schedule"
+ ],
+ "fields": [
+  {
+   "fieldname": "asset",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Asset",
+   "options": "GM Asset",
+   "reqd": 1
+  },
+  {
+   "fieldname": "inspection_log",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Inspection Log",
+   "options": "GM Inspection Log"
+  },
+  {
+   "fetch_from": "inspection_log.schedule",
+   "fieldname": "maintenance_schedule",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Maintenance Schedule",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-02-16 11:42:36.047546",
+ "modified_by": "Administrator",
+ "module": "GMAO Settings",
+ "name": "GM Inspection Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

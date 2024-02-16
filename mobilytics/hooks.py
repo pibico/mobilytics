@@ -203,6 +203,6 @@ fixtures = [
   "GM System",
   "GM Asset Class",
   "GM Asset Range",
-  "GM Activity Type",
-  "GM Data Type"
+  #"GM Data Type",
+  "GM Activity Type"
 ]

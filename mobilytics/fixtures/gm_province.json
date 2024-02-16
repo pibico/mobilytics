@@ -5,9 +5,6 @@
   "id_code": "2",
   "modified": "2024-01-01 20:32:31.688238",
   "name": "Albacete",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Castilla-La Mancha",
   "title": "Albacete"
  },
@@ -17,9 +14,6 @@
   "id_code": "3",
   "modified": "2024-01-01 20:32:31.708779",
   "name": "Alicante/Alacant",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Comunidad Valenciana",
   "title": "Alicante/Alacant"
  },
@@ -28,24 +22,18 @@
   "doctype": "GM Province",
   "id_code": "4",
   "modified": "2024-01-01 20:32:31.716668",
-  "name": "Almer\u00eda",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
-  "title": "Almer\u00eda"
+  "name": "Almería",
+  "region": "Andalucía",
+  "title": "Almería"
  },
  {
   "docstatus": 0,
   "doctype": "GM Province",
   "id_code": "1",
   "modified": "2024-01-01 20:32:31.724409",
-  "name": "Araba/\u00c1lava",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Pa\u00eds Vasco",
-  "title": "Araba/\u00c1lava"
+  "name": "Araba/Álava",
+  "region": "País Vasco",
+  "title": "Araba/Álava"
  },
  {
   "docstatus": 0,
@@ -53,9 +41,6 @@
   "id_code": "33",
   "modified": "2024-01-01 20:32:31.731562",
   "name": "Asturias",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Principado de Asturias",
   "title": "Asturias"
  },
@@ -64,12 +49,9 @@
   "doctype": "GM Province",
   "id_code": "5",
   "modified": "2024-01-01 20:32:31.739066",
-  "name": "\u00c1vila",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
-  "title": "\u00c1vila"
+  "name": "Ávila",
+  "region": "Castilla y León",
+  "title": "Ávila"
  },
  {
   "docstatus": 0,
@@ -77,9 +59,6 @@
   "id_code": "6",
   "modified": "2024-01-01 20:32:31.748157",
   "name": "Badajoz",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Extremadura",
   "title": "Badajoz"
  },
@@ -89,9 +68,6 @@
   "id_code": "7",
   "modified": "2024-01-01 20:32:31.765392",
   "name": "Balears, Illes",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Islas Baleares",
   "title": "Balears, Illes"
  },
@@ -101,10 +77,7 @@
   "id_code": "8",
   "modified": "2024-01-01 20:32:31.779164",
   "name": "Barcelona",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Catalu\u00f1a",
+  "region": "Cataluña",
   "title": "Barcelona"
  },
  {
@@ -113,10 +86,7 @@
   "id_code": "48",
   "modified": "2024-01-01 20:32:31.788028",
   "name": "Bizkaia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Pa\u00eds Vasco",
+  "region": "País Vasco",
   "title": "Bizkaia"
  },
  {
@@ -125,10 +95,7 @@
   "id_code": "9",
   "modified": "2024-01-01 20:32:31.795003",
   "name": "Burgos",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Burgos"
  },
  {
@@ -136,24 +103,18 @@
   "doctype": "GM Province",
   "id_code": "10",
   "modified": "2024-01-01 20:32:31.802033",
-  "name": "C\u00e1ceres",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
+  "name": "Cáceres",
   "region": "Extremadura",
-  "title": "C\u00e1ceres"
+  "title": "Cáceres"
  },
  {
   "docstatus": 0,
   "doctype": "GM Province",
   "id_code": "11",
   "modified": "2024-01-01 20:32:31.809097",
-  "name": "C\u00e1diz",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
-  "title": "C\u00e1diz"
+  "name": "Cádiz",
+  "region": "Andalucía",
+  "title": "Cádiz"
  },
  {
   "docstatus": 0,
@@ -161,9 +122,6 @@
   "id_code": "39",
   "modified": "2024-01-01 20:32:31.816305",
   "name": "Cantabria",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Cantabria",
   "title": "Cantabria"
  },
@@ -172,12 +130,9 @@
   "doctype": "GM Province",
   "id_code": "12",
   "modified": "2024-01-01 20:32:31.853329",
-  "name": "Castell\u00f3n/Castell\u00f3",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
+  "name": "Castellón/Castelló",
   "region": "Comunidad Valenciana",
-  "title": "Castell\u00f3n/Castell\u00f3"
+  "title": "Castellón/Castelló"
  },
  {
   "docstatus": 0,
@@ -185,9 +140,6 @@
   "id_code": "51",
   "modified": "2024-01-01 20:32:31.861295",
   "name": "Ceuta",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Ceuta",
   "title": "Ceuta"
  },
@@ -197,9 +149,6 @@
   "id_code": "13",
   "modified": "2024-01-01 20:32:31.869362",
   "name": "Ciudad Real",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Castilla-La Mancha",
   "title": "Ciudad Real"
  },
@@ -208,24 +157,18 @@
   "doctype": "GM Province",
   "id_code": "14",
   "modified": "2024-01-01 20:32:31.878435",
-  "name": "C\u00f3rdoba",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
-  "title": "C\u00f3rdoba"
+  "name": "Córdoba",
+  "region": "Andalucía",
+  "title": "Córdoba"
  },
  {
   "docstatus": 0,
   "doctype": "GM Province",
   "id_code": "15",
   "modified": "2024-01-01 20:32:31.890314",
-  "name": "Coru\u00f1a, A",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
+  "name": "Coruña, A",
   "region": "Galicia",
-  "title": "Coru\u00f1a, A"
+  "title": "Coruña, A"
  },
  {
   "docstatus": 0,
@@ -233,9 +176,6 @@
   "id_code": "16",
   "modified": "2024-01-01 20:32:31.899523",
   "name": "Cuenca",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Castilla-La Mancha",
   "title": "Cuenca"
  },
@@ -245,10 +185,7 @@
   "id_code": "20",
   "modified": "2024-01-01 20:32:31.908422",
   "name": "Gipuzkoa",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Pa\u00eds Vasco",
+  "region": "País Vasco",
   "title": "Gipuzkoa"
  },
  {
@@ -257,10 +194,7 @@
   "id_code": "17",
   "modified": "2024-01-01 20:32:31.923688",
   "name": "Girona",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Catalu\u00f1a",
+  "region": "Cataluña",
   "title": "Girona"
  },
  {
@@ -269,10 +203,7 @@
   "id_code": "18",
   "modified": "2024-01-01 20:32:31.933545",
   "name": "Granada",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
+  "region": "Andalucía",
   "title": "Granada"
  },
  {
@@ -281,9 +212,6 @@
   "id_code": "19",
   "modified": "2024-01-01 20:32:31.942956",
   "name": "Guadalajara",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Castilla-La Mancha",
   "title": "Guadalajara"
  },
@@ -293,10 +221,7 @@
   "id_code": "21",
   "modified": "2024-01-01 20:32:31.950059",
   "name": "Huelva",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
+  "region": "Andalucía",
   "title": "Huelva"
  },
  {
@@ -305,10 +230,7 @@
   "id_code": "22",
   "modified": "2024-01-01 20:32:31.958001",
   "name": "Huesca",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Arag\u00f3n",
+  "region": "Aragón",
   "title": "Huesca"
  },
  {
@@ -316,24 +238,18 @@
   "doctype": "GM Province",
   "id_code": "23",
   "modified": "2024-01-01 20:32:31.969714",
-  "name": "Ja\u00e9n",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
-  "title": "Ja\u00e9n"
+  "name": "Jaén",
+  "region": "Andalucía",
+  "title": "Jaén"
  },
  {
   "docstatus": 0,
   "doctype": "GM Province",
   "id_code": "24",
   "modified": "2024-01-01 20:32:31.978304",
-  "name": "Le\u00f3n",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
-  "title": "Le\u00f3n"
+  "name": "León",
+  "region": "Castilla y León",
+  "title": "León"
  },
  {
   "docstatus": 0,
@@ -341,10 +257,7 @@
   "id_code": "25",
   "modified": "2024-01-01 20:32:31.986774",
   "name": "Lleida",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Catalu\u00f1a",
+  "region": "Cataluña",
   "title": "Lleida"
  },
  {
@@ -353,9 +266,6 @@
   "id_code": "27",
   "modified": "2024-01-01 20:32:31.995217",
   "name": "Lugo",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Galicia",
   "title": "Lugo"
  },
@@ -365,9 +275,6 @@
   "id_code": "28",
   "modified": "2024-01-01 20:32:32.002741",
   "name": "Madrid",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Comunidad de Madrid",
   "title": "Madrid"
  },
@@ -376,12 +283,9 @@
   "doctype": "GM Province",
   "id_code": "29",
   "modified": "2024-01-01 20:32:32.010520",
-  "name": "M\u00e1laga",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
-  "title": "M\u00e1laga"
+  "name": "Málaga",
+  "region": "Andalucía",
+  "title": "Málaga"
  },
  {
   "docstatus": 0,
@@ -389,9 +293,6 @@
   "id_code": "52",
   "modified": "2024-01-01 20:32:32.018409",
   "name": "Melilla",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Melilla",
   "title": "Melilla"
  },
@@ -401,10 +302,7 @@
   "id_code": "30",
   "modified": "2024-01-01 20:32:32.026163",
   "name": "Murcia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Regi\u00f3n de Murcia",
+  "region": "Región de Murcia",
   "title": "Murcia"
  },
  {
@@ -413,9 +311,6 @@
   "id_code": "31",
   "modified": "2024-01-01 20:32:32.033594",
   "name": "Navarra",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Comunidad Foral de Navarra",
   "title": "Navarra"
  },
@@ -425,9 +320,6 @@
   "id_code": "32",
   "modified": "2024-01-01 20:32:32.041328",
   "name": "Ourense",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Galicia",
   "title": "Ourense"
  },
@@ -437,10 +329,7 @@
   "id_code": "34",
   "modified": "2024-01-01 20:32:32.048802",
   "name": "Palencia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Palencia"
  },
  {
@@ -449,9 +338,6 @@
   "id_code": "35",
   "modified": "2024-01-01 20:32:32.058136",
   "name": "Palmas, Las",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Canarias",
   "title": "Palmas, Las"
  },
@@ -461,9 +347,6 @@
   "id_code": "36",
   "modified": "2024-01-01 20:32:32.066375",
   "name": "Pontevedra",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Galicia",
   "title": "Pontevedra"
  },
@@ -473,9 +356,6 @@
   "id_code": "26",
   "modified": "2024-01-01 20:32:32.073604",
   "name": "Rioja, La",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "La Rioja",
   "title": "Rioja, La"
  },
@@ -485,10 +365,7 @@
   "id_code": "37",
   "modified": "2024-01-01 20:32:32.081303",
   "name": "Salamanca",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Salamanca"
  },
  {
@@ -497,9 +374,6 @@
   "id_code": "38",
   "modified": "2024-01-01 20:32:32.090038",
   "name": "Santa Cruz de Tenerife",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Canarias",
   "title": "Santa Cruz de Tenerife"
  },
@@ -509,10 +383,7 @@
   "id_code": "40",
   "modified": "2024-01-01 20:32:32.107102",
   "name": "Segovia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Segovia"
  },
  {
@@ -521,10 +392,7 @@
   "id_code": "41",
   "modified": "2024-01-01 20:32:32.118868",
   "name": "Sevilla",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Andaluc\u00eda",
+  "region": "Andalucía",
   "title": "Sevilla"
  },
  {
@@ -533,10 +401,7 @@
   "id_code": "42",
   "modified": "2024-01-01 20:32:32.127472",
   "name": "Soria",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Soria"
  },
  {
@@ -545,10 +410,7 @@
   "id_code": "43",
   "modified": "2024-01-01 20:32:32.136136",
   "name": "Tarragona",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Catalu\u00f1a",
+  "region": "Cataluña",
   "title": "Tarragona"
  },
  {
@@ -557,10 +419,7 @@
   "id_code": "44",
   "modified": "2024-01-01 20:32:32.143909",
   "name": "Teruel",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Arag\u00f3n",
+  "region": "Aragón",
   "title": "Teruel"
  },
  {
@@ -569,9 +428,6 @@
   "id_code": "45",
   "modified": "2024-01-01 20:32:32.151247",
   "name": "Toledo",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "region": "Castilla-La Mancha",
   "title": "Toledo"
  },
@@ -580,12 +436,9 @@
   "doctype": "GM Province",
   "id_code": "46",
   "modified": "2024-01-01 20:32:32.158584",
-  "name": "Valencia/Val\u00e8ncia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
+  "name": "Valencia/València",
   "region": "Comunidad Valenciana",
-  "title": "Valencia/Val\u00e8ncia"
+  "title": "Valencia/València"
  },
  {
   "docstatus": 0,
@@ -593,10 +446,7 @@
   "id_code": "47",
   "modified": "2024-01-01 20:32:32.166180",
   "name": "Valladolid",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Valladolid"
  },
  {
@@ -605,10 +455,7 @@
   "id_code": "49",
   "modified": "2024-01-01 20:32:32.174403",
   "name": "Zamora",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Castilla y Le\u00f3n",
+  "region": "Castilla y León",
   "title": "Zamora"
  },
  {
@@ -617,10 +464,7 @@
   "id_code": "50",
   "modified": "2024-01-01 20:32:32.182533",
   "name": "Zaragoza",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "region": "Arag\u00f3n",
+  "region": "Aragón",
   "title": "Zaragoza"
  }
 ]

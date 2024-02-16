@@ -6,9 +6,6 @@
   "doctype": "GM Maintenance Type",
   "modified": "2024-01-01 19:38:09.961135",
   "name": "Preventivo",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Preventivo"
  },
  {
@@ -18,9 +15,6 @@
   "doctype": "GM Maintenance Type",
   "modified": "2024-01-01 19:45:32.508860",
   "name": "Presupuesto Cerrado",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Presupuesto Cerrado"
  },
  {
@@ -30,9 +24,6 @@
   "doctype": "GM Maintenance Type",
   "modified": "2024-02-16 12:01:08.238064",
   "name": "Parte Diario",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Parte Diario"
  },
  {
@@ -42,9 +33,6 @@
   "doctype": "GM Maintenance Type",
   "modified": "2024-01-01 19:45:48.101974",
   "name": "Correctivo",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Correctivo"
  }
 ]

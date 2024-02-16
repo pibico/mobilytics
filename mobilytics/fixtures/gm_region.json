@@ -1,15 +1,12 @@
 [
  {
   "country": "Spain",
-  "description": "Comunidad Aut\u00f3noma Andaluza",
+  "description": "Comunidad Autónoma Andaluza",
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:36.962999",
-  "name": "Andaluc\u00eda",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Andaluc\u00eda"
+  "name": "Andalucía",
+  "title": "Andalucía"
  },
  {
   "country": "Spain",
@@ -17,11 +14,8 @@
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:36.985386",
-  "name": "Arag\u00f3n",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Arag\u00f3n"
+  "name": "Aragón",
+  "title": "Aragón"
  },
  {
   "country": "Spain",
@@ -30,9 +24,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:36.992318",
   "name": "Principado de Asturias",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Principado de Asturias"
  },
  {
@@ -42,9 +33,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:36.999053",
   "name": "Islas Baleares",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Islas Baleares"
  },
  {
@@ -53,11 +41,8 @@
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.006613",
-  "name": "Pa\u00eds Vasco",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Pa\u00eds Vasco"
+  "name": "País Vasco",
+  "title": "País Vasco"
  },
  {
   "country": "Spain",
@@ -66,9 +51,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.013562",
   "name": "Canarias",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Canarias"
  },
  {
@@ -78,9 +60,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.019966",
   "name": "Cantabria",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Cantabria"
  },
  {
@@ -90,9 +69,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.026540",
   "name": "Castilla-La Mancha",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Castilla-La Mancha"
  },
  {
@@ -101,11 +77,8 @@
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.033587",
-  "name": "Castilla y Le\u00f3n",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Castilla y Le\u00f3n"
+  "name": "Castilla y León",
+  "title": "Castilla y León"
  },
  {
   "country": "Spain",
@@ -113,11 +86,8 @@
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.040187",
-  "name": "Catalu\u00f1a",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Catalu\u00f1a"
+  "name": "Cataluña",
+  "title": "Cataluña"
  },
  {
   "country": "Spain",
@@ -126,9 +96,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.046800",
   "name": "Extremadura",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Extremadura"
  },
  {
@@ -138,9 +105,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.053731",
   "name": "Galicia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Galicia"
  },
  {
@@ -150,9 +114,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.062199",
   "name": "La Rioja",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "La Rioja"
  },
  {
@@ -162,9 +123,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.077502",
   "name": "Comunidad de Madrid",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Comunidad de Madrid"
  },
  {
@@ -173,11 +131,8 @@
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.088873",
-  "name": "Regi\u00f3n de Murcia",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Regi\u00f3n de Murcia"
+  "name": "Región de Murcia",
+  "title": "Región de Murcia"
  },
  {
   "country": "Spain",
@@ -186,9 +141,6 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.098305",
   "name": "Comunidad Foral de Navarra",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Comunidad Foral de Navarra"
  },
  {
@@ -198,33 +150,24 @@
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.109058",
   "name": "Comunidad Valenciana",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Comunidad Valenciana"
  },
  {
   "country": "Spain",
-  "description": "Ciudad Aut\u00f3noma de Ceuta",
+  "description": "Ciudad Autónoma de Ceuta",
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.117953",
   "name": "Ceuta",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Ceuta"
  },
  {
   "country": "Spain",
-  "description": "Ciudad Aut\u00f3noma de Melilla",
+  "description": "Ciudad Autónoma de Melilla",
   "docstatus": 0,
   "doctype": "GM Region",
   "modified": "2024-01-01 20:22:37.125185",
   "name": "Melilla",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Melilla"
  }
 ]

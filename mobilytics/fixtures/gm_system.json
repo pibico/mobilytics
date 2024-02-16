@@ -6,10 +6,7 @@
   "doctype": "GM System",
   "modified": "2024-01-02 17:30:52.733718",
   "name": "HVAC",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Sistema de Climatizaci\u00f3n"
+  "title": "Sistema de Climatización"
  },
  {
   "abbreviation": "PCI",
@@ -18,10 +15,7 @@
   "doctype": "GM System",
   "modified": "2024-01-02 17:31:12.698287",
   "name": "PCI",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
-  "title": "Sistema de protecci\u00f3n contraincendios"
+  "title": "Sistema de protección contraincendios"
  },
  {
   "abbreviation": "PTA",
@@ -30,9 +24,6 @@
   "doctype": "GM System",
   "modified": "2024-01-09 16:38:03.408802",
   "name": "PTA",
-  "parent": null,
-  "parentfield": null,
-  "parenttype": null,
   "title": "Tratamiento de Aguas"
  }
 ]

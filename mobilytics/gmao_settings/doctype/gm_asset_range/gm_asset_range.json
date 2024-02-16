@@ -15,6 +15,7 @@
   "equipment",
   "serial",
   "customer",
+  "activities_tab",
   "section_break_9s4es",
   "plan_item"
  ],
@@ -78,14 +79,20 @@
    "in_list_view": 1,
    "label": "Equipment",
    "read_only": 1
+  },
+  {
+   "fieldname": "activities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activities"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-01-23 17:35:58.400802",
+ "modified": "2024-02-16 22:13:22.985909",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Asset Range",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -125,5 +132,6 @@
   }
  ],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

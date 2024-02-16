@@ -15,8 +15,10 @@
   "standard",
   "date",
   "bulletin",
+  "data_sheet_tab",
   "sb_01",
   "datasheet",
+  "readings_tab",
   "sb_02",
   "readings"
  ],
@@ -80,14 +82,25 @@
    "fieldtype": "Table",
    "label": "Readings",
    "options": "GM Reading Item"
+  },
+  {
+   "fieldname": "data_sheet_tab",
+   "fieldtype": "Tab Break",
+   "label": "Data Sheet"
+  },
+  {
+   "fieldname": "readings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Readings"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-01-01 21:52:41.189506",
+ "modified": "2024-02-16 22:07:13.581445",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Asset Family",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -128,5 +141,6 @@
  ],
  "search_fields": "standard,title,description",
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

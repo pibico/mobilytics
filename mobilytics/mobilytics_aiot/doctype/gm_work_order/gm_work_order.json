@@ -20,6 +20,12 @@
   "abbreviation",
   "responsible",
   "resource_name",
+  "sb_00",
+  "customer_signature",
+  "cb_00",
+  "company_signature",
+  "complete",
+  "project_tab",
   "sb_project",
   "project",
   "project_code",
@@ -27,18 +33,14 @@
   "cb_01",
   "customer",
   "adress",
-  "sb_00",
-  "html_customer",
-  "customer_signature",
-  "cb_00",
-  "html_company",
-  "company_signature",
-  "complete",
+  "manpower_tab",
   "sb_01",
   "worktime",
   "workers_assigned",
+  "materials_tab",
   "sb_mat",
   "material_item",
+  "assets_tab",
   "sb_02",
   "assets_to_review",
   "amended_from"
@@ -73,11 +75,6 @@
    "fieldtype": "Link",
    "label": "Intervention",
    "options": "GM Intervention"
-  },
-  {
-   "fieldname": "html_customer",
-   "fieldtype": "HTML",
-   "options": "<p>Firma Cliente</p>"
   },
   {
    "fieldname": "customer_signature",
@@ -118,11 +115,6 @@
    "fieldname": "worktime",
    "fieldtype": "Duration",
    "label": "Duration"
-  },
-  {
-   "fieldname": "html_company",
-   "fieldtype": "HTML",
-   "options": "<p>Firma I-Lanza</p>"
   },
   {
    "fieldname": "company_signature",
@@ -248,15 +240,36 @@
    "fieldtype": "Table",
    "label": "Material Details",
    "options": "GM Material Item"
+  },
+  {
+   "fieldname": "project_tab",
+   "fieldtype": "Tab Break",
+   "label": "Project"
+  },
+  {
+   "fieldname": "manpower_tab",
+   "fieldtype": "Tab Break",
+   "label": "Manpower"
+  },
+  {
+   "fieldname": "materials_tab",
+   "fieldtype": "Tab Break",
+   "label": "Materials"
+  },
+  {
+   "fieldname": "assets_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assets"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-02-16 16:28:03.315641",
+ "modified": "2024-02-16 23:50:03.950545",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {
@@ -299,5 +312,6 @@
   }
  ],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

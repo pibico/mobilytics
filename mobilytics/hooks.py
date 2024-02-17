@@ -14,7 +14,7 @@ app_license = "MIT"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/mobilytics/css/mobilytics.css"
-# app_include_js = "/assets/mobilytics/js/mobilytics.js"
+app_include_js = "/assets/mobilytics/js/mobilytics.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/mobilytics/css/mobilytics.css"
@@ -26,6 +26,15 @@ app_license = "MIT"
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
 # webform_include_css = {"doctype": "public/css/doctype.css"}
+
+brand_html = '<div><img style="max-height: 45px;" src="/assets/mobilytics/images/logo.svg"> Mobilytics <strong style="color: #5bbeb9;">AIoT</strong></div>'
+
+website_context = {
+  "favicon": "/assets/mobilytics/favicon.ico",
+  "splash_image": "/assets/mobilytics/images/logo_large.svg",
+  "app_name": "Mobilytics AIoT",
+  "app_logo": "/assets/mobilytics/images/logo.svg"
+}
 
 # include js in page
 # page_js = {"page" : "public/js/file.js"}
@@ -194,6 +203,14 @@ fixtures = [
     "dt": "Custom Field",
     "filters": {"fieldname": ["like", "gm_%"]}
   },
+  "Custom HTML Block",
+  "UOM",
+  {
+    "dt": "Role",
+    "filters": {
+      "name": ["in", ["GMAO Administrator", "GMAO User"]]
+    }
+  },
   "Project",
   "GM Region",
   "GM Province",
@@ -203,6 +220,6 @@ fixtures = [
   "GM System",
   "GM Asset Class",
   "GM Asset Range",
-  #"GM Data Type",
+  "GM Data Type",
   "GM Activity Type"
 ]

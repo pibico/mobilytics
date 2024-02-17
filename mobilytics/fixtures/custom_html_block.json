@@ -1,0 +1,13 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Custom HTML Block",
+  "html": "<div id=\"cmms-dashboard\" class=\"container-fluid\">\n  <div class=\"row\">\n    <div class=\"col-lg-4 col-md-6 m-0 p-1\">\n      <div class=\"card\">\n        <h3>Dashboard</h3>\n        <ul id=\"dashboard-items\">\n          <!-- Messages or Notifications -->\n          <li class=\"dashboard-item\">\n            <img src=\"/assets/mobilytics/images/icon-messages.svg\" alt=\"Messages\" class=\"dashboard-icon\">\n            <span>Messages or Notifications</span>\n          </li>\n          <!-- Work Orders -->\n          <li class=\"dashboard-item\">\n            <img src=\"/assets/mobilytics/images/icon-work-orders.png\" alt=\"Work Orders\" class=\"dashboard-icon\">\n            <span>Work Orders</span>\n          </li>\n          <!-- Tools -->\n          <li class=\"dashboard-item\">\n            <img src=\"/assets/mobilytics/images/icon-tools.png\" alt=\"Tools\" class=\"dashboard-icon\">\n            <span>Tools</span>\n          </li>\n          <!-- Settings -->\n          <li class=\"dashboard-item\">\n            <img src=\"/assets/mobilytics/images/icon-settings.png\" alt=\"Settings\" class=\"dashboard-icon\">\n            <span>Settings</span>\n          </li>\n        </ul>\n      </div>\n    </div>\n  </div>\n</div>",
+  "modified": "2024-02-17 09:12:56.385440",
+  "name": "GM Start",
+  "private": 0,
+  "roles": [],
+  "script": "root_element.querySelectorAll('.dashboard-item').forEach(item => {\n  item.addEventListener('click', function() {\n    console.log(`You clicked on ${this.querySelector('span').textContent}`);\n  });\n});",
+  "style": "#cmms-dashboard {\n  font-family: Arial, sans-serif;\n}\n#dashboard-items {\n  list-style: none;\n  padding: 0;\n}\n.card {\n  height: 600px;\n  padding: 3px 6px;\n  margin: 0;\n  border: 1px solid black;\n  border-radius: 9px;\n}\n.dashboard-item {\n  display: flex;\n  align-items: center;\n  margin-bottom: 10px;\n}\n.dashboard-icon {\n  width: 30px;\n  height: 30px;\n  margin-right: 9px;\n}\n.dashboard-item:hover {\n  background-color: #f0f0f0;\n  cursor: pointer;\n}"
+ }
+]

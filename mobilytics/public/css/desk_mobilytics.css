@@ -118,10 +118,11 @@ input[type=checkbox]:checked:before {
   background: transparent;
 }
 .page-head .page-head-content {
-  height: 36px;
+  display: none;
+  /*height: 36px;
   padding: 0;
   padding-bottom: 3px;
-  padding-top: 3px;
+  padding-top: 3px;*/
 }
 [data-page-route="Workspaces"] .codex-editor .codex-editor__redactor .ce-block .ce-block__content {
   padding-top: 0;

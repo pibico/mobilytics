@@ -27,7 +27,7 @@ app_include_js = "/assets/mobilytics/js/mobilytics.js"
 # webform_include_js = {"doctype": "public/js/doctype.js"}
 # webform_include_css = {"doctype": "public/css/doctype.css"}
 
-brand_html = '<div><img style="max-height: 45px;" src="/assets/mobilytics/images/logo.svg"> Mobilytics <strong style="color: #5bbeb9;">AIoT</strong></div>'
+brand_html = '<div><img style="max-height: 45px;" src="/assets/mobilytics/images/logo.svg"> Mobilytics <strong style="color: #5d0a18;">AIoT</strong></div>'
 
 website_context = {
   "favicon": "/assets/mobilytics/favicon.ico",

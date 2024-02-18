@@ -1,0 +1,41 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"dRzLWDg1cM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Start\",\"col\":12}}]",
+ "creation": "2024-02-16 21:50:38.513489",
+ "custom_blocks": [
+  {
+   "custom_block_name": "GM Start",
+   "label": "GM Start"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "gmao",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "smart GMAO",
+ "links": [],
+ "modified": "2024-02-18 13:30:08.761532",
+ "modified_by": "Administrator",
+ "module": "Mobilytics AIoT",
+ "name": "smart GMAO",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "GMAO Administrator"
+  },
+  {
+   "role": "GMAO User"
+  }
+ ],
+ "sequence_id": 2.0,
+ "shortcuts": [],
+ "title": "smart GMAO"
+}

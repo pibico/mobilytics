@@ -1,0 +1,41 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"ePeApO3kMy\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Activos\",\"col\":12}}]",
+ "creation": "2024-02-18 13:34:29.633918",
+ "custom_blocks": [
+  {
+   "custom_block_name": "GM Activos",
+   "label": "GM Activos"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "extintor",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Activos",
+ "links": [],
+ "modified": "2024-02-18 17:38:37.995064",
+ "modified_by": "Administrator",
+ "module": "Mobilytics AIoT",
+ "name": "Activos",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "smart GMAO",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "GMAO Administrator"
+  },
+  {
+   "role": "GMAO User"
+  }
+ ],
+ "sequence_id": 28.0,
+ "shortcuts": [],
+ "title": "Activos"
+}

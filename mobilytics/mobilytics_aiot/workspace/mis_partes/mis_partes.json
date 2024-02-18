@@ -1,0 +1,41 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"MmDnkJjb8Q\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mis Partes\",\"col\":12}}]",
+ "creation": "2024-02-18 13:31:36.968138",
+ "custom_blocks": [
+  {
+   "custom_block_name": "GM Mis Partes",
+   "label": "GM Mis Partes"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "timesheet",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Mis Partes",
+ "links": [],
+ "modified": "2024-02-18 17:39:57.105065",
+ "modified_by": "Administrator",
+ "module": "Mobilytics AIoT",
+ "name": "Mis Partes",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "smart GMAO",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "GMAO Administrator"
+  },
+  {
+   "role": "GMAO User"
+  }
+ ],
+ "sequence_id": 27.0,
+ "shortcuts": [],
+ "title": "Mis Partes"
+}

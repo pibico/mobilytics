@@ -1,4 +1,19 @@
 /* Main */
+:root {
+    --background-color: #fcdd8e;
+    --primary-color: #fce9af;
+    --secondary-color: #f9d97a;
+    --white-color: #ffffff;
+    --black-color: #000000;
+    --gray-color: #f8c507;
+    
+    --sidebar-select-color: #f39a6069;
+    --text-color: #5d0a18;
+    --text-base: 11pt;
+
+    --page-head-height: 30px;
+    --navbar-height: 45px;
+}
 body {
 	font-size: 14px;
 	background-color: #fafbfc;
@@ -46,8 +61,8 @@ a {
 
 /* Sidebar */
 .desk-container .desk-sidebar .sidebar-item {
-    font-size: 13px;
-    font-weight: 600;
+  font-size: 13px;
+  font-weight: 600;
 	color: #444;
 }
 .desk-container .desk-sidebar .sidebar-item.selected, .desk-container .desk-sidebar .sidebar-item:hover {
@@ -129,4 +144,53 @@ input[type=checkbox]:checked:before {
 }
 #navbar-search, .search-bar svg, .standard-actions {
   display: none;
+}
+@media (min-width: 992px) {
+  .col-lg-2
+{
+    flex: 0 0 19%;
+    max-width: 19%;
+  }
+}
+[data-route^="Form/"] .page-content .layout-side-section {
+  display: none !important;
+}
+[data-page-route^="List/"] .page-content .layout-side-section {
+  display: none !important;
+}
+[data-route^="Form/"] .page-title .sidebar-toggle-btn .sidebar-toggle-icon {
+  display: none !important;
+}
+[data-page-route^="List/"] .page-title .sidebar-toggle-btn .sidebar-toggle-icon {
+  display: none !important;
+}
+.form-footer {
+  display: none;
+}
+.btn.icon-btn.btn-default {
+  display: none;
+}
+.awesomplete > ul {
+  background: white;
+}
+.form-section .section-head {
+  color: #f4970b !important;
+  font-size: 110% !important;
+}
+/* Sidebar */
+.layout-side-section .sidebar-label{
+    color: var(--primary-color);
+}
+.sidebar-label svg,
+.layout-side-section .sidebar-label .icon{
+    stroke: var(--primary-color);
+}
+.list-sidebar-button{
+    background-color: #f9a506 !important;
+    box-shadow: none !important;
+}
+.list-sidebar-button:active,
+.list-sidebar-button:focus{
+    text-decoration: none !important;
+    box-shadow: none !important;
 }

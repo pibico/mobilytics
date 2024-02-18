@@ -1,0 +1,41 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"FuUsODh9FX\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Obras\",\"col\":12}}]",
+ "creation": "2024-02-18 15:40:51.039758",
+ "custom_blocks": [
+  {
+   "custom_block_name": "GM Obras",
+   "label": "GM Obras"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "site",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Obras",
+ "links": [],
+ "modified": "2024-02-18 17:27:36.255301",
+ "modified_by": "Administrator",
+ "module": "Mobilytics AIoT",
+ "name": "Obras",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "smart GMAO",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "GMAO Administrator"
+  },
+  {
+   "role": "GMAO User"
+  }
+ ],
+ "sequence_id": 29.0,
+ "shortcuts": [],
+ "title": "Obras"
+}

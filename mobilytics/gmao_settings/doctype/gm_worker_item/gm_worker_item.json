@@ -9,11 +9,11 @@
   "worker",
   "worker_name",
   "activity_type",
-  "cb_01",
   "sales_qty",
+  "cb_01",
   "start_time",
   "finish_time",
-  "worktime"
+  "cost_qty"
  ],
  "fields": [
   {
@@ -27,13 +27,6 @@
    "fieldtype": "Datetime",
    "in_list_view": 1,
    "label": "Finish Time"
-  },
-  {
-   "fieldname": "worktime",
-   "fieldtype": "Duration",
-   "in_list_view": 1,
-   "label": "Duration",
-   "read_only": 1
   },
   {
    "fieldname": "worker",
@@ -68,17 +61,23 @@
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Sales Qty"
+  },
+  {
+   "fieldname": "cost_qty",
+   "fieldtype": "Data",
+   "label": "Cost Qty"
   }
  ],
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-02-16 13:59:50.101836",
+ "modified": "2024-02-21 11:15:57.883322",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Worker Item",
  "owner": "Administrator",
  "permissions": [],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

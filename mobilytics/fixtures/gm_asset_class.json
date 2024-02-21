@@ -91,21 +91,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-02 18:37:19.360289",
-  "name": "Acumuladores",
-  "prefix": "ACU",
-  "prefix_counter": 52,
-  "serial": "ACU",
-  "system": "HVAC",
-  "title": "Acumuladores"
- },
- {
-  "asset_family": null,
   "digits": 0,
   "disable": 0,
   "docstatus": 0,
@@ -1813,5 +1798,20 @@
   "serial": "VTI",
   "system": null,
   "title": "Ventiladores impulsión"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-02 18:37:19.360289",
+  "name": "Acumuladores",
+  "prefix": "ACU",
+  "prefix_counter": 52,
+  "serial": "ACU",
+  "system": "HVAC",
+  "title": "Acumuladores"
  }
 ]

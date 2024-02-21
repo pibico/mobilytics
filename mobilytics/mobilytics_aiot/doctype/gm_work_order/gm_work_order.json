@@ -12,6 +12,7 @@
   "work_description",
   "work_status",
   "work_priority",
+  "duration",
   "cb_details",
   "intervention",
   "start_intervention",
@@ -22,6 +23,7 @@
   "resource_name",
   "sb_00",
   "customer_signature",
+  "customer_name",
   "cb_00",
   "company_signature",
   "complete",
@@ -35,7 +37,6 @@
   "adress",
   "manpower_tab",
   "sb_01",
-  "worktime",
   "workers_assigned",
   "materials_tab",
   "sb_mat",
@@ -110,11 +111,6 @@
    "options": "GM Work Order",
    "print_hide": 1,
    "read_only": 1
-  },
-  {
-   "fieldname": "worktime",
-   "fieldtype": "Duration",
-   "label": "Duration"
   },
   {
    "fieldname": "company_signature",
@@ -260,12 +256,23 @@
    "fieldname": "assets_tab",
    "fieldtype": "Tab Break",
    "label": "Assets"
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Float",
+   "label": "Duration",
+   "precision": "2"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-02-16 23:50:03.950545",
+ "modified": "2024-02-21 11:17:37.311170",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

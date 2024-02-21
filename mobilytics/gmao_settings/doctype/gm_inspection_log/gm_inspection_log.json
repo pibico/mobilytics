@@ -8,6 +8,7 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "general_data_tab",
   "project",
   "project_name",
   "address",
@@ -17,7 +18,13 @@
   "maintenance_type",
   "schedule",
   "asset_range",
-  "inspection_date"
+  "inspection_date",
+  "activities_tab",
+  "work_order",
+  "column_break_bcge",
+  "work_description",
+  "section_break_ewvt",
+  "table_qbum"
  ],
  "fields": [
   {
@@ -53,7 +60,7 @@
    "reqd": 1
   },
   {
-   "fetch_from": "asset.asset_class",
+   "fetch_from": "asset.id_asset_class",
    "fieldname": "asset_group",
    "fieldtype": "Data",
    "label": "Asset Class",
@@ -87,18 +94,54 @@
   },
   {
    "fieldname": "inspection_date",
-   "fieldtype": "Date",
+   "fieldtype": "Datetime",
    "in_list_view": 1,
-   "label": "Fecha de Inspecci\u00f3n",
+   "label": "Fecha de Cierre",
    "reqd": 1
+  },
+  {
+   "fieldname": "general_data_tab",
+   "fieldtype": "Tab Break",
+   "label": "General Data"
+  },
+  {
+   "fieldname": "activities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activities"
+  },
+  {
+   "fieldname": "table_qbum",
+   "fieldtype": "Table",
+   "options": "GM Log Item"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "GM Work Order"
+  },
+  {
+   "fieldname": "column_break_bcge",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "work_order.work_description",
+   "fieldname": "work_description",
+   "fieldtype": "Small Text",
+   "label": "Work Description"
+  },
+  {
+   "fieldname": "section_break_ewvt",
+   "fieldtype": "Section Break"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-02-16 11:32:50.763715",
+ "modified": "2024-02-21 09:55:09.028980",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Inspection Log",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -141,5 +184,6 @@
   }
  ],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

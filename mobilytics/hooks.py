@@ -205,6 +205,9 @@ fixtures = [
   },
   "Custom HTML Block",
   "UOM",
+  "Warehouse",
+  "Item Group",
+  "Item",
   {
     "dt": "Role",
     "filters": {

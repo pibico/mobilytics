@@ -75,8 +75,7 @@
    "fieldtype": "Data",
    "in_standard_filter": 1,
    "label": "ID Asset",
-   "reqd": 1,
-   "unique": 1
+   "reqd": 1
   },
   {
    "fieldname": "asset_desc",
@@ -110,10 +109,11 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-02-14 16:42:03.969104",
+ "modified": "2024-02-21 20:32:24.117490",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -153,5 +153,6 @@
   }
  ],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

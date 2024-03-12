@@ -9,8 +9,9 @@
   "item",
   "item_name",
   "item_group",
-  "cb_01",
   "sales_qty",
+  "cb_01",
+  "cost_qty",
   "uom",
   "remarks"
  ],
@@ -25,11 +26,11 @@
   },
   {
    "fetch_from": "item.item_name",
+   "fetch_if_empty": 1,
    "fieldname": "item_name",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Item Name",
-   "read_only": 1
+   "label": "Item Name"
   },
   {
    "fieldname": "cb_01",
@@ -47,10 +48,10 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Item Group",
-   "options": "Item Group",
-   "read_only": 1
+   "options": "Item Group"
   },
   {
+   "fetch_from": ".",
    "fieldname": "uom",
    "fieldtype": "Link",
    "label": "UOM",
@@ -60,19 +61,24 @@
    "fieldname": "remarks",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Remarks",
-   "read_only": 1
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "cost_qty",
+   "fieldtype": "Data",
+   "label": "Cost Qty"
   }
  ],
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-02-16 14:04:50.665053",
+ "modified": "2024-02-21 17:28:49.390458",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Material Item",
  "owner": "Administrator",
  "permissions": [],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

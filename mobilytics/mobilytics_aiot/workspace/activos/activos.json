@@ -18,7 +18,7 @@
  "is_hidden": 0,
  "label": "Activos",
  "links": [],
- "modified": "2024-02-18 17:38:37.995064",
+ "modified": "2024-03-03 12:50:55.706695",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Activos",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 28.0,
+ "sequence_id": 5.0,
  "shortcuts": [],
  "title": "Activos"
 }

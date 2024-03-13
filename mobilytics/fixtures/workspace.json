@@ -12,7 +12,7 @@
   "is_hidden": 0,
   "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2024-03-13 09:39:10.111422",
+  "modified": "2024-03-13 11:36:30.265337",
   "module": "GMAO Settings",
   "name": "Mobilytics AIoT",
   "number_cards": [],
@@ -28,7 +28,7 @@
     "role": "System Manager"
    }
   ],
-  "sequence_id": 3.0,
+  "sequence_id": 4.0,
   "shortcuts": [],
   "title": "Mobilytics AIoT"
  },
@@ -454,7 +454,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-03-13 09:39:10.308281",
+  "modified": "2024-03-13 11:36:30.440439",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -470,7 +470,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 8.0,
+  "sequence_id": 9.0,
   "shortcuts": [],
   "title": "GMAO Settings"
  },
@@ -495,7 +495,7 @@
   "is_hidden": 0,
   "label": "smart Work",
   "links": [],
-  "modified": "2024-03-13 09:39:10.072370",
+  "modified": "2024-03-13 11:36:30.231250",
   "module": "Mobilytics AIoT",
   "name": "smart Work",
   "number_cards": [],
@@ -517,7 +517,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 2.0,
+  "sequence_id": 3.0,
   "shortcuts": [],
   "title": "smart Work"
  },
@@ -542,7 +542,7 @@
   "is_hidden": 0,
   "label": "Mis Órdenes",
   "links": [],
-  "modified": "2024-03-13 09:39:10.180852",
+  "modified": "2024-03-13 11:36:30.334422",
   "module": "Mobilytics AIoT",
   "name": "Mis Órdenes",
   "number_cards": [],
@@ -564,7 +564,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 5.0,
+  "sequence_id": 6.0,
   "shortcuts": [],
   "title": "Mis Órdenes"
  },
@@ -589,7 +589,7 @@
   "is_hidden": 0,
   "label": "Mis Partes",
   "links": [],
-  "modified": "2024-03-13 09:39:10.146371",
+  "modified": "2024-03-13 11:36:30.300486",
   "module": "Mobilytics AIoT",
   "name": "Mis Partes",
   "number_cards": [],
@@ -611,7 +611,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 4.0,
+  "sequence_id": 5.0,
   "shortcuts": [],
   "title": "Mis Partes"
  },
@@ -636,7 +636,7 @@
   "is_hidden": 0,
   "label": "Activos",
   "links": [],
-  "modified": "2024-03-13 09:39:10.215392",
+  "modified": "2024-03-13 11:36:30.368542",
   "module": "Mobilytics AIoT",
   "name": "Activos",
   "number_cards": [],
@@ -658,7 +658,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 6.0,
+  "sequence_id": 7.0,
   "shortcuts": [],
   "title": "Activos"
  },
@@ -683,7 +683,7 @@
   "is_hidden": 0,
   "label": "Obras",
   "links": [],
-  "modified": "2024-03-13 09:39:10.251805",
+  "modified": "2024-03-13 11:36:30.404673",
   "module": "Mobilytics AIoT",
   "name": "Obras",
   "number_cards": [],
@@ -705,7 +705,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 7.0,
+  "sequence_id": 8.0,
   "shortcuts": [],
   "title": "Obras"
  }

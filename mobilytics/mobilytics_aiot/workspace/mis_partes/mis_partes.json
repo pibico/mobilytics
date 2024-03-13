@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"MmDnkJjb8Q\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mis Partes\",\"col\":12}}]",
- "creation": "2024-02-18 13:31:36.968138",
+ "creation": "2024-03-13 11:28:27.312124",
  "custom_blocks": [
   {
    "custom_block_name": "GM Mis Partes",
@@ -18,7 +18,7 @@
  "is_hidden": 0,
  "label": "Mis Partes",
  "links": [],
- "modified": "2024-03-13 09:39:10.146371",
+ "modified": "2024-03-13 11:36:30.300486",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mis Partes",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 4.0,
+ "sequence_id": 5.0,
  "shortcuts": [],
  "title": "Mis Partes"
 }

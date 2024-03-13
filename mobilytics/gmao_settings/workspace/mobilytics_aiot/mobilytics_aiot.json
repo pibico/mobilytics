@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"KQs41mWl7B\",\"type\":\"header\",\"data\":{\"text\":\"<a href=\\\"/app/home\\\">Inicio</a><span class=\\\"h5\\\"> &gt; Mobilytics AIoT</span>\",\"col\":12}}]",
- "creation": "2024-02-16 21:05:21.461096",
+ "creation": "2024-03-13 11:28:27.030317",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -13,7 +13,7 @@
  "is_hidden": 0,
  "label": "Mobilytics AIoT",
  "links": [],
- "modified": "2024-03-13 09:39:10.111422",
+ "modified": "2024-03-13 11:36:30.265337",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "Mobilytics AIoT",
@@ -27,7 +27,7 @@
    "role": "System Manager"
   }
  ],
- "sequence_id": 3.0,
+ "sequence_id": 4.0,
  "shortcuts": [],
  "title": "Mobilytics AIoT"
 }

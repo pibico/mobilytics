@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"2qqIZpePCB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mis \u00d3rdenes\",\"col\":12}}]",
- "creation": "2024-02-18 13:29:16.892365",
+ "creation": "2024-03-13 11:28:27.269402",
  "custom_blocks": [
   {
    "custom_block_name": "GM Mis \u00d3rdenes",
@@ -18,7 +18,7 @@
  "is_hidden": 0,
  "label": "Mis \u00d3rdenes",
  "links": [],
- "modified": "2024-03-13 09:39:10.180852",
+ "modified": "2024-03-13 11:36:30.334422",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mis \u00d3rdenes",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 5.0,
+ "sequence_id": 6.0,
  "shortcuts": [],
  "title": "Mis \u00d3rdenes"
 }

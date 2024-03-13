@@ -39,6 +39,10 @@ website_context = {
 # include js in page
 # page_js = {"page" : "public/js/file.js"}
 
+app_include_icons = [
+	"mobilytics/icons/timeless/icons.svg"
+]
+
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
@@ -203,7 +207,16 @@ fixtures = [
     "dt": "Custom Field",
     "filters": {"fieldname": ["like", "gm_%"]}
   },
-  "Custom HTML Block",
+  {
+    "dt": "Workspace",
+    "filters": {
+      "module": ["in", ["Mobilytics AIoT", "GMAO Settings"]]
+    }
+  },
+  {
+    "dt": "Custom HTML Block",
+    "filters": {"name": ["like", "GM%"]}
+  },
   "UOM",
   "Warehouse",
   "Item Group",

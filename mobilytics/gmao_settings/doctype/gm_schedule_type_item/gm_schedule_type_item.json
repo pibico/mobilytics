@@ -1,0 +1,39 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-03-14 18:08:11.839552",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "schedule_type_column",
+  "schedule_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "schedule_type_column",
+   "fieldtype": "Column Break",
+   "label": "Schedule Type"
+  },
+  {
+   "fieldname": "schedule_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Schedule Type",
+   "options": "GM Preventive Maintenance",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-03-14 18:10:04.738894",
+ "modified_by": "Administrator",
+ "module": "GMAO Settings",
+ "name": "GM Schedule Type Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

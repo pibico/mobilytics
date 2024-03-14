@@ -202,7 +202,10 @@ user_data_fields = [
 # ]
 
 fixtures = [
-  "Property Setter",
+  {
+    "dt": "Property Setter",
+    "filters": {"doc_type": [ "in", ["Project"] ]}
+  },
   {
     "dt": "Custom Field",
     "filters": {"fieldname": ["like", "gm_%"]}

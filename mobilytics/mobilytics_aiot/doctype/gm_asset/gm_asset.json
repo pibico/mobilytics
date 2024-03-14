@@ -108,8 +108,22 @@
   }
  ],
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2024-02-21 20:32:24.117490",
+ "links": [
+  {
+   "group": "Maintenance",
+   "link_doctype": "GM Inspection Log",
+   "link_fieldname": "asset"
+  },
+  {
+   "group": "Maintenance",
+   "is_child_table": 1,
+   "link_doctype": "GM Inspection Item",
+   "link_fieldname": "asset",
+   "parent_doctype": "GM Work Order",
+   "table_fieldname": "assets_to_review"
+  }
+ ],
+ "modified": "2024-03-14 17:23:30.482626",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",

@@ -99,15 +99,6 @@
   "title": "Semanal"
  },
  {
-  "abbreviation": "6M",
-  "days": 180,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:10:23.148384",
-  "name": "S-Semestral",
-  "title": "Semestral"
- },
- {
   "abbreviation": "A",
   "days": 365,
   "docstatus": 0,
@@ -115,6 +106,15 @@
   "modified": "2024-01-01 20:09:20.786209",
   "name": "A-Anual",
   "title": "Anual"
+ },
+ {
+  "abbreviation": "6M",
+  "days": 180,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:10:23.148384",
+  "name": "S-Semestral",
+  "title": "Semestral"
  },
  {
   "abbreviation": "T",

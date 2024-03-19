@@ -11,7 +11,7 @@
     --text-color: #5d0a18;
     --text-base: 11pt;
 
-    --page-head-height: 30px;
+    --page-head-height: 45px;
     --navbar-height: 45px;
 }
 body {
@@ -52,11 +52,11 @@ a {
   padding: 0;
 }
 .widget .widget-head .widget-title {
-    font-size: 14px;
+  font-size: 14px;
 	color: #e7af07;
 }
 .widget.shortcut-widget-box .widget-head .widget-title i {
-    color: #e7af07;
+  color: #e7af07;
 }	
 
 /* Sidebar */
@@ -66,27 +66,27 @@ a {
 	color: #444;
 }
 .desk-container .desk-sidebar .sidebar-item.selected, .desk-container .desk-sidebar .sidebar-item:hover {
-    color: white;
-    background: linear-gradient(to right, #d38505, #bf5ea4bf);
+  color: white;
+  background: linear-gradient(to right, #d38505, #bf5ea4bf);
 }
 .layout-side-section {
-    font-size: 14px;
+  font-size: 14px;
 }
 .uppercase {
-    color:#e7af07;
+  color:#e7af07;
 }
 
 /* Dropdowns */
 .dropdown-menu>li>a {
-    font-size: 13px;
+  font-size: 13px;
 	color:#666;
 	font-weight: 500;
 }
 
 /* Page Heading */
 .page-head {
-    border-bottom: none !important;
-    box-shadow: 0 1px 10px 1px rgba(115, 108, 203, 0.1);
+  border-bottom: none !important;
+  /*box-shadow: 0 1px 10px 1px rgba(115, 108, 203, 0.1);*/
 }
 .page-title .title-text {
 	color: #e1a507;
@@ -95,55 +95,33 @@ a {
 
 /*Main Section */
 .layout-main-section {
-    border: 1px solid #e4e4e4;
-    background-color: white;
+  border: 1px solid #e4e4e4;
+  background-color: white;
 }
 .list-row-head {
-    background-color: #f3f6f9;
-    border-bottom: 1px solid #e4e4e4 !important;
+  background-color: #f3f6f9;
+  border-bottom: 1px solid #e4e4e4 !important;
 }
 
 /* Buttons */
 .btn-primary {
-    background-color: #ecae13;
-    border-color: #ecae13;
+  background-color: #ecae13;
+  border-color: #ecae13;
 }
 .control-label, .grid-heading-row {
-    font-size:13px;
+  font-size:13px;
 }
 .btn-primary:hover, .btn-primary:focus, .btn-primary.focus, .btn-primary:active, .btn-primary.active, .open > .dropdown-toggle.btn-primary {
-    background-color: #7f5904;
-    border-color:#7f5904;
+  background-color: #7f5904;
+  border-color:#7f5904;
 }
 .indicator-right.blue:after, .indicator.blue:before {
-    background: #e1a507;
+  background: #e1a507;
 }
 
 /*Other Components*/
 input[type=checkbox]:checked:before {
-    color: #ae3c8e;
-}
-
-/* */
-[data-page-route="Workspaces"] .layout-main-section {
-  padding: 0;
-}
-.layout-main-section-wrapper {
-  padding: 1px;
-  background: transparent;
-}
-.page-head .page-head-content {
-  display: none;
-  /*height: 36px;
-  padding: 0;
-  padding-bottom: 3px;
-  padding-top: 3px;*/
-}
-[data-page-route="Workspaces"] .codex-editor .codex-editor__redactor .ce-block .ce-block__content {
-  padding-top: 0;
-}
-#navbar-search, .search-bar svg, .standard-actions {
-  display: none;
+  color: #ae3c8e;
 }
 @media (min-width: 992px) {
   .col-lg-2
@@ -151,24 +129,6 @@ input[type=checkbox]:checked:before {
     flex: 0 0 19%;
     max-width: 19%;
   }
-}
-[data-route^="Form/"] .page-content .layout-side-section {
-  display: none !important;
-}
-[data-page-route^="List/"] .page-content .layout-side-section {
-  display: none !important;
-}
-[data-route^="Form/"] .page-title .sidebar-toggle-btn .sidebar-toggle-icon {
-  display: none !important;
-}
-[data-page-route^="List/"] .page-title .sidebar-toggle-btn .sidebar-toggle-icon {
-  display: none !important;
-}
-.form-footer {
-  display: none;
-}
-.btn.icon-btn.btn-default {
-  display: none;
 }
 .awesomplete > ul {
   background: white;
@@ -179,18 +139,18 @@ input[type=checkbox]:checked:before {
 }
 /* Sidebar */
 .layout-side-section .sidebar-label{
-    color: var(--primary-color);
+  color: var(--primary-color);
 }
 .sidebar-label svg,
 .layout-side-section .sidebar-label .icon{
-    stroke: var(--primary-color);
+  stroke: var(--primary-color);
 }
 .list-sidebar-button{
-    background-color: #f9a506 !important;
-    box-shadow: none !important;
+  background-color: #f9a506 !important;
+  box-shadow: none !important;
 }
 .list-sidebar-button:active,
 .list-sidebar-button:focus{
-    text-decoration: none !important;
-    box-shadow: none !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
 }

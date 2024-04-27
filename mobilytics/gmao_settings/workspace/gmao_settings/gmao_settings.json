@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"6vFdTn9UVk\",\"type\":\"header\",\"data\":{\"text\":\"<a href=\\\"/app/home\\\">Inicio</a><span class=\\\"h4\\\"><span class=\\\"h5\\\"> &gt; Planificador de Obras</span><br></span>\",\"col\":12}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
- "creation": "2024-03-13 22:08:50.130578",
+ "creation": "2024-04-18 07:56:35.593424",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -251,7 +251,7 @@
    "type": "Link"
   }
  ],
- "modified": "2024-03-14 20:09:42.595932",
+ "modified": "2024-04-26 18:00:19.623125",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GMAO Settings",
@@ -265,7 +265,7 @@
    "role": "GMAO Administrator"
   }
  ],
- "sequence_id": 11.0,
+ "sequence_id": 15.0,
  "shortcuts": [],
  "title": "GMAO Settings"
 }

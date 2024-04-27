@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"ePeApO3kMy\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Activos\",\"col\":12}}]",
- "creation": "2024-03-13 22:08:50.312307",
+ "creation": "2024-04-18 07:56:35.774073",
  "custom_blocks": [
   {
    "custom_block_name": "GM Activos",
@@ -18,13 +18,13 @@
  "is_hidden": 0,
  "label": "Activos",
  "links": [],
- "modified": "2024-03-14 20:09:42.523034",
+ "modified": "2024-04-26 18:00:19.444273",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Activos",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Mobilytics AIoT",
+ "parent_page": "smart Work",
  "public": 1,
  "quick_lists": [],
  "roles": [
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 9.0,
+ "sequence_id": 10.0,
  "shortcuts": [],
  "title": "Activos"
 }

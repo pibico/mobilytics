@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"dRzLWDg1cM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Start\",\"col\":12}}]",
- "creation": "2024-03-13 22:08:50.180834",
+ "creation": "2024-04-18 07:56:35.643741",
  "custom_blocks": [
   {
    "custom_block_name": "GM Start",
@@ -15,10 +15,10 @@
  "icon": "gmao",
  "idx": 0,
  "indicator_color": "",
- "is_hidden": 0,
+ "is_hidden": 1,
  "label": "smart Work",
  "links": [],
- "modified": "2024-03-14 20:09:42.375041",
+ "modified": "2024-04-26 18:00:19.338357",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "smart Work",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 5.0,
+ "sequence_id": 7.0,
  "shortcuts": [],
  "title": "smart Work"
 }

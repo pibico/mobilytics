@@ -1,39 +1,6 @@
 [
  {
   "charts": [],
-  "content": "[{\"id\":\"KQs41mWl7B\",\"type\":\"header\",\"data\":{\"text\":\"<a href=\\\"/app/home\\\">Inicio</a><span class=\\\"h5\\\"> &gt; Mobilytics AIoT</span>\",\"col\":12}}]",
-  "custom_blocks": [],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "mobilytics",
-  "indicator_color": "",
-  "is_hidden": 0,
-  "label": "Mobilytics AIoT",
-  "links": [],
-  "modified": "2024-03-14 20:09:42.417434",
-  "module": "GMAO Settings",
-  "name": "Mobilytics AIoT",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "System Manager"
-   }
-  ],
-  "sequence_id": 6.0,
-  "shortcuts": [],
-  "title": "Mobilytics AIoT"
- },
- {
-  "charts": [],
   "content": "[{\"id\":\"6vFdTn9UVk\",\"type\":\"header\",\"data\":{\"text\":\"<a href=\\\"/app/home\\\">Inicio</a><span class=\\\"h4\\\"><span class=\\\"h5\\\"> &gt; Planificador de Obras</span><br></span>\",\"col\":12}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
   "custom_blocks": [],
   "docstatus": 0,
@@ -454,7 +421,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-03-14 20:09:42.595932",
+  "modified": "2024-04-26 18:00:19.623125",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -470,7 +437,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 11.0,
+  "sequence_id": 15.0,
   "shortcuts": [],
   "title": "GMAO Settings"
  },
@@ -492,10 +459,10 @@
   "hide_custom": 0,
   "icon": "gmao",
   "indicator_color": "",
-  "is_hidden": 0,
+  "is_hidden": 1,
   "label": "smart Work",
   "links": [],
-  "modified": "2024-03-14 20:09:42.375041",
+  "modified": "2024-04-26 18:00:19.338357",
   "module": "Mobilytics AIoT",
   "name": "smart Work",
   "number_cards": [],
@@ -517,7 +484,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 5.0,
+  "sequence_id": 7.0,
   "shortcuts": [],
   "title": "smart Work"
  },
@@ -542,11 +509,11 @@
   "is_hidden": 0,
   "label": "Mis Órdenes",
   "links": [],
-  "modified": "2024-03-14 20:09:42.487433",
+  "modified": "2024-04-26 18:00:19.409592",
   "module": "Mobilytics AIoT",
   "name": "Mis Órdenes",
   "number_cards": [],
-  "parent_page": "Mobilytics AIoT",
+  "parent_page": "smart Work",
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
@@ -564,7 +531,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 8.0,
+  "sequence_id": 9.0,
   "shortcuts": [],
   "title": "Mis Órdenes"
  },
@@ -589,11 +556,11 @@
   "is_hidden": 0,
   "label": "Mis Partes",
   "links": [],
-  "modified": "2024-03-14 20:09:42.451707",
+  "modified": "2024-04-26 18:00:19.375261",
   "module": "Mobilytics AIoT",
   "name": "Mis Partes",
   "number_cards": [],
-  "parent_page": "Mobilytics AIoT",
+  "parent_page": "smart Work",
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
@@ -611,7 +578,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 7.0,
+  "sequence_id": 8.0,
   "shortcuts": [],
   "title": "Mis Partes"
  },
@@ -636,11 +603,11 @@
   "is_hidden": 0,
   "label": "Activos",
   "links": [],
-  "modified": "2024-03-14 20:09:42.523034",
+  "modified": "2024-04-26 18:00:19.444273",
   "module": "Mobilytics AIoT",
   "name": "Activos",
   "number_cards": [],
-  "parent_page": "Mobilytics AIoT",
+  "parent_page": "smart Work",
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
@@ -658,7 +625,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 9.0,
+  "sequence_id": 10.0,
   "shortcuts": [],
   "title": "Activos"
  },
@@ -683,11 +650,11 @@
   "is_hidden": 0,
   "label": "Obras",
   "links": [],
-  "modified": "2024-03-14 20:09:42.558069",
+  "modified": "2024-04-26 18:00:19.478400",
   "module": "Mobilytics AIoT",
   "name": "Obras",
   "number_cards": [],
-  "parent_page": "Mobilytics AIoT",
+  "parent_page": "smart Work",
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
@@ -705,7 +672,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 10.0,
+  "sequence_id": 11.0,
   "shortcuts": [],
   "title": "Obras"
  }

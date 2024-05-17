@@ -1081,21 +1081,6 @@
  },
  {
   "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.553644",
-  "name": "PCI Hidrantes y válvulas",
-  "prefix": "HI",
-  "prefix_counter": 7,
-  "serial": "Hidrantes",
-  "system": null,
-  "title": "PCI Hidrantes y válvulas"
- },
- {
-  "asset_family": null,
   "digits": 6,
   "disable": 0,
   "docstatus": 0,
@@ -1813,5 +1798,20 @@
   "serial": "ACU",
   "system": "HVAC",
   "title": "Acumuladores"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.553644",
+  "name": "PCI Hidrantes y válvulas",
+  "prefix": "HI",
+  "prefix_counter": 7,
+  "serial": "Hidrantes",
+  "system": null,
+  "title": "PCI Hidrantes y válvulas"
  }
 ]

@@ -203,10 +203,6 @@ user_data_fields = [
 
 fixtures = [
   {
-    "dt": "Property Setter",
-    "filters": {"doc_type": [ "in", ["Project"] ]}
-  },
-  {
     "dt": "Custom Field",
     "filters": {"fieldname": ["like", "gm_%"]}
   },
@@ -230,7 +226,6 @@ fixtures = [
       "name": ["in", ["GMAO Administrator", "GMAO User"]]
     }
   },
-  "Project",
   "GM Region",
   "GM Province",
   "GM Maintenance Type",

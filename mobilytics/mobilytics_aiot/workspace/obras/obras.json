@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"FuUsODh9FX\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Obras\",\"col\":12}}]",
- "creation": "2024-04-18 07:56:35.818719",
+ "creation": "2024-05-27 10:50:00.032264",
  "custom_blocks": [
   {
    "custom_block_name": "GM Obras",
@@ -18,7 +18,7 @@
  "is_hidden": 0,
  "label": "Obras",
  "links": [],
- "modified": "2024-04-26 18:00:19.478400",
+ "modified": "2024-06-05 19:05:29.019306",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Obras",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 11.0,
+ "sequence_id": 17.0,
  "shortcuts": [],
  "title": "Obras"
 }

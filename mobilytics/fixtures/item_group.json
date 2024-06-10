@@ -18,6 +18,19 @@
   "image": null,
   "is_group": 0,
   "item_group_defaults": [],
+  "item_group_name": "Productos",
+  "modified": "2024-02-16 20:00:55.128377",
+  "name": "Productos",
+  "old_parent": "Todos los grupos de artículos",
+  "parent_item_group": "Todos los grupos de artículos",
+  "taxes": []
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Item Group",
+  "image": null,
+  "is_group": 0,
+  "item_group_defaults": [],
   "item_group_name": "Materia prima",
   "modified": "2024-02-16 20:00:55.139170",
   "name": "Materia prima",
@@ -504,19 +517,6 @@
   "name": "0000 GENERAL",
   "old_parent": "000 GENERAL",
   "parent_item_group": "000 GENERAL",
-  "taxes": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Item Group",
-  "image": null,
-  "is_group": 0,
-  "item_group_defaults": [],
-  "item_group_name": "Productos",
-  "modified": "2024-02-16 20:00:55.128377",
-  "name": "Productos",
-  "old_parent": "Todos los grupos de artículos",
-  "parent_item_group": "Todos los grupos de artículos",
   "taxes": []
  }
 ]

@@ -97,5 +97,11 @@ frappe.ui.form.on('GM Work Order', {
         frm.set_value('work_order_number', workOrderNumber);
       }
     });
+  },
+  responsible: function(frm) {
+    if (frm.doc.responsible) {
+      frm.set_value('work_status', 'Assigned');
+      frm.refresh_field('work_status');
+    }
   }
 });

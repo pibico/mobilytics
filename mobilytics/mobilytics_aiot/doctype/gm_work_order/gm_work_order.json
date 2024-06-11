@@ -89,6 +89,7 @@
    "fieldtype": "Column Break"
   },
   {
+   "default": "Now",
    "fetch_from": "intervention.start_intervention",
    "fieldname": "start_intervention",
    "fieldtype": "Datetime",
@@ -178,6 +179,7 @@
    "reqd": 1
   },
   {
+   "default": "Medium",
    "fieldname": "work_priority",
    "fieldtype": "Select",
    "label": "Work Priority",
@@ -292,7 +294,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-06-10 20:52:24.657872",
+ "modified": "2024-06-11 17:24:54.373670",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

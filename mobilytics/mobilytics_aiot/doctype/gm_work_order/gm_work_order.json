@@ -8,6 +8,8 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "return",
+  "section_break_thbn",
   "work_description",
   "project",
   "project_code",
@@ -289,12 +291,21 @@
    "fieldtype": "Table MultiSelect",
    "label": "Schedule Type",
    "options": "GM Schedule Type Item"
+  },
+  {
+   "fieldname": "return",
+   "fieldtype": "HTML",
+   "options": "<div style=\"display: flex; justify-content: flex-end;\">\n  <a class=\"btn btn-sm btn-warning\" href=\"/app/mobilytics-aiot/\">Regresar</a>\n</div>"
+  },
+  {
+   "fieldname": "section_break_thbn",
+   "fieldtype": "Section Break"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-06-11 17:24:54.373670",
+ "modified": "2024-06-12 09:27:35.815808",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

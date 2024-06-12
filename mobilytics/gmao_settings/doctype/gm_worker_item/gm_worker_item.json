@@ -10,10 +10,12 @@
   "worker_name",
   "activity_type",
   "sales_qty",
+  "cost_qty",
   "cb_01",
   "start_time",
   "finish_time",
-  "cost_qty"
+  "duration",
+  "description"
  ],
  "fields": [
   {
@@ -66,12 +68,22 @@
    "fieldname": "cost_qty",
    "fieldtype": "Data",
    "label": "Cost Qty"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Duration",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
   }
  ],
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-02-21 11:15:57.883322",
+ "modified": "2024-06-12 18:07:27.208533",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Worker Item",

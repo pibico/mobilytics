@@ -123,7 +123,7 @@
    "table_fieldname": "assets_to_review"
   }
  ],
- "modified": "2024-03-14 17:23:30.482626",
+ "modified": "2024-06-13 22:43:28.726324",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",
@@ -166,6 +166,7 @@
    "share": 1
   }
  ],
+ "search_fields": "asset_desc,asset_family",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

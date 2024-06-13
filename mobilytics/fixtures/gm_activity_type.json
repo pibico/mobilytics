@@ -8,20 +8,20 @@
   "title": "Kilómetros"
  },
  {
-  "abbreviation": "DS",
-  "docstatus": 0,
-  "doctype": "GM Activity Type",
-  "modified": "2024-02-16 13:44:49.656936",
-  "name": "DS",
-  "title": "Hora de Descanso"
- },
- {
   "abbreviation": "HD",
   "docstatus": 0,
   "doctype": "GM Activity Type",
   "modified": "2024-02-16 13:45:15.582258",
   "name": "HD",
   "title": "Desplazamiento"
+ },
+ {
+  "abbreviation": "DS",
+  "docstatus": 0,
+  "doctype": "GM Activity Type",
+  "modified": "2024-02-16 13:44:49.656936",
+  "name": "DS",
+  "title": "Hora de Descanso"
  },
  {
   "abbreviation": "HN",

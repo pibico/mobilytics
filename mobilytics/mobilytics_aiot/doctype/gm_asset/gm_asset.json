@@ -13,12 +13,12 @@
   "project",
   "project_name",
   "address",
-  "address_html",
-  "cb_01",
+  "disabled",
+  "asset_desc",
   "preffix",
   "id_asset",
-  "asset_desc",
-  "disabled",
+  "cb_01",
+  "address_location",
   "sb_01",
   "data_sheet"
  ],
@@ -93,17 +93,16 @@
    "options": "GM Datasheet Item"
   },
   {
-   "fetch_from": "project.gm_address",
    "fieldname": "address",
    "fieldtype": "Link",
    "label": "Address",
-   "options": "Address",
-   "read_only": 1
+   "options": "Address"
   },
   {
-   "fieldname": "address_html",
-   "fieldtype": "HTML",
-   "label": "Address HTML",
+   "fetch_from": "address.ai_position",
+   "fieldname": "address_location",
+   "fieldtype": "Geolocation",
+   "label": "Address Location",
    "read_only": 1
   }
  ],
@@ -123,7 +122,7 @@
    "table_fieldname": "assets_to_review"
   }
  ],
- "modified": "2024-06-13 22:43:28.726324",
+ "modified": "2024-06-26 12:49:48.773299",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",

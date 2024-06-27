@@ -216,6 +216,10 @@ fixtures = [
     "dt": "Custom HTML Block",
     "filters": {"name": ["like", "GM%"]}
   },
+  {
+    "dt": "DocType",
+    "filters": {"name": ["in", ["Address"] ]}
+  },
   "UOM",
   "Warehouse",
   "Item Group",

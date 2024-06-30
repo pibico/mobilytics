@@ -39,18 +39,18 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:09.942474",
-  "name": "Modelo",
-  "title": "Modelo",
+  "modified": "2024-02-16 21:00:31.860741",
+  "name": "Ubicación",
+  "title": "Ubicación",
   "uom": "NA"
  },
  {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:31.860741",
-  "name": "Ubicación",
-  "title": "Ubicación",
+  "modified": "2024-02-16 21:00:09.942474",
+  "name": "Modelo",
+  "title": "Modelo",
   "uom": "NA"
  },
  {

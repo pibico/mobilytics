@@ -1217,13 +1217,26 @@
     "parentfield": "links",
     "parenttype": "DocType",
     "table_fieldname": null
+   },
+   {
+    "custom": 0,
+    "group": "Maintenance",
+    "hidden": 0,
+    "is_child_table": 1,
+    "link_doctype": "GM Location Item",
+    "link_fieldname": "address",
+    "parent": "Address",
+    "parent_doctype": "Project",
+    "parentfield": "links",
+    "parenttype": "DocType",
+    "table_fieldname": "gm_locations"
    }
   ],
   "make_attachments_public": 0,
   "max_attachments": 0,
   "menu_index": null,
   "migration_hash": "03f02b94f29498ad6cf0d08c7e817330",
-  "modified": "2024-06-26 16:06:26.774004",
+  "modified": "2024-06-28 14:45:35.119538",
   "module": "Contacts",
   "name": "Address",
   "name_case": null,

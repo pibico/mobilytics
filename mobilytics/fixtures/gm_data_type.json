@@ -12,24 +12,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:09.942474",
-  "name": "Modelo",
-  "title": "Modelo",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:31.860741",
-  "name": "Lugar de Instalación",
-  "title": "Lugar de Instalación",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:20.155147",
   "name": "Capacidad de Deshumidificación",
   "title": "Capacidad de Deshumidificación",
@@ -57,9 +39,27 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:09.942474",
+  "name": "Modelo",
+  "title": "Modelo",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:31.860741",
+  "name": "Ubicación",
+  "title": "Ubicación",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-02-16 21:00:20.368925",
-  "name": "Fabricante",
-  "title": "Fabricante",
+  "name": "Marca",
+  "title": "Marca",
   "uom": "NA"
  }
 ]

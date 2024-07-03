@@ -18,6 +18,10 @@ class GMAsset(Document):
 
     # Join the values with commas
     search_index = ', '.join(search_terms)
+    
+    # Truncate the search index to 140 characters
+    if len(search_index) > 140:
+      search_index = search_index[:137] + '...'
 
     # Update the search_index field directly in the database to avoid recursion
     frappe.db.set_value('GM Asset', self.name, 'search_index', search_index)

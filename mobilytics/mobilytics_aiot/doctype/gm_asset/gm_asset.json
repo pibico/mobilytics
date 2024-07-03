@@ -19,8 +19,8 @@
   "id_asset",
   "cb_01",
   "address_location",
-  "search_index",
   "sb_01",
+  "search_index",
   "data_sheet"
  ],
  "fields": [
@@ -135,7 +135,7 @@
    "table_fieldname": "assets_to_review"
   }
  ],
- "modified": "2024-07-03 13:26:49.573500",
+ "modified": "2024-07-03 22:28:48.660121",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",

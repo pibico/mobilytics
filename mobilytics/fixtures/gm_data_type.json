@@ -12,9 +12,9 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-02 13:36:58.753721",
-  "name": "Tipo",
-  "title": "Tipo",
+  "modified": "2024-07-01 22:40:07.568793",
+  "name": "Año Último Retimbrado",
+  "title": "Año Último Retimbrado",
   "uom": "Nos."
  },
  {
@@ -39,9 +39,27 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 22:40:07.568793",
-  "name": "Año Último Retimbrado",
-  "title": "Año Último Retimbrado",
+  "modified": "2024-07-02 13:36:58.753721",
+  "name": "Tipo",
+  "title": "Tipo",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:22.487799",
+  "name": "Tipo Instalación",
+  "title": "Tipo Instalación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 12:41:33.079885",
+  "name": "Año Fabricación",
+  "title": "Año Fabricación",
   "uom": "Nos."
  },
  {
@@ -52,15 +70,6 @@
   "name": "kg Refrigerante",
   "title": "kg Refrigerante",
   "uom": "kg"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:22.487799",
-  "name": "Tipo Instalación",
-  "title": "Tipo Instalación",
-  "uom": "Nos."
  },
  {
   "description": null,
@@ -79,15 +88,6 @@
   "name": "Potencia Frigorífica",
   "title": "Potencia Frigorífica",
   "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-02 12:41:33.079885",
-  "name": "Año Fabricación",
-  "title": "Año Fabricación",
-  "uom": "Nos."
  },
  {
   "description": null,

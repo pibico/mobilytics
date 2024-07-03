@@ -201,21 +201,6 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.112249",
-  "name": "Bombas ACS",
-  "prefix": "BOM",
-  "prefix_counter": 17,
-  "serial": "BOM",
-  "system": null,
-  "title": "Bombas ACS"
- },
- {
-  "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
   "modified": "2024-01-01 21:01:06.119024",
   "name": "Bateria de condensadores",
   "prefix": "BTC",
@@ -448,21 +433,6 @@
   "serial": "ColumnaSec",
   "system": null,
   "title": "PCI Columna Seca"
- },
- {
-  "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.282298",
-  "name": "Equipos Compactos",
-  "prefix": "COM",
-  "prefix_counter": 63,
-  "serial": "COM",
-  "system": null,
-  "title": "Equipos Compactos"
  },
  {
   "asset_family": null,
@@ -706,21 +676,6 @@
  },
  {
   "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.481726",
-  "name": "PCI Extintores",
-  "prefix": "Ext.",
-  "prefix_counter": 49,
-  "serial": "Extintores",
-  "system": null,
-  "title": "PCI Extintores"
- },
- {
-  "asset_family": null,
   "digits": 6,
   "disable": 0,
   "docstatus": 0,
@@ -913,21 +868,6 @@
   "serial": "INTCAPSA",
   "system": null,
   "title": "CAPSA Uds. Interiores"
- },
- {
-  "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.609309",
-  "name": "Mediciones de temperaturas",
-  "prefix": "MEDICION",
-  "prefix_counter": 37,
-  "serial": "MEDICION",
-  "system": null,
-  "title": "Mediciones de temperaturas"
  },
  {
   "asset_family": null,
@@ -1425,21 +1365,6 @@
   "title": "Vaso de Expansión"
  },
  {
-  "asset_family": "RITE-UVE",
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 22:08:22.197828",
-  "name": "Ventiladores impulsión",
-  "prefix": "VTI",
-  "prefix_counter": 61,
-  "serial": "VTI",
-  "system": null,
-  "title": "Ventiladores impulsión"
- },
- {
   "asset_family": null,
   "digits": 4,
   "disable": 0,
@@ -1453,6 +1378,21 @@
   "serial": "Hidrantes",
   "system": null,
   "title": "PCI Hidrantes y válvulas"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.112249",
+  "name": "Bombas ACS",
+  "prefix": "BOM",
+  "prefix_counter": 17,
+  "serial": "BOM",
+  "system": null,
+  "title": "Bombas ACS"
  },
  {
   "asset_family": null,
@@ -1483,6 +1423,21 @@
   "serial": "CND",
   "system": null,
   "title": "Conductos"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.282298",
+  "name": "Equipos Compactos",
+  "prefix": "COM",
+  "prefix_counter": 63,
+  "serial": "COM",
+  "system": null,
+  "title": "Equipos Compactos"
  },
  {
   "asset_family": null,
@@ -1575,6 +1530,21 @@
   "title": "Válvulas"
  },
  {
+  "asset_family": "RITE-UVE",
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 22:08:22.197828",
+  "name": "Ventiladores impulsión",
+  "prefix": "VTI",
+  "prefix_counter": 61,
+  "serial": "VTI",
+  "system": null,
+  "title": "Ventiladores impulsión"
+ },
+ {
   "asset_family": null,
   "digits": 6,
   "disable": 0,
@@ -1620,34 +1590,34 @@
   "title": "Iluminación y emergencias"
  },
  {
-  "asset_family": "RITE-UVE",
-  "digits": 6,
+  "asset_family": null,
+  "digits": 4,
   "disable": 0,
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 22:08:35.563812",
-  "name": "Ventiladores extractores",
-  "prefix": "VTE",
-  "prefix_counter": 77,
-  "serial": "VTE",
+  "modified": "2024-01-01 21:01:06.481726",
+  "name": "PCI Extintores",
+  "prefix": "Ext.",
+  "prefix_counter": 49,
+  "serial": "Extintores",
   "system": null,
-  "title": "Ventiladores extractores"
+  "title": "PCI Extintores"
  },
  {
   "asset_family": null,
-  "digits": 6,
+  "digits": 4,
   "disable": 0,
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.317031",
-  "name": "Central de Detección",
-  "prefix": "CTI",
-  "prefix_counter": 58,
-  "serial": "CTI",
+  "modified": "2024-01-01 21:01:06.609309",
+  "name": "Mediciones de temperaturas",
+  "prefix": "MEDICION",
+  "prefix_counter": 37,
+  "serial": "MEDICION",
   "system": null,
-  "title": "Central de Detección"
+  "title": "Mediciones de temperaturas"
  },
  {
   "asset_family": null,
@@ -1663,6 +1633,21 @@
   "serial": "CEL",
   "system": null,
   "title": "Cuadros eléctricos"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.317031",
+  "name": "Central de Detección",
+  "prefix": "CTI",
+  "prefix_counter": 58,
+  "serial": "CTI",
+  "system": null,
+  "title": "Central de Detección"
  },
  {
   "asset_family": null,
@@ -1710,19 +1695,19 @@
   "title": "AFS"
  },
  {
-  "asset_family": null,
+  "asset_family": "RITE-UVE",
   "digits": 6,
   "disable": 0,
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.413559",
-  "name": "Enfriadora Unidad Exterior de menos de 70",
-  "prefix": "ENFE7",
-  "prefix_counter": 278,
-  "serial": "ENFE70",
+  "modified": "2024-01-01 22:08:35.563812",
+  "name": "Ventiladores extractores",
+  "prefix": "VTE",
+  "prefix_counter": 77,
+  "serial": "VTE",
   "system": null,
-  "title": "Enfriadora Unidad Exterior de menos de 70"
+  "title": "Ventiladores extractores"
  },
  {
   "asset_family": null,
@@ -1746,13 +1731,13 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.502777",
-  "name": "Fancoils - Unidad interior de menos de 70 kw",
-  "prefix": "FIE7",
-  "prefix_counter": 448,
-  "serial": "FIE7",
-  "system": null,
-  "title": "Fancoils - Unidad interior de menos de 70 kw"
+  "modified": "2024-01-02 18:37:19.360289",
+  "name": "Acumuladores",
+  "prefix": "ACU",
+  "prefix_counter": 52,
+  "serial": "ACU",
+  "system": "HVAC",
+  "title": "Acumuladores"
  },
  {
   "asset_family": null,
@@ -1761,13 +1746,28 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-02 18:37:19.360289",
-  "name": "Acumuladores",
-  "prefix": "ACU",
-  "prefix_counter": 52,
-  "serial": "ACU",
-  "system": "HVAC",
-  "title": "Acumuladores"
+  "modified": "2024-01-01 21:01:06.413559",
+  "name": "Enfriadora Unidad Exterior de menos de 70",
+  "prefix": "ENFE7",
+  "prefix_counter": 278,
+  "serial": "ENFE70",
+  "system": null,
+  "title": "Enfriadora Unidad Exterior de menos de 70"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.502777",
+  "name": "Fancoils - Unidad interior de menos de 70 kw",
+  "prefix": "FIE7",
+  "prefix_counter": 448,
+  "serial": "FIE7",
+  "system": null,
+  "title": "Fancoils - Unidad interior de menos de 70 kw"
  },
  {
   "asset_family": null,

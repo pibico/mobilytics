@@ -48,3 +48,19 @@ def crud_work_order(operation, parent, child_table, child_data):
 
   else:
     return {"error": "Invalid operation"}
+
+@frappe.whitelist()
+def get_first_related_project(address):
+  if not address:
+    return None
+  
+  # Query to get the first parent Project name from GM Location Item child table
+  project_name = frappe.db.sql("""
+    SELECT parent
+    FROM `tabGM Location Item`
+    WHERE address=%s
+    AND parenttype='Project'
+    LIMIT 1
+  """, address, as_dict=True)
+  
+  return project_name[0]['parent'] if project_name else None

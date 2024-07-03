@@ -2,7 +2,28 @@
 // For license information, please see license.txt
 
 frappe.ui.form.on('GM Asset', {
-	refresh: function(frm) {
+	onload: function(frm) {
+    if (frm.doc.address && !frm.doc.project) {
+      // Call the server-side method to get related projects
+      frappe.call({
+        method: "mobilytics.gmao_settings.utils.get_first_related_project",
+        args: {
+          address: frm.doc.address
+        },
+        callback: function(response) {
+          if (response.message) {
+            const project_name = response.message
+            frm.set_value('project', project_name);
+            frm.refresh_field('project');
+          }
+        },
+        error: function(err) {
+          console.error("Error fetching related project:", err);
+        }
+      });
+    }
+  },
+  refresh: function(frm) {
     if(!frm.doc.__islocal && frm.doc.address) {
       frappe.db.get_doc("Address", frm.doc.address).then(address => {
         // Fallback for undefined fields with empty string
@@ -26,6 +47,27 @@ frappe.ui.form.on('GM Asset', {
         frm.save();
       }).catch(err => {
         console.error("Error fetching address:", err);
+      });
+    }
+  },
+  address: function(frm) {
+    if (frm.doc.address) {
+      // Call the server-side method to get related projects
+      frappe.call({
+        method: "mobilytics.gmao_settings.utils.get_first_related_project",
+        args: {
+          address: frm.doc.address
+        },
+        callback: function(response) {
+          if (response.message) {
+            const project_name = response.message
+            frm.set_value('project', project_name);
+            frm.refresh_field('project');
+          }
+        },
+        error: function(err) {
+          console.error("Error fetching related project:", err);
+        }
       });
     }
   }

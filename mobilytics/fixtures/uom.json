@@ -39,15 +39,6 @@
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2024-02-16 20:00:57.603075",
-  "must_be_whole_number": 1,
-  "name": "Nos.",
-  "uom_name": "Nos."
- },
- {
-  "docstatus": 0,
-  "doctype": "UOM",
-  "enabled": 1,
   "modified": "2024-02-16 20:00:57.603699",
   "must_be_whole_number": 1,
   "name": "Pair",
@@ -637,15 +628,6 @@
   "must_be_whole_number": 0,
   "name": "Quintal",
   "uom_name": "Quintal"
- },
- {
-  "docstatus": 0,
-  "doctype": "UOM",
-  "enabled": 1,
-  "modified": "2024-02-16 20:00:57.667493",
-  "must_be_whole_number": 0,
-  "name": "Kg",
-  "uom_name": "Kg"
  },
  {
   "docstatus": 0,
@@ -2203,5 +2185,32 @@
   "must_be_whole_number": 0,
   "name": "Ud.",
   "uom_name": "Ud."
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-02-16 20:00:57.667493",
+  "must_be_whole_number": 0,
+  "name": "kg",
+  "uom_name": "kg"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-02-16 20:00:57.603075",
+  "must_be_whole_number": 1,
+  "name": "Nos.",
+  "uom_name": "Nos."
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-07-01 19:45:47.767437",
+  "must_be_whole_number": 0,
+  "name": "kW",
+  "uom_name": "kW"
  }
 ]

@@ -241,20 +241,6 @@
   "bulletin": "RD 178/2021 de 23/03/21 modificando RD 1027/2007 de 20/07/27",
   "datasheet": [],
   "date": "2021-03-23",
-  "description": "Recuperadores de energía aire-aire",
-  "docstatus": 0,
-  "doctype": "GM Asset Family",
-  "identifier": "13",
-  "modified": "2024-01-01 22:07:48.358536",
-  "name": "RITE-REAA",
-  "readings": [],
-  "standard": "RITE",
-  "title": "REAA"
- },
- {
-  "bulletin": "RD 178/2021 de 23/03/21 modificando RD 1027/2007 de 20/07/27",
-  "datasheet": [],
-  "date": "2021-03-23",
   "description": "Filtros de aire",
   "docstatus": 0,
   "doctype": "GM Asset Family",
@@ -404,5 +390,19 @@
   "readings": [],
   "standard": "RITE",
   "title": "GCCL"
+ },
+ {
+  "bulletin": "RD 178/2021 de 23/03/21 modificando RD 1027/2007 de 20/07/27",
+  "datasheet": [],
+  "date": "2021-03-23",
+  "description": "Recuperadores de energía aire-aire",
+  "docstatus": 0,
+  "doctype": "GM Asset Family",
+  "identifier": "13",
+  "modified": "2024-01-01 22:07:48.358536",
+  "name": "RITE-REAA",
+  "readings": [],
+  "standard": "RITE",
+  "title": "REAA"
  }
 ]

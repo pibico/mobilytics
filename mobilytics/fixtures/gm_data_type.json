@@ -12,19 +12,82 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:20.155147",
-  "name": "Capacidad de Deshumidificación",
-  "title": "Capacidad de Deshumidificación",
-  "uom": "l/h"
+  "modified": "2024-07-02 13:36:58.753721",
+  "name": "Tipo",
+  "title": "Tipo",
+  "uom": "Nos."
  },
  {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:36.705364",
-  "name": "Fecha de Fabricación",
-  "title": "Fecha de Fabricación",
-  "uom": "NA"
+  "modified": "2024-07-02 14:53:25.249891",
+  "name": "Numero lazos/zonas",
+  "title": "Numero lazos/zonas",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 14:53:46.603559",
+  "name": "Cobertura instalación",
+  "title": "Cobertura instalación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 22:40:07.568793",
+  "name": "Año Último Retimbrado",
+  "title": "Año Último Retimbrado",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:44:39.664651",
+  "name": "kg Refrigerante",
+  "title": "kg Refrigerante",
+  "uom": "kg"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:22.487799",
+  "name": "Tipo Instalación",
+  "title": "Tipo Instalación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:46:29.366487",
+  "name": "Potencia Frigorífica",
+  "title": "Potencia Frigorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 12:41:33.079885",
+  "name": "Año Fabricación",
+  "title": "Año Fabricación",
+  "uom": "Nos."
  },
  {
   "description": null,

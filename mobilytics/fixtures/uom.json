@@ -1074,15 +1074,6 @@
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2024-02-16 20:00:57.709456",
-  "must_be_whole_number": 0,
-  "name": "Bar",
-  "uom_name": "Bar"
- },
- {
-  "docstatus": 0,
-  "doctype": "UOM",
-  "enabled": 1,
   "modified": "2024-02-16 20:00:57.710058",
   "must_be_whole_number": 0,
   "name": "Foot Of Water",
@@ -2185,6 +2176,24 @@
   "must_be_whole_number": 0,
   "name": "NA",
   "uom_name": "NA"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-07-04 09:38:00.599553",
+  "must_be_whole_number": 0,
+  "name": "m3/h",
+  "uom_name": "m3/h"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-02-16 20:00:57.709456",
+  "must_be_whole_number": 0,
+  "name": "bar",
+  "uom_name": "bar"
  },
  {
   "docstatus": 0,

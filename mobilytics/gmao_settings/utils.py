@@ -66,6 +66,27 @@ def get_first_related_project(address):
   return project_name[0]['parent'] if project_name else None
 
 @frappe.whitelist()
+def get_addresses_from_project(project):
+  if not project:
+    return []
+  
+  # Query to get the addresses in the parent Project name from GM Location Item child table
+  addresses = frappe.db.sql("""
+    SELECT 
+      address
+    FROM 
+      `tabGM Location Item`
+    WHERE 
+      parent=%s
+      AND parenttype='Project'
+  """, project, as_dict=False)
+  
+  # Flatten the list of tuples
+  addresses = [addr[0] for addr in addresses]
+  
+  return addresses
+
+@frappe.whitelist()
 def get_new_id_asset(preffix):
   if not preffix:
     frappe.throw("Preffix is required")

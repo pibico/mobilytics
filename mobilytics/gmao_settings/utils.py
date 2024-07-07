@@ -64,3 +64,28 @@ def get_first_related_project(address):
   """, address, as_dict=True)
   
   return project_name[0]['parent'] if project_name else None
+
+@frappe.whitelist()
+def get_new_id_asset(preffix):
+  if not preffix:
+    frappe.throw("Preffix is required")
+
+  # Fetch all assets with the same prefix
+  existing_assets = frappe.get_all('GM Asset', filters={'preffix': preffix}, fields=['id_asset'])
+
+  # Extract the numeric part of id_asset and find the maximum
+  max_id = 0
+  for asset in existing_assets:
+    id_asset = asset.id_asset
+    try:
+      numeric_part = int(id_asset.replace(preffix, ''))
+      if numeric_part > max_id:
+        max_id = numeric_part
+    except ValueError:
+      continue
+
+  # Increment the maximum ID by 1 and format with leading zeros
+  new_id = max_id + 1
+  new_id_asset = f"{preffix}{new_id:06d}"
+  
+  return new_id_asset

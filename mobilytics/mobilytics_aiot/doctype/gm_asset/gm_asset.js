@@ -70,5 +70,35 @@ frappe.ui.form.on('GM Asset', {
         }
       });
     }
+  },
+  preffix: function(frm) {
+    if (frm.doc.preffix) {
+      frappe.call({
+        method: 'mobilytics.gmao_settings.utils.get_new_id_asset',
+        args: {
+          preffix: frm.doc.preffix
+        },
+        callback: function(r) {
+          if (r.message) {
+            frm.set_value('id_asset', r.message);
+          }
+        }
+      });
+    }
+  },
+  validate: function(frm) {
+    if (!frm.doc.id_asset && frm.doc.preffix) {
+      frappe.call({
+        method: 'mobilytics.gmao_settings.utils.get_new_id_asset',
+        args: {
+          preffix: frm.doc.preffix
+        },
+        callback: function(r) {
+          if (r.message) {
+            frm.set_value('id_asset', r.message);
+          }
+        }
+      });
+    }
   }
 });

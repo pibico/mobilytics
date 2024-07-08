@@ -36,15 +36,6 @@
   "title": "Cuatrienal"
  },
  {
-  "abbreviation": "10A",
-  "days": 3650,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.821302",
-  "name": "10A-10 años",
-  "title": "10 años"
- },
- {
   "abbreviation": "15A",
   "days": 5475,
   "docstatus": 0,
@@ -124,5 +115,14 @@
   "modified": "2024-01-01 20:10:23.148384",
   "name": "S-Semestral",
   "title": "Semestral"
+ },
+ {
+  "abbreviation": "10A",
+  "days": 3650,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.821302",
+  "name": "10A-10 años",
+  "title": "10 años"
  }
 ]

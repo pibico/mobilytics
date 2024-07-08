@@ -50,6 +50,44 @@ frappe.ui.form.on('GM Asset', {
       });
     }
   },
+  project: function(frm) {
+    if (frm.doc.project) {
+      frm.set_value('address', null);
+      frappe.call({
+        method: 'mobilytics.gmao_settings.utils.get_addresses_from_project',
+        args: {
+          project: frm.doc.project
+        },
+        callback: function(r) {
+          if (r.message && r.message.length > 0) {
+            frm.set_query('address', function() {
+              return {
+                filters: [
+                  ['name', 'in', r.message]
+                ]
+              };
+            });
+          } else {
+            frm.set_query('address', function() {
+              return {
+                filters: {
+                  name: ''
+                }
+              };
+            });
+          }
+        }
+      });
+    } else {
+      frm.set_query('address', function() {
+        return {
+          filters: {
+            name: ''
+          }
+        };
+      });
+    }
+  },
   address: function(frm) {
     if (frm.doc.address) {
       // Call the server-side method to get related projects

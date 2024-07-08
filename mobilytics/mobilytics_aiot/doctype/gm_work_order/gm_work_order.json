@@ -14,27 +14,30 @@
   "project",
   "project_code",
   "project_name",
-  "work_priority",
-  "work_status",
   "address",
+  "responsible",
   "cb_details",
   "intervention",
-  "responsible",
-  "resource_name",
   "start_intervention",
   "end_intervention",
   "maintenance_type",
   "abbreviation",
   "schedule_type",
   "work_order_number",
-  "duration",
+  "work_priority",
+  "work_status",
+  "resource_name",
   "manpower_tab",
   "sb_01",
+  "duration",
   "workers_assigned",
   "project_tab",
   "sb_project",
   "customer",
+  "latitude",
+  "longitude",
   "cb_01",
+  "address_html",
   "assets_tab",
   "sb_02",
   "assets_to_review",
@@ -288,7 +291,7 @@
   {
    "fieldname": "return",
    "fieldtype": "HTML",
-   "options": "<div style=\"display: flex; justify-content: flex-end;\">\n  <a class=\"btn btn-sm btn-warning\" href=\"/app/mobilytics-aiot/\">Regresar</a>\n</div>"
+   "options": "<div style=\"display: flex; justify-content: flex-start;\">\n  <a class=\"btn btn-sm btn-warning\" href=\"/app/mobilytics-aiot/\">Regresar</a>\n</div>"
   },
   {
    "fieldname": "section_break_thbn",
@@ -306,12 +309,29 @@
    "fieldname": "signatures_tab",
    "fieldtype": "Tab Break",
    "label": "Signatures"
+  },
+  {
+   "fetch_from": "address.ai_latitude",
+   "fieldname": "latitude",
+   "fieldtype": "Data",
+   "label": "Latitude"
+  },
+  {
+   "fetch_from": "address.ai_longitude",
+   "fieldname": "longitude",
+   "fieldtype": "Data",
+   "label": "Longitude"
+  },
+  {
+   "fieldname": "address_html",
+   "fieldtype": "HTML",
+   "label": "Address Details"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-07-08 01:26:29.147245",
+ "modified": "2024-07-08 14:44:34.594936",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",
@@ -357,6 +377,7 @@
    "write": 1
   }
  ],
+ "search_fields": "project, project_name, address",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

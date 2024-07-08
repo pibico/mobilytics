@@ -110,3 +110,26 @@ def get_new_id_asset(preffix):
   new_id_asset = f"{preffix}{new_id:06d}"
   
   return new_id_asset
+
+@frappe.whitelist()
+def create_inspection_log(work_order, project, project_name, address, asset, maintenance_type, schedule, asset_class, inspection_date):
+  # Fetch the first available asset_range based on the asset_class
+  asset_range = frappe.db.get_value('GM Asset Range', {'asset_class': asset_class}, 'name')
+  if not asset_range:
+    frappe.throw(_("No Asset Range found for Asset Class: {0}").format(asset_class))
+  
+  # Create a new GM Inspection Log document
+  doc = frappe.get_doc({
+    'doctype': 'GM Inspection Log',
+    'work_order': work_order,
+    'project': project,
+    'project_name': project_name,
+    'address': address,
+    'asset': asset,
+    'maintenance_type': maintenance_type,
+    'asset_range': asset_range,
+    'inspection_date': inspection_date
+  })
+  doc.insert()
+  frappe.db.commit()
+  return doc.name

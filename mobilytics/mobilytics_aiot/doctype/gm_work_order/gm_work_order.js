@@ -1,9 +1,26 @@
 frappe.ui.form.on('GM Work Order', {
+  onload: function(frm) {
+    setup_address_query(frm);
+    fill_address(frm);
+  },
   refresh: function(frm) {
     set_asset_query(frm);
     set_inspection_log_query(frm);
     setup_fill_assets_button(frm);
     setup_address_query(frm);
+    fill_address(frm);
+    // Custom script to add button in child table rows
+    frm.fields_dict['assets_to_review'].grid.add_custom_button(__('Create Inspection Log'), function() {
+      const selected_rows = frm.fields_dict['assets_to_review'].grid.get_selected_children();
+      if (selected_rows.length > 0) {
+        selected_rows.forEach(row => {
+          console.log(row);
+          create_inspection_log(frm, row);
+        });
+      } else {
+        frappe.msgprint(__('Please select at least one row in the Assets to Review table.'));
+      }
+    });
   },
   maintenance_type: function(frm) {
     generate_work_order_number(frm);
@@ -15,20 +32,75 @@ frappe.ui.form.on('GM Work Order', {
     }
   },
   project: function(frm) {
+    frm.set_value('address', null);
     setup_address_query(frm);
+  },
+  address: function(frm) {
+    fill_address(frm);
   }
 });
-//
+
+function create_inspection_log(frm, row) {
+  
+  frappe.call({
+    method: 'mobilytics.gmao_settings.utils.create_inspection_log',
+    args: {
+      work_order: frm.doc.name,
+      project: frm.doc.project,
+      project_name: frm.doc.project_name,
+      address: frm.doc.address,
+      asset: row.asset,
+      schedule: null,
+      asset_class: row.asset_class,
+      maintenance_type: frm.doc.maintenance_type,
+      inspection_date: frm.doc.start_intervention
+    },
+    callback: function(response) {
+      if (response.message) {
+        frappe.msgprint(__('Inspection Log created successfully: ' + response.message));
+      }
+    }
+  });
+}
+
+function fill_address(frm) {
+  if (frm.doc.address) {
+    frappe.call({
+      method: 'frappe.client.get',
+      args: {
+        doctype: 'Address',
+        name: frm.doc.address
+      },
+      callback: function(r) {
+        if (r.message) {
+          let address = r.message;
+          let address_details = `
+            <h4 class="m-0 p-0">${__("Address")}</h4>
+            <p class="m-0 p-0">${address.address_line1 || ''}<br>
+              ${address.address_line2 || ''}<br>
+              ${address.city || ''}<br>
+              ${address.state || ''}<br>
+              ${address.pincode || ''}</p>
+          `;
+          frm.fields_dict.address_html.$wrapper.html(address_details);
+        }
+      }
+    });
+  } else {
+    frm.fields_dict.address_html.$wrapper.html('');
+  }
+}
+
 function set_asset_query(frm) {
   frm.fields_dict['assets_to_review'].grid.get_field('asset').get_query = function() {
     return {
       filters: {
-        'project': frm.doc.project
+        'address': frm.doc.address
       }
     };
   };
 }
-//
+
 function set_inspection_log_query(frm) {
   frm.fields_dict['assets_to_review'].grid.get_field('inspection_log').get_query = function(doc, cdt, cdn) {
     var child = locals[cdt][cdn];
@@ -41,7 +113,7 @@ function set_inspection_log_query(frm) {
     return { filters: filters };
   };
 }
-//
+
 function setup_fill_assets_button(frm) {
   frm.add_custom_button(__('Fill Assets'), function() {
     if (!frm.doc.project) {
@@ -49,9 +121,9 @@ function setup_fill_assets_button(frm) {
       return;
     }
     frappe.db.get_list('GM Asset', {
-      fields: ['name', 'asset_name', 'location'],
+      fields: ['name', 'id_asset', 'search_index'],
       filters: {
-        'project': frm.doc.project
+        'address': frm.doc.address
       },
       limit: 3000
     }).then(assets => {
@@ -60,17 +132,16 @@ function setup_fill_assets_button(frm) {
         assets.forEach(asset => {
           const child = frm.add_child('assets_to_review');
           child.asset = asset.name;
-          child.asset_name = asset.asset_name;
-          child.location = asset.location;
+          child.search_index = asset.search_index;
         });
         frm.refresh_field('assets_to_review');
       } else {
-        frappe.msgprint(__('No assets found for this project.'));
+        frappe.msgprint(__('No assets found for this project and location.'));
       }
     });
   });
 }
-//
+
 function setup_address_query(frm) {
   if (frm.doc.project) {
     frappe.call({
@@ -108,7 +179,7 @@ function setup_address_query(frm) {
     });
   }
 }
-//
+
 function generate_work_order_number(frm) {
   let abbreviation = frm.doc.abbreviation;
   frappe.db.get_list('GM Work Order', {

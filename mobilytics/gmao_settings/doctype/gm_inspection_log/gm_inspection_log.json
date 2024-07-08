@@ -9,12 +9,12 @@
  "engine": "InnoDB",
  "field_order": [
   "general_data_tab",
+  "work_order",
   "project",
   "project_name",
   "address",
   "asset",
   "asset_group",
-  "work_order",
   "cb_01",
   "maintenance_type",
   "schedule",
@@ -27,6 +27,7 @@
  ],
  "fields": [
   {
+   "fetch_from": "work_order.project",
    "fieldname": "project",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -44,7 +45,7 @@
    "read_only": 1
   },
   {
-   "fetch_from": "project.gm_address",
+   "fetch_from": "work_order.address",
    "fieldname": "address",
    "fieldtype": "Link",
    "label": "Address",
@@ -70,6 +71,7 @@
    "fieldtype": "Column Break"
   },
   {
+   "fetch_from": "work_order.maintenance_type",
    "fieldname": "maintenance_type",
    "fieldtype": "Link",
    "label": "Maintenance Type",
@@ -95,8 +97,7 @@
    "fieldname": "inspection_date",
    "fieldtype": "Datetime",
    "in_list_view": 1,
-   "label": "Fecha de Cierre",
-   "reqd": 1
+   "label": "Fecha de Cierre"
   },
   {
    "fieldname": "general_data_tab",
@@ -118,7 +119,8 @@
    "fieldname": "work_order",
    "fieldtype": "Link",
    "label": "Work Order",
-   "options": "GM Work Order"
+   "options": "GM Work Order",
+   "reqd": 1
   },
   {
    "fetch_from": "work_order.work_description",
@@ -133,7 +135,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-03-03 12:38:38.735004",
+ "modified": "2024-07-08 13:59:16.107463",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Inspection Log",

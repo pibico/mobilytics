@@ -178,3 +178,19 @@ def fill_assets(work_order, selected_assets):
   frappe.db.commit()
 
   return 'Assets and Inspection Logs added successfully.'
+
+@frappe.whitelist()
+def fetch_maintenance_activities(work_order, asset, asset_range):
+  work_order_doc = frappe.get_doc('GM Work Order', work_order)
+  asset_doc = frappe.get_doc('GM Asset', asset)
+  asset_class = asset_doc.id_asset_class
+
+  if not asset_class:
+    frappe.throw(f"Asset class not found for asset {asset}")
+
+  schedule_types = [item.schedule_type for item in work_order_doc.schedule_type]
+
+  # Fetch plan items from the asset range that match the schedule types
+  plan_items = frappe.get_all('GM Plan Item', filters={'parent': asset_range, 'schedule': ['in', schedule_types]}, fields=['schedule', 'activity', 'def_value', 'remarks'])
+
+  return plan_items

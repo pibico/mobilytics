@@ -9,8 +9,8 @@ class GMAsset(Document):
   def on_update(self):
     self.update_search_index()
 
-  def before_insert(self):
-    self.generate_id_asset()
+  #def before_insert(self):
+  #  self.generate_id_asset()
 
   def update_search_index(self):
     search_terms = []

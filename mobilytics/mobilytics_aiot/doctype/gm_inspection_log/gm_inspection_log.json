@@ -2,49 +2,25 @@
  "actions": [],
  "allow_import": 1,
  "allow_rename": 1,
- "autoname": "format:{inspection_date}.{asset}.{####}",
+ "autoname": "format:{YY}{MM}{DD}.{asset}.{####}",
  "creation": "2024-02-16 11:29:49.811729",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
-  "project",
-  "project_name",
-  "address",
-  "asset",
-  "asset_group",
-  "cb_01",
+  "general_data_tab",
+  "work_order",
   "maintenance_type",
-  "schedule",
+  "asset",
+  "asset_class",
   "asset_range",
-  "inspection_date"
+  "cb_01",
+  "work_description",
+  "activities_tab",
+  "section_break_ewvt",
+  "table_qbum"
  ],
  "fields": [
-  {
-   "fieldname": "project",
-   "fieldtype": "Link",
-   "in_list_view": 1,
-   "in_standard_filter": 1,
-   "label": "Project",
-   "options": "Project",
-   "reqd": 1
-  },
-  {
-   "fetch_from": "project.project_name",
-   "fieldname": "project_name",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "Project Name",
-   "read_only": 1
-  },
-  {
-   "fetch_from": "project.gm_address",
-   "fieldname": "address",
-   "fieldtype": "Link",
-   "label": "Address",
-   "options": "Address",
-   "read_only": 1
-  },
   {
    "fieldname": "asset",
    "fieldtype": "Link",
@@ -53,52 +29,75 @@
    "reqd": 1
   },
   {
+   "fieldname": "cb_01",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "work_order.maintenance_type",
+   "fieldname": "maintenance_type",
+   "fieldtype": "Link",
+   "label": "Maintenance Type",
+   "options": "GM Maintenance Type",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.maintenance_type==='Preventivo';",
+   "fieldname": "asset_range",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Asset Range",
+   "mandatory_depends_on": "eval:doc.maintenance_type==='Preventivo';",
+   "options": "GM Asset Range"
+  },
+  {
+   "fieldname": "general_data_tab",
+   "fieldtype": "Tab Break",
+   "label": "General Data"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "GM Work Order",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.maintenance_type==='Preventivo';",
    "fetch_from": "asset.id_asset_class",
-   "fieldname": "asset_group",
+   "fieldname": "asset_class",
    "fieldtype": "Data",
    "label": "Asset Class",
    "read_only": 1
   },
   {
-   "fieldname": "cb_01",
-   "fieldtype": "Column Break"
+   "fieldname": "work_description",
+   "fieldtype": "Small Text",
+   "label": "Work Description"
   },
   {
-   "fieldname": "maintenance_type",
-   "fieldtype": "Link",
-   "label": "Maintenance Type",
-   "options": "GM Maintenance Type",
-   "reqd": 1
+   "depends_on": "eval:doc.maintenance_type===\"Preventivo\";",
+   "fieldname": "activities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activities"
   },
   {
-   "fieldname": "schedule",
-   "fieldtype": "Link",
-   "in_list_view": 1,
-   "label": "Maintenance Schedule",
-   "options": "GM Preventive Maintenance"
+   "fieldname": "section_break_ewvt",
+   "fieldtype": "Section Break"
   },
   {
-   "fieldname": "asset_range",
-   "fieldtype": "Link",
-   "in_list_view": 1,
-   "label": "Asset Range",
-   "options": "GM Asset Range",
-   "reqd": 1
-  },
-  {
-   "fieldname": "inspection_date",
-   "fieldtype": "Date",
-   "in_list_view": 1,
-   "label": "Fecha de Inspecci\u00f3n",
-   "reqd": 1
+   "fieldname": "table_qbum",
+   "fieldtype": "Table",
+   "label": "Maintenance Activities",
+   "options": "GM Log Item"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-02-16 11:38:21.093347",
+ "modified": "2024-07-08 20:38:58.992604",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Inspection Log",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -141,5 +140,6 @@
   }
  ],
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

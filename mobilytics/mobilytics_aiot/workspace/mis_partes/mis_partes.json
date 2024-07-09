@@ -18,7 +18,7 @@
  "is_hidden": 0,
  "label": "Mis Partes",
  "links": [],
- "modified": "2024-06-05 19:05:28.912523",
+ "modified": "2024-07-08 18:05:14.515952",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mis Partes",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 14.0,
+ "sequence_id": 11.0,
  "shortcuts": [],
  "title": "Mis Partes"
 }

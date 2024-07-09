@@ -18,7 +18,7 @@
  "is_hidden": 0,
  "label": "Mis \u00d3rdenes",
  "links": [],
- "modified": "2024-06-05 19:05:28.947833",
+ "modified": "2024-07-08 18:05:14.560928",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mis \u00d3rdenes",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 15.0,
+ "sequence_id": 12.0,
  "shortcuts": [],
  "title": "Mis \u00d3rdenes"
 }

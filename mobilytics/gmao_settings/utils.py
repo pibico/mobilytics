@@ -112,24 +112,69 @@ def get_new_id_asset(preffix):
   return new_id_asset
 
 @frappe.whitelist()
-def create_inspection_log(work_order, project, project_name, address, asset, maintenance_type, schedule, asset_class, inspection_date):
-  # Fetch the first available asset_range based on the asset_class
-  asset_range = frappe.db.get_value('GM Asset Range', {'asset_class': asset_class}, 'name')
-  if not asset_range:
-    frappe.throw(_("No Asset Range found for Asset Class: {0}").format(asset_class))
-  
-  # Create a new GM Inspection Log document
-  doc = frappe.get_doc({
-    'doctype': 'GM Inspection Log',
-    'work_order': work_order,
-    'project': project,
-    'project_name': project_name,
-    'address': address,
-    'asset': asset,
-    'maintenance_type': maintenance_type,
-    'asset_range': asset_range,
-    'inspection_date': inspection_date
-  })
-  doc.insert()
+def get_assets_by_address(address):
+  # Fetch all assets for the given address
+  assets = frappe.get_all('GM Asset', filters={'address': address}, fields=['name'])
+  return assets
+
+@frappe.whitelist()
+def fill_assets(work_order, selected_assets):
+  selected_assets = json.loads(selected_assets)  # Parse the JSON string into a list of dictionaries
+  work_order_doc = frappe.get_doc('GM Work Order', work_order)
+  schedule_types = [item.schedule_type for item in work_order_doc.schedule_type]
+
+  for asset_entry in selected_assets:
+    asset = asset_entry.get('asset')
+    if not asset:
+      continue
+
+    asset_doc = frappe.get_doc('GM Asset', asset)
+    asset_class = asset_doc.id_asset_class  # Use the correct field name
+
+    if not asset_class:
+      continue  # Skip if asset_class is not found
+
+    # Determine the asset range based on is_standard and customer
+    if work_order_doc.is_standard:
+      asset_range_doc = frappe.get_value('GM Asset Range', {'asset_class': asset_class, 'standard': 1}, 'name')
+    else:
+      asset_range_doc = frappe.get_value('GM Asset Range', {'asset_class': asset_class, 'customer': work_order_doc.customer}, 'name')
+
+    if not asset_range_doc:
+      frappe.throw(f"Asset range not found for asset class {asset_class}")
+
+    # Fetch plan items from the asset range that match the schedule types
+    plan_items = frappe.get_all('GM Plan Item', filters={'parent': asset_range_doc, 'schedule': ['in', schedule_types]}, fields=['schedule', 'activity', 'def_value', 'remarks'])
+
+    # Create Inspection Log
+    inspection_log = frappe.new_doc('GM Inspection Log')
+    inspection_log.update({
+      'work_order': work_order_doc.name,
+      'asset': asset,
+      'asset_class': asset_class,
+      'asset_range': asset_range_doc,
+      'maintenance_type': work_order_doc.maintenance_type,
+      'work_description': work_order_doc.work_description
+    })
+
+    # Add plan items to the inspection log's table_qbum
+    for item in plan_items:
+      inspection_log.append('table_qbum', {
+        'maintenance_schedule': item['schedule'],
+        'description': item['activity'],
+        'valor': item['def_value'],
+        'remarks': item['remarks']
+      })
+
+    inspection_log.insert()
+
+    # Add the asset and inspection log to the work order's assets_to_review table
+    work_order_doc.append('assets_to_review', {
+      'asset': asset,
+      'inspection_log': inspection_log.name
+    })
+
+  work_order_doc.save()
   frappe.db.commit()
-  return doc.name
+
+  return 'Assets and Inspection Logs added successfully.'

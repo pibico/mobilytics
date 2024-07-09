@@ -15,10 +15,10 @@
  "icon": "mobilytics",
  "idx": 0,
  "indicator_color": "green",
- "is_hidden": 1,
+ "is_hidden": 0,
  "label": "Mobilytics AIoT",
  "links": [],
- "modified": "2024-06-10 11:08:09.931547",
+ "modified": "2024-07-08 18:05:14.696232",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mobilytics AIoT",
@@ -35,7 +35,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 21.0,
+ "sequence_id": 15.0,
  "shortcuts": [],
  "title": "Mobilytics AIoT"
 }

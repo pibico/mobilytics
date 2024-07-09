@@ -6,21 +6,14 @@ frappe.ui.form.on('GM Work Order', {
   refresh: function(frm) {
     set_asset_query(frm);
     set_inspection_log_query(frm);
-    setup_fill_assets_button(frm);
+    //setup_fill_assets_button(frm);
     setup_address_query(frm);
     fill_address(frm);
-    // Custom script to add button in child table rows
-    frm.fields_dict['assets_to_review'].grid.add_custom_button(__('Create Inspection Log'), function() {
-      const selected_rows = frm.fields_dict['assets_to_review'].grid.get_selected_children();
-      if (selected_rows.length > 0) {
-        selected_rows.forEach(row => {
-          console.log(row);
-          create_inspection_log(frm, row);
-        });
-      } else {
-        frappe.msgprint(__('Please select at least one row in the Assets to Review table.'));
-      }
-    });
+    if (frm.doc.maintenance_type === 'Preventivo') {
+      frm.add_custom_button(__('Fill Assets'), function() {
+        show_fill_assets_dialog(frm);
+      });
+    }
   },
   maintenance_type: function(frm) {
     generate_work_order_number(frm);
@@ -39,30 +32,101 @@ frappe.ui.form.on('GM Work Order', {
     fill_address(frm);
   }
 });
-
-function create_inspection_log(frm, row) {
-  
-  frappe.call({
-    method: 'mobilytics.gmao_settings.utils.create_inspection_log',
-    args: {
-      work_order: frm.doc.name,
-      project: frm.doc.project,
-      project_name: frm.doc.project_name,
-      address: frm.doc.address,
-      asset: row.asset,
-      schedule: null,
-      asset_class: row.asset_class,
-      maintenance_type: frm.doc.maintenance_type,
-      inspection_date: frm.doc.start_intervention
-    },
-    callback: function(response) {
-      if (response.message) {
-        frappe.msgprint(__('Inspection Log created successfully: ' + response.message));
+//
+function show_fill_assets_dialog(frm) {
+  let dialog = new frappe.ui.Dialog({
+    title: 'Select Assets',
+    fields: [
+      {
+        fieldtype: 'Button',
+        fieldname: 'fill_all_assets',
+        label: 'Fill All Assets'
+      },
+      {
+        fieldtype: 'Table',
+        fieldname: 'selected_assets',
+        label: 'Selected Assets',
+        fields: [
+          {
+            fieldtype: 'Link',
+            fieldname: 'asset',
+            options: 'GM Asset',
+            in_list_view: 1,
+            label: 'Asset',
+            get_query: function() {
+              let selected_assets = dialog.fields_dict.selected_assets.grid.get_data().map(row => row.asset);
+              return {
+                filters: [
+                  ['GM Asset', 'address', '=', frm.doc.address],
+                  ['GM Asset', 'name', 'not in', selected_assets]
+                ]
+              };
+            }
+          }
+        ]
       }
+    ],
+    primary_action_label: 'Save',
+    primary_action: function() {
+      let data = dialog.get_values();
+      console.log('Primary action data:', data);
+      fill_assets(frm, data.selected_assets, dialog);
+      dialog.hide();
+    }
+  });
+
+  dialog.fields_dict.fill_all_assets.input.onclick = function() {
+    fill_all_assets(dialog, frm.doc.address);
+  };
+
+  dialog.show();
+}
+
+function fill_all_assets(dialog, address) {
+  frappe.call({
+    method: 'mobilytics.gmao_settings.utils.get_assets_by_address',
+    args: { address: address },
+    callback: function(response) {
+      let assets = response.message;
+      //console.log('Assets fetched by address:', assets);
+      let table = dialog.fields_dict.selected_assets.grid;
+      let data = table.get_data();
+
+      assets.forEach(asset => {
+        data.push({ asset: asset.name });
+        //console.log('Adding new row for asset:', asset.name);
+      });
+
+      table.df.data = data;
+      table.refresh();
+    },
+    error: function(error) {
+      console.error('Error fetching assets by address:', error);
     }
   });
 }
 
+function fill_assets(frm, selected_assets, dialog) {
+  frappe.call({
+    method: 'mobilytics.gmao_settings.utils.fill_assets',
+    args: {
+      work_order: frm.doc.name,
+      selected_assets: JSON.stringify(selected_assets)  // Convert to JSON string
+    },
+    callback: function(response) {
+      //console.log('Fill assets response:', response);
+      if (response.message) {
+        frm.refresh_field('assets_to_review');
+        dialog.hide();
+      }
+    },
+    error: function(error) {
+      console.error('Error filling assets:', error);
+    }
+  });
+}
+
+//
 function fill_address(frm) {
   if (frm.doc.address) {
     frappe.call({
@@ -90,7 +154,7 @@ function fill_address(frm) {
     frm.fields_dict.address_html.$wrapper.html('');
   }
 }
-
+//
 function set_asset_query(frm) {
   frm.fields_dict['assets_to_review'].grid.get_field('asset').get_query = function() {
     return {
@@ -100,20 +164,18 @@ function set_asset_query(frm) {
     };
   };
 }
-
+//
 function set_inspection_log_query(frm) {
   frm.fields_dict['assets_to_review'].grid.get_field('inspection_log').get_query = function(doc, cdt, cdn) {
     var child = locals[cdt][cdn];
-    var filters = {
-      'project': frm.doc.project
-    };
+    var filters = {};
     if (child.asset) {
       filters['asset'] = child.asset;
     }
     return { filters: filters };
   };
 }
-
+//
 function setup_fill_assets_button(frm) {
   frm.add_custom_button(__('Fill Assets'), function() {
     if (!frm.doc.project) {
@@ -141,7 +203,7 @@ function setup_fill_assets_button(frm) {
     });
   });
 }
-
+//
 function setup_address_query(frm) {
   if (frm.doc.project) {
     frappe.call({
@@ -179,7 +241,7 @@ function setup_address_query(frm) {
     });
   }
 }
-
+//
 function generate_work_order_number(frm) {
   let abbreviation = frm.doc.abbreviation;
   frappe.db.get_list('GM Work Order', {

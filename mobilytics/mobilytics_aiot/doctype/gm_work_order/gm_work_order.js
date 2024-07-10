@@ -73,7 +73,7 @@ function show_fill_assets_dialog(frm) {
     primary_action_label: 'Save',
     primary_action: function() {
       let data = dialog.get_values();
-      fill_assets(frm, data.selected_assets, dialog);
+      fill_assets(frm, data.selected_assets);
       dialog.hide();
     }
   });
@@ -87,13 +87,11 @@ function show_fill_assets_dialog(frm) {
 }
 
 function fill_all_assets(dialog, address, asset_classes) {
-  let asset_classes_arg = asset_classes.length > 0 ? JSON.stringify(asset_classes) : null;
-
   frappe.call({
     method: 'mobilytics.gmao_settings.utils.get_assets_by_address',
     args: {
       address: address,
-      asset_classes: asset_classes_arg
+      asset_classes: asset_classes
     },
     callback: function(response) {
       let assets = response.message;
@@ -112,6 +110,7 @@ function fill_all_assets(dialog, address, asset_classes) {
     }
   });
 }
+
 
 function fill_assets(frm, selected_assets, dialog) {
   frappe.call({

@@ -10,6 +10,7 @@
  "field_order": [
   "return",
   "section_break_thbn",
+  "is_standard",
   "work_description",
   "project",
   "project_name",
@@ -21,8 +22,9 @@
   "start_intervention",
   "end_intervention",
   "maintenance_type",
-  "abbreviation",
   "schedule_type",
+  "asset_classes",
+  "abbreviation",
   "work_order_number",
   "work_priority",
   "work_status",
@@ -40,7 +42,6 @@
   "address_html",
   "assets_tab",
   "sb_02",
-  "is_standard",
   "assets_to_review",
   "amended_from",
   "materials_tab",
@@ -333,12 +334,19 @@
    "fieldname": "is_standard",
    "fieldtype": "Check",
    "label": "Is Standard"
+  },
+  {
+   "depends_on": "eval:doc.maintenance_type===\"Preventivo\";",
+   "fieldname": "asset_classes",
+   "fieldtype": "Table MultiSelect",
+   "label": "Asset Classes",
+   "options": "GM Asset Class Item"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-07-09 19:40:22.116019",
+ "modified": "2024-07-10 18:30:05.418301",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

@@ -87,11 +87,13 @@ function show_fill_assets_dialog(frm) {
 }
 
 function fill_all_assets(dialog, address, asset_classes) {
+  let asset_classes_arg = asset_classes.length > 0 ? JSON.stringify(asset_classes) : null;
+
   frappe.call({
     method: 'mobilytics.gmao_settings.utils.get_assets_by_address',
     args: {
       address: address,
-      asset_classes: JSON.stringify(asset_classes)
+      asset_classes: asset_classes_arg
     },
     callback: function(response) {
       let assets = response.message;

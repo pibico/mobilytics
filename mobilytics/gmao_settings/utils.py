@@ -208,3 +208,50 @@ def fetch_maintenance_activities(work_order, asset, asset_range):
   plan_items = frappe.get_all('GM Plan Item', filters={'parent': asset_range, 'schedule': ['in', schedule_types]}, fields=['schedule', 'activity', 'def_value', 'remarks'])
 
   return plan_items
+
+@frappe.whitelist()
+def bulk_update_participants(work_order, participants):
+  try:
+    doc = frappe.get_doc("GM Work Order", work_order)
+    participants = frappe.parse_json(participants)
+        
+    for participant in participants:
+      for i, worker in enumerate(doc.workers_assigned):
+        if worker.name == participant['name']:
+          doc.workers_assigned[i].update({
+            "start_time": participant['start_time'],
+            "finish_time": participant['finish_time'],
+            "sales_qty": participant['sales_qty']
+          })
+          break
+        
+    doc.save()
+    return {"success": True, "message": _("All participants updated successfully")}
+  except Exception as e:
+    frappe.log_error(f"Failed to bulk update participants: {str(e)}")
+    return {"success": False, "message": _("Failed to update participants"), "error": str(e)}
+
+import frappe
+
+@frappe.whitelist()
+def fetch_asset_details(work_order_name):
+  work_order = frappe.get_doc("GM Work Order", work_order_name)
+  assets_data = []
+
+  for asset_item in work_order.assets_to_review:
+    asset = frappe.get_doc("GM Asset", asset_item.asset)
+    asset_data = {
+      "name": asset_item.asset,
+      "asset_inspection": asset_item.inspection_log,
+      "data_sheet": []
+    }
+
+    for data_item in asset.data_sheet:
+      asset_data["data_sheet"].append({
+        "title": data_item.title,
+        "value": data_item.value
+      })
+
+    assets_data.append(asset_data)
+
+  return assets_data

@@ -33,7 +33,10 @@ frappe.ui.form.on('GM Work Order', {
 });
 
 function show_fill_assets_dialog(frm) {
+  let existing_assets = (frm.doc.assets_to_review || []).map(row => row.asset);
+  
   let dialog = new frappe.ui.Dialog({
+    size: 'large',
     title: 'Select Assets',
     fields: [
       {
@@ -54,9 +57,11 @@ function show_fill_assets_dialog(frm) {
             label: 'Asset',
             get_query: function() {
               let selected_assets = dialog.fields_dict.selected_assets.grid.get_data().map(row => row.asset);
+              
               let filters = [
                 ['GM Asset', 'address', '=', frm.doc.address],
-                ['GM Asset', 'name', 'not in', selected_assets]
+                ['GM Asset', 'name', 'not in', selected_assets],
+                ['GM Asset', 'name', 'not in', existing_assets],
               ];
 
               if (frm.doc.asset_classes && frm.doc.asset_classes.length > 0) {
@@ -80,18 +85,19 @@ function show_fill_assets_dialog(frm) {
 
   dialog.fields_dict.fill_all_assets.input.onclick = function() {
     let asset_class_ids = frm.doc.asset_classes ? frm.doc.asset_classes.map(ac => ac.asset_class) : [];
-    fill_all_assets(dialog, frm.doc.address, asset_class_ids);
+    fill_all_assets(dialog, frm.doc.address, asset_class_ids, existing_assets);
   };
 
   dialog.show();
 }
 
-function fill_all_assets(dialog, address, asset_classes) {
+function fill_all_assets(dialog, address, asset_classes, existing_assets) {
   frappe.call({
     method: 'mobilytics.gmao_settings.utils.get_assets_by_address',
     args: {
       address: address,
-      asset_classes: asset_classes
+      asset_classes: JSON.stringify(asset_classes),
+      existing_assets: JSON.stringify(existing_assets)
     },
     callback: function(response) {
       let assets = response.message;
@@ -99,14 +105,24 @@ function fill_all_assets(dialog, address, asset_classes) {
       let data = table.get_data();
 
       assets.forEach(asset => {
-        data.push({ asset: asset.name });
+        if (!data.some(row => row.asset === asset.name)) {
+          data.push({ asset: asset.name });
+        }
       });
 
       table.df.data = data;
       table.refresh();
+      
+      if (assets.length === 0) {
+        frappe.show_alert(__('No new assets found.'));
+      } else {
+        frappe.show_alert(__(`Added ${assets.length} new to the list.`));
+      }
+      
     },
     error: function(error) {
       console.error('Error fetching assets by address:', error);
+      frappe.show_alert('Error fetching assets by address:', error);
     }
   });
 }
@@ -122,7 +138,7 @@ function fill_assets(frm, selected_assets, dialog) {
     callback: function(response) {
       if (response.message) {
         frm.refresh_field('assets_to_review');
-        dialog.hide();
+        //dialog.hide();
       }
     },
     error: function(error) {

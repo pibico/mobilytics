@@ -1791,13 +1791,13 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.413559",
-  "name": "Enfriadora Unidad Exterior de menos de 70",
-  "prefix": "ENFE7",
-  "prefix_counter": 278,
-  "serial": "ENFE70",
+  "modified": "2024-01-01 21:01:06.125917",
+  "name": "Cañeros Fuensanta",
+  "prefix": "Cañeros",
+  "prefix_counter": 238,
+  "serial": "Cañeros",
   "system": null,
-  "title": "Enfriadora Unidad Exterior de menos de 70"
+  "title": "Cañeros Fuensanta"
  },
  {
   "asset_family": null,
@@ -1806,12 +1806,12 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.125917",
-  "name": "Cañeros Fuensanta",
-  "prefix": "Cañeros",
-  "prefix_counter": 238,
-  "serial": "Cañeros",
+  "modified": "2024-01-01 21:01:06.413559",
+  "name": "Enfriadora Unidad Exterior de menos de 70",
+  "prefix": "ENFE7",
+  "prefix_counter": 278,
+  "serial": "ENFE70",
   "system": null,
-  "title": "Cañeros Fuensanta"
+  "title": "Enfriadora Unidad Exterior de menos de 70"
  }
 ]

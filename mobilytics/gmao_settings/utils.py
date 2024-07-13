@@ -112,12 +112,19 @@ def get_new_id_asset(preffix):
   return new_id_asset
 
 @frappe.whitelist()
-def get_assets_by_address(address, asset_classes=None):
+def get_assets_by_address(address, asset_classes=None, existing_assets=None):
   filters = {'address': address}
+    
   if asset_classes:
     asset_classes = json.loads(asset_classes)  # Parse JSON string into a list
-    filters['id_asset_class'] = ['in', asset_classes]
-
+    if asset_classes:  # Only add to filters if the list is not empty
+      filters['id_asset_class'] = ['in', asset_classes]
+    
+  if existing_assets:
+    existing_assets = json.loads(existing_assets)  # Parse JSON string into a list
+    if existing_assets:  # Only add to filters if the list is not empty
+      filters['name'] = ['not in', existing_assets]
+    
   assets = frappe.get_all('GM Asset', filters=filters, fields=['name'])
   return assets
 
@@ -150,7 +157,7 @@ def fill_assets(work_order, selected_assets):
     # Fetch plan items from the asset range that match the schedule types
     plan_items = frappe.get_all('GM Plan Item', filters={'parent': asset_range_doc, 'schedule': ['in', schedule_types]}, fields=['schedule', 'activity', 'def_value', 'remarks'])
 
-    if not plan_items:
+    if not plan_items or len(plan_items) == 0:
       continue
 
     # Create Inspection Log

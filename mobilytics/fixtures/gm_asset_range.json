@@ -1,5 +1,6 @@
 [
  {
+  "address": null,
   "asset_class": "PCI Sistema de Rociadores de Tubería Seca",
   "customer": null,
   "docstatus": 0,
@@ -549,11 +550,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "01Rociador",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Tanque espumógeno atmosférico con proporcionador Venturi",
   "customer": null,
   "docstatus": 0,
@@ -698,11 +701,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "01Tanque",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Sistema de Rociadores de Acción Previa",
   "customer": null,
   "docstatus": 0,
@@ -1252,11 +1257,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "02Rociador",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Tanque espumógeno atmosférico con bomba dosificadora",
   "customer": null,
   "docstatus": 0,
@@ -1446,11 +1453,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "02Tanque",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Tanque espumógeno atmosférico con proporcionador volumétrico",
   "customer": null,
   "docstatus": 0,
@@ -1730,11 +1739,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "03Tanque",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Tanque de membrana",
   "customer": null,
   "docstatus": 0,
@@ -1894,11 +1905,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "04Tanque",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "AFS",
   "customer": null,
   "docstatus": 0,
@@ -1953,11 +1966,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "AFS",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Aerotermos",
   "customer": null,
   "docstatus": 0,
@@ -2057,11 +2072,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "AER",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "tratamiento de aguas grises y pluviales",
   "customer": null,
   "docstatus": 0,
@@ -2371,11 +2388,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "AGP",
   "standard": 1,
   "system": "PTA"
  },
  {
+  "address": null,
   "asset_class": "Autónomos de más de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -2745,11 +2764,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ATA70",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Autónomos de menos de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -2864,11 +2885,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ATE70",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Autonomos RSIF",
   "customer": null,
   "docstatus": 0,
@@ -3148,11 +3171,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "AUR",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Bombas geotermicas",
   "customer": null,
   "docstatus": 0,
@@ -3792,11 +3817,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "BGO",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "BIES",
   "customer": null,
   "docstatus": 0,
@@ -4046,11 +4073,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "BIE",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Bombas ACS",
   "customer": null,
   "docstatus": 0,
@@ -4180,11 +4209,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "BOM",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Bateria de condensadores",
   "customer": null,
   "docstatus": 0,
@@ -4449,11 +4480,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "BTC",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cañeros Fuensanta",
   "customer": null,
   "docstatus": 0,
@@ -4703,11 +4736,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Cañeros",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Central de Extinción",
   "customer": null,
   "docstatus": 0,
@@ -4867,11 +4902,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CDE",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Centrales de Aspiración",
   "customer": null,
   "docstatus": 0,
@@ -5076,11 +5113,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CentrAspi",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "CAPSA Centralita de Motorización",
   "customer": null,
   "docstatus": 0,
@@ -5150,11 +5189,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CENTRCAPSA",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Caja filtración ventilador",
   "customer": null,
   "docstatus": 0,
@@ -5254,11 +5295,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CFILT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cambios Filtros",
   "customer": null,
   "docstatus": 0,
@@ -5298,11 +5341,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CFL",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Calderas de más de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -5837,11 +5882,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLDA70",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Calderas de menos de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -6166,11 +6213,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLDE70",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Calderas revisión trimestral",
   "customer": null,
   "docstatus": 0,
@@ -6630,11 +6679,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLDTR",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Climatizadores  de aire acondicionado de más de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -6854,11 +6905,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLIA70",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Climatizadores  de aire acondicionado de menos de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -7048,11 +7101,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLIE70",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Climatizador Evaporativa Principio",
   "customer": null,
   "docstatus": 0,
@@ -7137,11 +7192,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLIEVAP",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Climatizador Evaporativo Final",
   "customer": null,
   "docstatus": 0,
@@ -7256,11 +7313,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CLIEVAPF",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Conductos",
   "customer": null,
   "docstatus": 0,
@@ -7405,11 +7464,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CND",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Columna Seca",
   "customer": null,
   "docstatus": 0,
@@ -7734,11 +7795,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ColumnaSec",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Equipos Compactos",
   "customer": null,
   "docstatus": 0,
@@ -7853,11 +7916,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "COM",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Unidades Compactas",
   "customer": null,
   "docstatus": 0,
@@ -7987,11 +8052,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "COMPC",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cortina de aire",
   "customer": null,
   "docstatus": 0,
@@ -8091,11 +8158,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CORT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Central de Gas",
   "customer": null,
   "docstatus": 0,
@@ -8210,11 +8279,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CTG",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Central de Detección",
   "customer": null,
   "docstatus": 0,
@@ -8494,11 +8565,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CTI",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cubierta",
   "customer": null,
   "docstatus": 0,
@@ -8613,11 +8686,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CUB",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Sistema de deteccion y alarma de incendios",
   "customer": null,
   "docstatus": 0,
@@ -8942,11 +9017,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "DAI",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Datos consumo",
   "customer": null,
   "docstatus": 0,
@@ -8986,11 +9063,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Datos",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Destratificadores",
   "customer": null,
   "docstatus": 0,
@@ -9270,11 +9349,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "DEST",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Difusión",
   "customer": null,
   "docstatus": 0,
@@ -9344,11 +9425,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "DIF",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Deteccion de Monoxido",
   "customer": null,
   "docstatus": 0,
@@ -9508,11 +9591,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "DTM",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Enfriadora-unidad exterior   RSIF",
   "customer": null,
   "docstatus": 0,
@@ -9627,11 +9712,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "EER",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Elementos instalacion baja tension",
   "customer": null,
   "docstatus": 0,
@@ -9671,11 +9758,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "EIBT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Sistema Eléctrico y de Regulación",
   "customer": null,
   "docstatus": 0,
@@ -9820,11 +9909,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Elect.Reg",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Enfriadora Unidad Exterior de más de 70",
   "customer": null,
   "docstatus": 0,
@@ -10134,17 +10225,19 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ENFA70",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Enfriadora Unidad Exterior de menos de 70",
   "customer": null,
   "docstatus": 0,
   "doctype": "GM Asset Range",
   "equipment": null,
-  "modified": "2024-01-23 17:36:19.749966",
+  "modified": "2024-07-13 14:04:43.525452",
   "name": "Enfriadora Unidad Exterior de menos de 70-1-097",
   "plan_item": [
    {
@@ -10238,11 +10331,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ENFE70",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "CAPSA Uds. Exteriores",
   "customer": null,
   "docstatus": 0,
@@ -10492,11 +10587,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "EXTCAPSA",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Fachada",
   "customer": null,
   "docstatus": 0,
@@ -10611,11 +10708,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "FAC",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Fancoils - Unidad interior de más 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -10850,11 +10949,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "FIA7",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Fuentes de Alimentación",
   "customer": null,
   "docstatus": 0,
@@ -10969,11 +11070,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "FUENTALIM",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Grupo Electrogeno",
   "customer": null,
   "docstatus": 0,
@@ -11748,11 +11851,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "GRE",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Grupo de presión",
   "customer": null,
   "docstatus": 0,
@@ -12422,11 +12527,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "GRP",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Humectador",
   "customer": null,
   "docstatus": 0,
@@ -12586,11 +12693,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "HUM",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Instalaciones Auxiliares",
   "customer": null,
   "docstatus": 0,
@@ -12705,11 +12814,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "IAU",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Instalacion Gas",
   "customer": null,
   "docstatus": 0,
@@ -12764,11 +12875,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "IGA",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Iluminación y emergencias",
   "customer": null,
   "docstatus": 0,
@@ -12868,11 +12981,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ILU",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Instalación Saneamiento",
   "customer": null,
   "docstatus": 0,
@@ -12987,11 +13102,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "INS",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "CAPSA Uds. Interiores",
   "customer": null,
   "docstatus": 0,
@@ -13181,11 +13298,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "INTCAPSA",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Mediciones de temperaturas",
   "customer": null,
   "docstatus": 0,
@@ -13285,11 +13404,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "MEDICION",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Puertas Costafuegos",
   "customer": null,
   "docstatus": 0,
@@ -13434,11 +13555,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PCORT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "ACS Saneamiento Pizza",
   "customer": null,
   "docstatus": 0,
@@ -13643,11 +13766,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZACS",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Alumbrado Pizza",
   "customer": null,
   "docstatus": 0,
@@ -13762,11 +13887,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZALP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cuadro eléctricos Pizza",
   "customer": null,
   "docstatus": 0,
@@ -14061,11 +14188,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZCEP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cámara Frigorífica Pizza",
   "customer": null,
   "docstatus": 0,
@@ -14330,11 +14459,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZCFP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Compactos",
   "customer": null,
   "docstatus": 0,
@@ -14449,11 +14580,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZCOM",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Estado local Pizza",
   "customer": null,
   "docstatus": 0,
@@ -14613,11 +14746,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZELP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Instalación telefónica Pizza",
   "customer": null,
   "docstatus": 0,
@@ -14702,11 +14837,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZITP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Lavavajillas Pizza",
   "customer": null,
   "docstatus": 0,
@@ -14776,11 +14913,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZLAP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Mesa Calor Pizza",
   "customer": null,
   "docstatus": 0,
@@ -14880,11 +15019,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZMC",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Mesa de ingredientes Pizza",
   "customer": null,
   "docstatus": 0,
@@ -15179,11 +15320,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZMIP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Unidad Exterior Pizza",
   "customer": null,
   "docstatus": 0,
@@ -15298,11 +15441,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZUEP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Unidad Interior Pizza",
   "customer": null,
   "docstatus": 0,
@@ -15462,11 +15607,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZUIP",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Ventilación Pizza",
   "customer": null,
   "docstatus": 0,
@@ -15716,11 +15863,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PIZVEN",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Portones",
   "customer": null,
   "docstatus": 0,
@@ -15775,11 +15924,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PRT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PRUEBA DEISY",
   "customer": null,
   "docstatus": 0,
@@ -15834,11 +15985,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PRUEBADEIS",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Puesta a tierra y pararrayos",
   "customer": null,
   "docstatus": 0,
@@ -16028,11 +16181,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "PTP",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Rack (Energies Total)",
   "customer": null,
   "docstatus": 0,
@@ -16087,11 +16242,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "RACK",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Radiadores Electricos",
   "customer": null,
   "docstatus": 0,
@@ -16206,11 +16363,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "RAD",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Recuperador de calor de más de 70 Kw",
   "customer": null,
   "docstatus": 0,
@@ -16355,11 +16514,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "RCA7",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Recuperador de calor de menos de 70 Kw",
   "customer": null,
   "docstatus": 0,
@@ -16504,11 +16665,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "RCE7",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Rack y telecomuncaciones",
   "customer": null,
   "docstatus": 0,
@@ -16563,11 +16726,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "RYT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "SAI",
   "customer": null,
   "docstatus": 0,
@@ -16952,11 +17117,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "SAI",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Sistema de control",
   "customer": null,
   "docstatus": 0,
@@ -17101,11 +17268,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "SC",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Señalización luminiscente",
   "customer": null,
   "docstatus": 0,
@@ -17220,11 +17389,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "SEL",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "TUBERIAS, VALVULERIA, CABLEADO E INTERCAMBIADOR DE PLACAS",
   "customer": null,
   "docstatus": 0,
@@ -17249,11 +17420,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "TVC",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "unidad de microgeneracion",
   "customer": null,
   "docstatus": 0,
@@ -17743,11 +17916,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "UMG",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Vaso de Expansión",
   "customer": null,
   "docstatus": 0,
@@ -17892,11 +18067,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "VEX",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Ventiladores extractores",
   "customer": null,
   "docstatus": 0,
@@ -18431,11 +18608,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "VTE",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Ventiladores impulsión",
   "customer": null,
   "docstatus": 0,
@@ -18970,11 +19149,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "VTI",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Instalación solar",
   "customer": null,
   "docstatus": 0,
@@ -19074,11 +19255,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Solar",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Fancoils - unidad interior RSIF",
   "customer": null,
   "docstatus": 0,
@@ -19253,11 +19436,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "FIR",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Cuadros eléctricos",
   "customer": null,
   "docstatus": 0,
@@ -19567,11 +19752,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CEL",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Encuesta EDP",
   "customer": null,
   "docstatus": 0,
@@ -19731,11 +19918,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Encuesta",
   "standard": 0,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Extintores",
   "customer": null,
   "docstatus": 0,
@@ -20000,11 +20189,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "EXT",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Sala de Bombas",
   "customer": null,
   "docstatus": 0,
@@ -20254,11 +20445,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "SalaBombas",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Equipo de Bombeo Grupo Electrico",
   "customer": null,
   "docstatus": 0,
@@ -20658,11 +20851,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "GrupoElec",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "Acumuladores",
   "customer": null,
   "docstatus": 0,
@@ -20747,11 +20942,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "ACU",
   "standard": 1,
   "system": "HVAC"
  },
  {
+  "address": null,
   "asset_class": "Fancoils - Unidad interior de menos de 70 kw",
   "customer": null,
   "docstatus": 0,
@@ -20911,11 +21108,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "FIE7",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Aljibe Contra Incendios",
   "customer": null,
   "docstatus": 0,
@@ -21075,11 +21274,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "AljibeCont",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Equipo de Bombeo Grupo Diesel",
   "customer": null,
   "docstatus": 0,
@@ -21809,11 +22010,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "EquiBombeo",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Sistemas de Señalización Luminiscente",
   "customer": null,
   "docstatus": 0,
@@ -22168,11 +22371,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "SeñalesIL",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Casetas Dotación",
   "customer": null,
   "docstatus": 0,
@@ -22377,11 +22582,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CasetasDo",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Sistema de Agua Pulverizada y Espuma",
   "customer": null,
   "docstatus": 0,
@@ -22841,11 +23048,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Pulverizad",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Central de Incendios",
   "customer": null,
   "docstatus": 0,
@@ -23875,11 +24084,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "CentralIn",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Sistema de Rociadores de Tubería Húmeda",
   "customer": null,
   "docstatus": 0,
@@ -24384,11 +24595,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Rociadores",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Conjunto Botellas de Gases",
   "customer": null,
   "docstatus": 0,
@@ -24998,11 +25211,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Gases",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Centrales de extinción",
   "customer": null,
   "docstatus": 0,
@@ -25417,11 +25632,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Centrales",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Hidrantes y válvulas",
   "customer": null,
   "docstatus": 0,
@@ -25806,11 +26023,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Hidrantes",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Sistema de Extinción de Diluvio",
   "customer": null,
   "docstatus": 0,
@@ -26315,11 +26534,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Diluvio",
   "standard": 1,
   "system": null
  },
  {
+  "address": null,
   "asset_class": "PCI Red de bocas de incendio",
   "customer": null,
   "docstatus": 0,
@@ -26869,11 +27090,13 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "BocasIncen",
   "standard": 1,
   "system": "PCI"
  },
  {
+  "address": null,
   "asset_class": "PCI Extintores",
   "customer": null,
   "docstatus": 0,
@@ -27138,6 +27361,7 @@
     "scheduled_time": 0
    }
   ],
+  "project": null,
   "serial": "Extintores",
   "standard": 1,
   "system": null

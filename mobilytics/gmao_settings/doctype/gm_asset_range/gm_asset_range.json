@@ -10,11 +10,13 @@
  "field_order": [
   "asset_class",
   "standard",
-  "cb_01",
   "system",
   "equipment",
   "serial",
+  "cb_01",
   "customer",
+  "project",
+  "address",
   "activities_tab",
   "section_break_9s4es",
   "plan_item"
@@ -68,7 +70,6 @@
    "fetch_from": "asset_class.system",
    "fieldname": "system",
    "fieldtype": "Data",
-   "in_list_view": 1,
    "label": "System",
    "read_only": 1
   },
@@ -76,7 +77,6 @@
    "fetch_from": "asset_class.equipment",
    "fieldname": "equipment",
    "fieldtype": "Data",
-   "in_list_view": 1,
    "label": "Equipment",
    "read_only": 1
   },
@@ -84,11 +84,25 @@
    "fieldname": "activities_tab",
    "fieldtype": "Tab Break",
    "label": "Activities"
+  },
+  {
+   "depends_on": "eval:!doc.standard;",
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "depends_on": "eval:!doc.standard;",
+   "fieldname": "address",
+   "fieldtype": "Link",
+   "label": "Address",
+   "options": "Address"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-02-16 22:13:22.985909",
+ "modified": "2024-07-13 14:04:23.813337",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Asset Range",

@@ -82,11 +82,18 @@
   }
  ],
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2024-01-23 17:28:01.684517",
+ "links": [
+  {
+   "group": "Maintenance",
+   "link_doctype": "GM Asset Range",
+   "link_fieldname": "asset_class"
+  }
+ ],
+ "modified": "2024-07-13 15:04:40.920337",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Asset Class",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {
@@ -127,5 +134,6 @@
  ],
  "search_fields": "serial,title",
  "sort_field": "modified",
- "sort_order": "DESC"
+ "sort_order": "DESC",
+ "states": []
 }

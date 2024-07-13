@@ -5,6 +5,7 @@ import frappe
 from frappe.model.document import Document
 
 class GMWorkOrder(Document):
+  """
   def before_insert(self):
     if self.responsible:
       worker = {
@@ -13,3 +14,5 @@ class GMWorkOrder(Document):
         'activity_type': 'HN'
       }
       self.append('workers_assigned', worker)
+  """
+  pass

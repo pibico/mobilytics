@@ -255,3 +255,29 @@ def fetch_asset_details(work_order_name):
     assets_data.append(asset_data)
 
   return assets_data
+
+@frappe.whitelist()
+def update_inspection_log(inspection_log_name, updated_activities):
+  try:
+    doc = frappe.get_doc("GM Inspection Log", inspection_log_name)
+    activities = json.loads(updated_activities)
+    
+    # Clear existing activities
+    doc.table_qbum = []
+    
+    # Add all activities as new
+    for activity in activities:
+      doc.append("table_qbum", {
+        "name": activity.get('name'),  # Preserve the original name if it exists
+        "maintenance_schedule": activity.get('maintenance_schedule'),
+        "description": activity.get('description'),
+        "value": activity.get('value', '')
+      })
+    
+    doc.save()
+    frappe.db.commit()
+    
+    return "Inspection Log updated successfully"
+  except Exception as e:
+    frappe.log_error(f"Error updating Inspection Log: {str(e)}")
+    return f"Error updating Inspection Log: {str(e)}"

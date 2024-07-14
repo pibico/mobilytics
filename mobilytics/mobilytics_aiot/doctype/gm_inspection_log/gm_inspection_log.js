@@ -66,7 +66,7 @@ frappe.ui.form.on('GM Inspection Log', {
   refresh: function(frm) {
     // Fetch maintenance activities if all required fields are set
     if (frm.doc.work_order && frm.doc.asset && frm.doc.asset_range) {
-      fetch_maintenance_activities(frm);
+      //fetch_maintenance_activities(frm);
     }
   }
 });
@@ -84,12 +84,11 @@ function fetch_maintenance_activities(frm) {
         frm.clear_table('table_qbum');
         response.message.forEach(activity => {
           let row = frm.add_child('table_qbum');
-          frappe.model.set_value(row.doctype, row.name, 'maintenance_schedule', activity.schedule);
-          frappe.model.set_value(row.doctype, row.name, 'description', activity.activity);
-          frappe.model.set_value(row.doctype, row.name, 'valor', activity.def_value);
-          frappe.model.set_value(row.doctype, row.name, 'remarks', activity.remarks);
+          row.maintenance_schedule = activity.schedule;
+          row.description = activity.activity;
+          row.value = activity.def_value;
+          row.remarks = activity.remarks;
         });
-        frm.refresh_field('table_qbum');
       }
     }
   });

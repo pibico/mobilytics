@@ -297,94 +297,37 @@ def update_asset_completed(work_order, asset_inspection, completed):
   except Exception as e:
     frappe.log_error(f"Error updating asset completion status: {str(e)}")
     return {"success": False, "error": str(e)}
-
-@frappe.whitelist()
-def update_asset_description(work_order, asset_name, description):
-  try:
-        doc = frappe.get_doc("GM Work Order", work_order)
-        for asset in doc.assets_to_review:
-            if asset.asset == asset_name:
-                asset.description = description
-                break
-        
-        # Update the work_description field
-        if doc.work_description:
-            doc.work_description += f"\n\nAsset {asset_name}: {description}"
-        else:
-            doc.work_description = f"Asset {asset_name}: {description}"
-        
-        doc.save()
-        frappe.db.commit()
-        return {"success": True}
-  except Exception as e:
-        frappe.log_error(f"Error updating asset description: {str(e)}")
-        return {"success": False, "error": str(e)}
   
 @frappe.whitelist()
-def create_inspection_log(asset, work_order):
+def create_asset_with_inspection_log(work_order, asset):
     try:
-        frappe.logger().info(f"Creating inspection log for asset {asset} and work order {work_order}")
+        # Get the work order
+        wo = frappe.get_doc("GM Work Order", work_order)
         
-        # Check if an inspection log already exists for this asset and work order
-        existing_log = frappe.get_all(
-            "GM Inspection Log",
-            filters={
-                "asset": asset,
-                "work_order": work_order
-            },
-            fields=["name"]
-        )
-        if existing_log:
-            frappe.logger().info(f"Existing inspection log found: {existing_log[0].name}")
-            return {"name": existing_log[0].name}
-
-        # Fetch asset details
-        asset_doc = frappe.get_doc("GM Asset", asset)
+        # Create a new GM Inspection Log
+        inspection_log = frappe.get_doc({
+            "doctype": "GM Inspection Log",
+            "asset": asset,
+            "work_order": work_order,
+            "table_qbum": [{
+                "maintenance_schedule": "O-Otro",
+                "description": _("Enter the description of the work performed"),
+                "value": ""
+            }]
+        })
+        inspection_log.insert()
         
-        # Fetch work order details
-        work_order_doc = frappe.get_doc("GM Work Order", work_order)
+        # Add the asset to the work order's assets_to_review
+        wo.append("assets_to_review", {
+            "asset": asset,
+            "inspection_log": inspection_log.name
+        })
+        wo.save()
         
-        # Create a new inspection log
-        new_log = frappe.new_doc("GM Inspection Log")
-        new_log.asset = asset
-        new_log.work_order = work_order
-        new_log.work_description = work_order_doc.work_description
-        
-        new_log.insert()
         frappe.db.commit()
         
-        frappe.logger().info(f"New inspection log created: {new_log.name}")
-        return {"name": new_log.name}
-    except Exception as e:
-        frappe.logger().error(f"Error creating inspection log: {str(e)}")
-        frappe.log_error(f"Error creating inspection log: {str(e)}")
-        return {"error": str(e)}
-
-@frappe.whitelist()
-def delete_asset_and_inspection_log(work_order, asset_name):
-    try:
-        # Get the Work Order document
-        wo_doc = frappe.get_doc("GM Work Order", work_order)
-
-        # Find and remove the asset from assets_to_review
-        for asset in wo_doc.assets_to_review:
-            if asset.name == asset_name:
-                wo_doc.remove(asset)
-                break
-
-        # Save the Work Order document
-        wo_doc.save()
-
-        # Find and delete the associated Inspection Log
-        inspection_logs = frappe.get_all("GM Inspection Log", 
-                                         filters={"work_order": work_order, "asset": asset_name},
-                                         fields=["name"])
-        for log in inspection_logs:
-            frappe.delete_doc("GM Inspection Log", log.name)
-
-        frappe.db.commit()
-        return {"success": True, "message": "Asset and inspection log deleted successfully"}
+        return {"success": True, "message": _("Asset and Inspection Log created successfully")}
     except Exception as e:
         frappe.db.rollback()
-        frappe.log_error(f"Error deleting asset and inspection log: {str(e)}")
-        return {"success": False, "message": str(e)}
+        frappe.log_error(f"Error creating asset with inspection log: {str(e)}")
+        return {"success": False, "message": _("Failed to create Asset and Inspection Log")}

@@ -243,6 +243,7 @@ def fetch_asset_details(work_order_name):
     asset_data = {
       "name": asset_item.asset,
       "asset_inspection": asset_item.inspection_log,
+      "completed": asset_item.completed,
       "data_sheet": []
     }
 
@@ -281,3 +282,18 @@ def update_inspection_log(inspection_log_name, updated_activities):
   except Exception as e:
     frappe.log_error(f"Error updating Inspection Log: {str(e)}")
     return f"Error updating Inspection Log: {str(e)}"
+
+@frappe.whitelist()
+def update_asset_completed(work_order, asset_inspection, completed):
+  try:
+    doc = frappe.get_doc("GM Work Order", work_order)
+    for asset in doc.assets_to_review:
+      if asset.inspection_log == asset_inspection:
+        asset.completed = 1 if completed == 'true' else 0
+        break
+    doc.save()
+    frappe.db.commit()
+    return {"success": True}
+  except Exception as e:
+    frappe.log_error(f"Error updating asset completion status: {str(e)}")
+    return {"success": False, "error": str(e)}

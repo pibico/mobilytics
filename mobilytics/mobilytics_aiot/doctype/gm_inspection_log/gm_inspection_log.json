@@ -75,7 +75,6 @@
    "label": "Work Description"
   },
   {
-   "depends_on": "eval:doc.maintenance_type===\"Preventivo\";",
    "fieldname": "activities_tab",
    "fieldtype": "Tab Break",
    "label": "Activities"
@@ -93,7 +92,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-07-14 21:54:24.848805",
+ "modified": "2024-07-15 23:54:34.215487",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Inspection Log",

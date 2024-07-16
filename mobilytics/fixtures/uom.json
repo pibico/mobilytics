@@ -2163,15 +2163,6 @@
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2024-02-21 16:55:50.681021",
-  "must_be_whole_number": 0,
-  "name": "Ud.",
-  "uom_name": "Ud."
- },
- {
-  "docstatus": 0,
-  "doctype": "UOM",
-  "enabled": 1,
   "modified": "2024-02-16 20:59:35.335922",
   "must_be_whole_number": 0,
   "name": "NA",
@@ -2221,5 +2212,14 @@
   "must_be_whole_number": 0,
   "name": "kW",
   "uom_name": "kW"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-02-21 16:55:50.681021",
+  "must_be_whole_number": 0,
+  "name": "Ud.",
+  "uom_name": "Ud."
  }
 ]

@@ -104,25 +104,26 @@ function fill_all_assets(dialog, address, asset_classes, existing_assets) {
       let table = dialog.fields_dict.selected_assets.grid;
       let data = table.get_data();
 
+      let added_count = 0;
       assets.forEach(asset => {
-        if (!data.some(row => row.asset === asset.name)) {
+        if (!data.some(row => row.asset === asset.name) && !existing_assets.includes(asset.name)) {
           data.push({ asset: asset.name });
+          added_count++;
         }
       });
 
       table.df.data = data;
       table.refresh();
       
-      if (assets.length === 0) {
+      if (added_count === 0) {
         frappe.show_alert(__('No new assets found.'));
       } else {
-        frappe.show_alert(__(`Added ${assets.length} new to the list.`));
+        frappe.show_alert(__(`Added ${added_count} new assets to the list.`));
       }
-      
     },
     error: function(error) {
       console.error('Error fetching assets by address:', error);
-      frappe.show_alert('Error fetching assets by address:', error);
+      frappe.show_alert(__('Error fetching assets by address'), 5);
     }
   });
 }

@@ -4385,11 +4385,11 @@
  {
   "address": null,
   "asset_class": "CAPSA Centralita de Motorización",
-  "customer": null,
+  "customer": "CORPORACION ALIMENTARIA PEÑASA",
   "docstatus": 0,
   "doctype": "GM Asset Range",
   "equipment": null,
-  "modified": "2024-01-23 17:36:18.693409",
+  "modified": "2024-07-16 14:30:42.148520",
   "name": "Centralita de Motorización-standard-068",
   "plan_item": [
    {
@@ -8126,11 +8126,11 @@
  {
   "address": null,
   "asset_class": "CAPSA Uds. Exteriores",
-  "customer": null,
+  "customer": "CORPORACION ALIMENTARIA PEÑASA",
   "docstatus": 0,
   "doctype": "GM Asset Range",
   "equipment": null,
-  "modified": "2024-01-23 17:36:19.930721",
+  "modified": "2024-07-16 14:31:07.954863",
   "name": "CAPSA Uds. Exteriores-standard-100",
   "plan_item": [
    {
@@ -10340,11 +10340,11 @@
  {
   "address": null,
   "asset_class": "CAPSA Uds. Interiores",
-  "customer": null,
+  "customer": "CORPORACION ALIMENTARIA PEÑASA",
   "docstatus": 0,
   "doctype": "GM Asset Range",
   "equipment": null,
-  "modified": "2024-01-23 17:36:20.764395",
+  "modified": "2024-07-16 14:31:00.121414",
   "name": "CAPSA Uds. Interiores-standard-117",
   "plan_item": [
    {
@@ -23808,6 +23808,100 @@
   "project": null,
   "serial": "ENFE70",
   "standard": 1,
+  "system": null
+ },
+ {
+  "address": null,
+  "asset_class": "Mediciones de temperaturas",
+  "customer": "CORPORACION ALIMENTARIA PEÑASA",
+  "docstatus": 0,
+  "doctype": "GM Asset Range",
+  "equipment": null,
+  "modified": "2024-07-16 14:31:24.862761",
+  "name": "Mediciones de temperaturas-0-4864",
+  "plan_item": [
+   {
+    "activity": "Realización toma de temperaturas y humedad.",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Mediciones de temperaturas-0-4864",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Check",
+    "schedule": "S-Semestral"
+   },
+   {
+    "activity": "Mediciones de temperatura y humedad",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Mediciones de temperaturas-0-4864",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Text",
+    "schedule": "S-Semestral"
+   },
+   {
+    "activity": "Realización toma de temperaturas y humedad.",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Mediciones de temperaturas-0-4864",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Check",
+    "schedule": "A-Anual"
+   },
+   {
+    "activity": "Mediciones de temperatura y humedad",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Mediciones de temperaturas-0-4864",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Text",
+    "schedule": "A-Anual"
+   },
+   {
+    "activity": "Observaciones",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Mediciones de temperaturas-0-4864",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Text",
+    "schedule": "S-Semestral"
+   },
+   {
+    "activity": "Observaciones",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Mediciones de temperaturas-0-4864",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Text",
+    "schedule": "A-Anual"
+   }
+  ],
+  "project": null,
+  "serial": "MEDICION",
+  "standard": 0,
   "system": null
  },
  {

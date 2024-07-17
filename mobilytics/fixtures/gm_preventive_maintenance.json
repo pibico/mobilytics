@@ -108,15 +108,6 @@
   "title": "Trimestral"
  },
  {
-  "abbreviation": "O",
-  "days": 0,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-07-15 19:57:53.579934",
-  "name": "O-Otro",
-  "title": "Otro"
- },
- {
   "abbreviation": "6M",
   "days": 180,
   "docstatus": 0,
@@ -133,5 +124,14 @@
   "modified": "2024-01-01 20:09:20.786209",
   "name": "A-Anual",
   "title": "Anual"
+ },
+ {
+  "abbreviation": "O",
+  "days": 0,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-07-15 19:57:53.579934",
+  "name": "O-Otro",
+  "title": "Otro"
  }
 ]

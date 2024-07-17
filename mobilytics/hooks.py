@@ -218,7 +218,7 @@ fixtures = [
   },
   {
     "dt": "DocType",
-    "filters": {"name": ["in", ["Address", "Stock"] ]}
+    "filters": {"name": ["in", ["Address", "Stock", "UOM"] ]}
   },
   "UOM",
   "Warehouse",

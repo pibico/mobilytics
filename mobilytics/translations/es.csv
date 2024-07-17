@@ -123,3 +123,28 @@ Completed,Completado
 All Assets,Todos los Activos
 Enter the description of the work performed,Introduce la descripción del trabajo realizado
 Update Inspection Log,Actualiza el Registro de Inspección
+Assigned Work Orders,Ordenes de Trabajo Asignadas
+Please select a material to edit,Por favor selecciona un material a editar
+Please select a material to delete,Por favor selecciona un material a borrar
+Add Material,Añadir Material
+Are you sure you want to delete this material?,¿Estás seguro de borrar el material?
+Past,Pasadas
+Please select an asset from the Assets tab first.,Primero elige un activo de la lista
+No Employee found for current user:,No se ha encontrado empleado para el usuario actual:
+No GM Worker found for employee:,No se ha encontrado recurso para el empleado:
+Create New Work Order,Crear nueva Orden de Trabajo
+Failed to set work order number,Fallo al establecer el número de la Orden de Trabajo
+Work Order created successfully,Orden de Trabajo creada satisfactoriamente
+Failed to create Work Order,Fallo en la creación de la Orden de Trabajo
+Work Order updated successfully,Orden de Trabajo actualizada satisfactoriamente
+Failed to update Work Order,Fallo en la actualización de la Orden de Trabajo
+Destination coordinates are not available.,Coordenadas del destino no disponibles
+Unable to access you location. Please enable location services and try again.,Geolocalización desactivada. Actívala
+Geolocation is not supported by your browser,Geolocalización no admitida por el navegador
+Please select a participant to edit.,Por favor selecciona un participante a editar
+Please select a participant to delete.,Por favor selecciona un participante a borrar
+Add Participant,Añadir Participante
+Update Participant,Actualizar Participant
+Delete Participant,Borrar Participante
+"Apply start time, finish time, and sales qty to all participants","Aplica hora de inicio, de fin y cantidad a todos los participantes"
+Failed to update participants,Fallo al actualizar los participantes

@@ -435,3 +435,37 @@ def generate_work_order_number(abbreviation):
     
     formatted_number = f"{next_number:09d}"
     return f"{abbreviation}{formatted_number}"
+
+@frappe.whitelist()
+def fetch_equipment_details(work_order_name):
+    try:
+        work_order = frappe.get_doc("GM Work Order", work_order_name)
+        equipment_details = []
+
+        for worker in work_order.workers_assigned:
+            # Check if this is equipment (activity_type is 'KM')
+            if worker.activity_type == 'KM':
+                worker_doc = frappe.get_doc("GM Worker", worker.worker)
+                
+                equipment_data = {
+                    "name": worker.name,
+                    "worker": worker.worker,
+                    "worker_name": worker_doc.worker_name,
+                    "activity_type": worker.activity_type,
+                    "start_time": worker.start_time,
+                    "finish_time": worker.finish_time,
+                    "sales_qty": worker.sales_qty,
+                    "description": worker.description,
+                    "resource_type": worker_doc.resource_type,
+                    # Add any other relevant fields that are common to both workers and equipment
+                }
+                
+                equipment_details.append(equipment_data)
+
+        return equipment_details
+
+    except frappe.DoesNotExistError:
+        frappe.throw(_("Work Order {0} not found").format(work_order_name))
+    except Exception as e:
+        frappe.log_error(f"Error fetching equipment details: {str(e)}")
+        frappe.throw(_("An error occurred while fetching equipment details"))

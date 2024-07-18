@@ -13,6 +13,12 @@ frappe.ui.form.on('GM Work Order', {
         show_fill_assets_dialog(frm);
       });
     }
+    // Add the "Create Follow-Up Work Order" button for finished work orders
+    if (frm.doc.work_status === 'Finished') {
+      frm.add_custom_button(__('Follow-Up'), function() {
+        create_follow_up_work_order(frm);
+      });
+    }    
   },
   maintenance_type: function(frm) {
     generate_work_order_number(frm);
@@ -31,6 +37,24 @@ frappe.ui.form.on('GM Work Order', {
     fill_address(frm);
   }
 });
+
+function create_follow_up_work_order(frm) {
+  frappe.call({
+    method: 'mobilytics.gmao_settings.utils.create_follow_up_work_order',
+    args: {
+      original_work_order: frm.doc.name
+    },
+    callback: function(r) {
+      if (r.message) {
+        frappe.show_alert({
+          message: __('Follow-Up Work Order created successfully'),
+          indicator: 'green'
+        });
+        frappe.set_route('Form', 'GM Work Order', r.message);
+      }
+    }
+  });
+}
 
 function show_fill_assets_dialog(frm) {
   let existing_assets = (frm.doc.assets_to_review || []).map(row => row.asset);

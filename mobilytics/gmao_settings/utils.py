@@ -368,3 +368,70 @@ def remove_asset_and_inspection_log(work_order, asset_inspection):
         frappe.db.rollback()
         frappe.log_error(f"Error removing asset and inspection log: {str(e)}")
         return {"success": False, "message": _("Failed to remove Asset and Inspection Log")}
+
+@frappe.whitelist()
+def create_follow_up_work_order(original_work_order):
+    original_doc = frappe.get_doc("GM Work Order", original_work_order)
+    
+    new_work_order = frappe.new_doc("GM Work Order")
+    new_work_order.work_description = f"Seguimiento: {original_doc.work_description}"
+    new_work_order.project = original_doc.project
+    new_work_order.address = original_doc.address
+    new_work_order.responsible = original_doc.responsible
+    new_work_order.maintenance_type = original_doc.maintenance_type
+    new_work_order.work_priority = original_doc.work_priority
+    new_work_order.work_status = "Assigned"
+    
+    # Generate the work order number
+    abbreviation = frappe.db.get_value("GM Maintenance Type", new_work_order.maintenance_type, "abbreviation")
+    new_work_order.work_order_number = generate_work_order_number(abbreviation)
+    
+    # Insert the new work order
+    new_work_order.insert()
+    
+    # Copy assets to review and create new inspection logs
+    for asset in original_doc.assets_to_review:
+        new_asset = new_work_order.append("assets_to_review", {})
+        new_asset.asset = asset.asset
+        
+        # Create a new GM Inspection Log
+        new_inspection_log = frappe.new_doc("GM Inspection Log")
+        new_inspection_log.asset = asset.asset
+        new_inspection_log.work_order = new_work_order.name
+        new_inspection_log.asset_class = frappe.get_value("GM Asset", asset.asset, "id_asset_class")
+        new_inspection_log.maintenance_type = new_work_order.maintenance_type
+        new_inspection_log.work_description = new_work_order.work_description
+        
+        # Add a default entry to the table_qbum
+        new_inspection_log.append("table_qbum", {
+            "maintenance_schedule": "O-Otro",
+            "description": _("Enter the description of the follow-up work performed"),
+            "value": ""
+        })
+        
+        new_inspection_log.insert()
+        
+        # Associate the new inspection log with the asset in the new work order
+        new_asset.inspection_log = new_inspection_log.name
+    
+    # Save the new work order again to update the assets_to_review table
+    new_work_order.save()
+    
+    return new_work_order.name
+
+def generate_work_order_number(abbreviation):
+    # Get the list of existing work order numbers with the same abbreviation
+    existing_numbers = frappe.get_all(
+        'GM Work Order',
+        filters={'work_order_number': ('like', f'{abbreviation}%')},
+        fields=['work_order_number'],
+        order_by='name desc'
+    )
+    
+    next_number = 1
+    if existing_numbers:
+        numbers = [int(num.work_order_number.replace(abbreviation, '') or 0) for num in existing_numbers]
+        next_number = max(numbers) + 1
+    
+    formatted_number = f"{next_number:09d}"
+    return f"{abbreviation}{formatted_number}"

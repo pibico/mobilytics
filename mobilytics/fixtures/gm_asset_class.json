@@ -1516,36 +1516,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.467653",
-  "name": "Extintores",
-  "prefix": "EXT",
-  "prefix_counter": 470,
-  "serial": "EXT",
-  "system": null,
-  "title": "Extintores"
- },
- {
-  "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.481726",
-  "name": "PCI Extintores",
-  "prefix": "Ext.",
-  "prefix_counter": 49,
-  "serial": "Extintores",
-  "system": null,
-  "title": "PCI Extintores"
- },
- {
-  "asset_family": null,
   "digits": 4,
   "disable": 0,
   "docstatus": 0,
@@ -1813,5 +1783,35 @@
   "serial": "MEDICION",
   "system": null,
   "title": "Mediciones de temperaturas"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.467653",
+  "name": "Extintores",
+  "prefix": "EXT",
+  "prefix_counter": 470,
+  "serial": "EXT",
+  "system": null,
+  "title": "Extintores"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.481726",
+  "name": "PCI Extintores",
+  "prefix": "Ext.",
+  "prefix_counter": 49,
+  "serial": "Extintores",
+  "system": null,
+  "title": "PCI Extintores"
  }
 ]

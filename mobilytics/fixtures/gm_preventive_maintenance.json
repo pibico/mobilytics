@@ -99,15 +99,6 @@
   "title": "Mensual"
  },
  {
-  "abbreviation": "O",
-  "days": 0,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-07-15 19:57:53.579934",
-  "name": "O-Otro",
-  "title": "Otro"
- },
- {
   "abbreviation": "A",
   "days": 365,
   "docstatus": 0,
@@ -133,5 +124,14 @@
   "modified": "2024-01-01 20:09:20.771711",
   "name": "T-Trimestral",
   "title": "Trimestral"
+ },
+ {
+  "abbreviation": "O",
+  "days": 0,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-07-15 19:57:53.579934",
+  "name": "O-Otro",
+  "title": "Otro"
  }
 ]

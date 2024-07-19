@@ -381,6 +381,7 @@ def create_follow_up_work_order(original_work_order):
     new_work_order.maintenance_type = original_doc.maintenance_type
     new_work_order.work_priority = original_doc.work_priority
     new_work_order.work_status = "Assigned"
+    new_work_order.follow_up_from = original_doc.name
     
     # Generate the work order number
     abbreviation = frappe.db.get_value("GM Maintenance Type", new_work_order.maintenance_type, "abbreviation")

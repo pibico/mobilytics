@@ -14,7 +14,7 @@ frappe.ui.form.on('GM Work Order', {
       });
     }
     // Add the "Create Follow-Up Work Order" button for finished work orders
-    if (frm.doc.work_status === 'Finished') {
+    if (frm.doc.work_status === 'Finished' && frm.doc.maintenance_type !== 'Preventivo') {
       frm.add_custom_button(__('Follow-Up'), function() {
         create_follow_up_work_order(frm);
       });

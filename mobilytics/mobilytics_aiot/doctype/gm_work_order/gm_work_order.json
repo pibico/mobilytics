@@ -17,6 +17,7 @@
   "address",
   "responsible",
   "resource_name",
+  "follow_up_from",
   "cb_details",
   "intervention",
   "start_intervention",
@@ -341,12 +342,20 @@
    "fieldtype": "Table MultiSelect",
    "label": "Asset Classes",
    "options": "GM Asset Class Item"
+  },
+  {
+   "depends_on": "eval:doc.maintenance_type !== 'Preventivo';",
+   "fieldname": "follow_up_from",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Follow Up From",
+   "options": "GM Work Order"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-07-18 17:03:03.862757",
+ "modified": "2024-07-19 11:33:32.849535",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

@@ -1813,5 +1813,20 @@
   "serial": "Extintores",
   "system": null,
   "title": "PCI Extintores"
+ },
+ {
+  "asset_family": null,
+  "digits": 0,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": "todos tipo mobiliario",
+  "modified": "2024-07-12 10:56:17.695618",
+  "name": "MOBILIARIO",
+  "prefix": null,
+  "prefix_counter": 0,
+  "serial": "MOB",
+  "system": "HVAC",
+  "title": "MOBILIARIO"
  }
 ]

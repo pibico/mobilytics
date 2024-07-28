@@ -1786,21 +1786,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.467653",
-  "name": "Extintores",
-  "prefix": "EXT",
-  "prefix_counter": 470,
-  "serial": "EXT",
-  "system": null,
-  "title": "Extintores"
- },
- {
-  "asset_family": null,
   "digits": 0,
   "disable": 0,
   "docstatus": 0,
@@ -1813,6 +1798,21 @@
   "serial": "MOB",
   "system": "HVAC",
   "title": "MOBILIARIO"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.467653",
+  "name": "Extintores",
+  "prefix": "EXT",
+  "prefix_counter": 470,
+  "serial": "EXT",
+  "system": null,
+  "title": "Extintores"
  },
  {
   "asset_family": null,

@@ -1746,12 +1746,12 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.602150",
+  "modified": "2024-07-26 15:17:45.821901",
   "name": "CAPSA Uds. Interiores",
   "prefix": "INTCAPSA",
   "prefix_counter": 47,
   "serial": "INTCAPSA",
-  "system": null,
+  "system": "HVAC",
   "title": "CAPSA Uds. Interiores"
  },
  {
@@ -1801,21 +1801,6 @@
  },
  {
   "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.481726",
-  "name": "PCI Extintores",
-  "prefix": "Ext.",
-  "prefix_counter": 49,
-  "serial": "Extintores",
-  "system": null,
-  "title": "PCI Extintores"
- },
- {
-  "asset_family": null,
   "digits": 0,
   "disable": 0,
   "docstatus": 0,
@@ -1828,5 +1813,20 @@
   "serial": "MOB",
   "system": "HVAC",
   "title": "MOBILIARIO"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.481726",
+  "name": "PCI Extintores",
+  "prefix": "Ext.",
+  "prefix_counter": 49,
+  "serial": "Extintores",
+  "system": null,
+  "title": "PCI Extintores"
  }
 ]

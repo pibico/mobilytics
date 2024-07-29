@@ -18,6 +18,7 @@
   "responsible",
   "resource_name",
   "follow_up_from",
+  "in_fault",
   "cb_details",
   "intervention",
   "start_intervention",
@@ -350,12 +351,18 @@
    "in_list_view": 1,
    "label": "Follow Up From",
    "options": "GM Work Order"
+  },
+  {
+   "default": "0",
+   "fieldname": "in_fault",
+   "fieldtype": "Check",
+   "label": "In fault"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-07-19 11:33:32.849535",
+ "modified": "2024-07-28 22:37:33.066264",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

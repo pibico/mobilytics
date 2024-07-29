@@ -390,15 +390,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:20.368925",
-  "name": "Marca",
-  "title": "Marca",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-06-14 10:25:05.513769",
   "name": "Tipo de Extintor",
   "title": "Tipo de Extintor",
@@ -426,6 +417,24 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-06-14 10:26:25.305121",
+  "name": "Fecha de retimbrado",
+  "title": "Fecha de retimbrado",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:20.368925",
+  "name": "Marca",
+  "title": "Marca",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-02-16 21:00:31.860741",
   "name": "Ubicación",
   "title": "Ubicación",
@@ -439,15 +448,6 @@
   "name": "Modelo",
   "title": "Modelo",
   "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-06-14 10:26:25.305121",
-  "name": "Fecha de retimbrado",
-  "title": "Fecha de retimbrado",
-  "uom": "Nos."
  },
  {
   "description": null,

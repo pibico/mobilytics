@@ -11,6 +11,7 @@
   "column_break_nzmy",
   "inspection_log",
   "completed",
+  "in_fault",
   "section_break_mruq",
   "search_index"
  ],
@@ -55,12 +56,18 @@
   {
    "fieldname": "section_break_mruq",
    "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "in_fault",
+   "fieldtype": "Check",
+   "label": "In Fault"
   }
  ],
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-07-08 21:27:52.220759",
+ "modified": "2024-07-29 13:19:33.282658",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Inspection Item",

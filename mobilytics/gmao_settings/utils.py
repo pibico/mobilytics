@@ -255,6 +255,7 @@ def fetch_asset_details(work_order_name):
       "name": asset_item.asset,
       "asset_inspection": asset_item.inspection_log,
       "completed": asset_item.completed,
+      "in_fault": asset_item.in_fault,
       "data_sheet": []
     }
 
@@ -470,3 +471,115 @@ def fetch_equipment_details(work_order_name):
     except Exception as e:
         frappe.log_error(f"Error fetching equipment details: {str(e)}")
         frappe.throw(_("An error occurred while fetching equipment details"))
+
+@frappe.whitelist()
+def update_asset_fault_status(work_order, asset_name, in_fault):
+    try:
+        # Convert in_fault to boolean
+        in_fault = frappe.parse_json(in_fault)
+        
+        frappe.logger().info(f"Updating asset fault status: Work Order: {work_order}, Asset: {asset_name}, In Fault: {in_fault}")
+        
+        in_fault = 1 if in_fault else 0
+        
+        # Update the asset's fault status
+        asset = frappe.get_doc('GM Asset', asset_name)
+        asset.in_fault = in_fault
+        asset.save()
+        
+        # Update the corresponding asset in the work order
+        work_order_doc = frappe.get_doc('GM Work Order', work_order)
+        asset_updated = False
+        for asset_review in work_order_doc.assets_to_review:
+            if asset_review.asset == asset_name:
+                asset_review.in_fault = in_fault
+                asset_updated = True
+                break
+        
+        if not asset_updated:
+            frappe.logger().warning(f"Asset {asset_name} not found in work order {work_order}")
+            return {"success": False, "message": f"Asset {asset_name} not found in work order"}
+        
+        work_order_doc.save()
+        
+        frappe.db.commit()
+        frappe.logger().info(f"Asset fault status updated successfully for {asset_name}")
+        return {
+            "success": True, 
+            "message": "Asset fault status updated successfully", 
+            "updated_asset_name": asset_name,
+            "in_fault": in_fault  # Add this line to return the updated status
+        }
+    except Exception as e:
+        frappe.db.rollback()
+        error_message = f"Error updating asset fault status: {str(e)}"
+        frappe.logger().error(error_message)
+        return {"success": False, "message": error_message}
+        
+@frappe.whitelist()
+def create_corrective_work_order(original_work_order, faulty_asset):
+    original_doc = frappe.get_doc("GM Work Order", original_work_order)
+    
+    new_work_order = frappe.new_doc("GM Work Order")
+    new_work_order.work_description = f"Correctivo para {faulty_asset}: {original_doc.work_description}"
+    new_work_order.project = original_doc.project
+    new_work_order.address = original_doc.address
+    new_work_order.responsible = original_doc.responsible
+    new_work_order.maintenance_type = "Correctivo"  # Set to Corrective
+    new_work_order.work_priority = original_doc.work_priority
+    new_work_order.work_status = "Assigned"
+    new_work_order.follow_up_from = original_work_order
+    
+    # Generate the work order number
+    abbreviation = 'CO'
+    new_work_order.work_order_number = generate_work_order_number(abbreviation)
+    
+    # Insert the new work order
+    new_work_order.insert()
+    
+    # Add only the faulty asset to review and create a new corrective inspection log
+    for asset in original_doc.assets_to_review:
+        if asset.asset == faulty_asset:
+            new_asset = new_work_order.append("assets_to_review", {})
+            new_asset.asset = asset.asset
+            
+            # Create a new GM Inspection Log for corrective maintenance
+            new_inspection_log = frappe.new_doc("GM Inspection Log")
+            new_inspection_log.asset = asset.asset
+            new_inspection_log.work_order = new_work_order.name
+            new_inspection_log.asset_class = frappe.get_value("GM Asset", asset.asset, "id_asset_class")
+            new_inspection_log.maintenance_type = new_work_order.maintenance_type  # Set to Corrective
+            new_inspection_log.work_description = new_work_order.work_description
+            
+            # Add a default entry to the table_qbum for corrective maintenance
+            new_inspection_log.append("table_qbum", {
+                "maintenance_schedule": "",
+                "description": _("Enter the description of the corrective work to be performed"),
+                "value": ""
+            })
+            
+            new_inspection_log.insert()
+            
+            # Associate the new inspection log with the asset in the new work order
+            new_asset.inspection_log = new_inspection_log.name
+            break  # We only need to add the faulty asset
+    
+    # Save the new work order again to update the assets_to_review table
+    new_work_order.save()
+    
+    return {"success": True, "name": new_work_order.name, "message": "Corrective work order created successfully"}
+
+@frappe.whitelist()
+def update_preventive_work_order_fault(work_order, asset_name, in_fault):
+  try:
+    doc = frappe.get_doc("GM Work Order", work_order)
+    for asset in doc.assets_to_review:
+      if asset.asset == asset_name:
+        asset.in_fault = 1 if in_fault else 0
+        break
+    doc.save()
+    frappe.db.commit()
+    return {"message": "success"}
+  except Exception as e:
+    frappe.log_error(f"Error updating preventive work order fault status: {str(e)}")
+    return {"message": "error", "error": str(e)}

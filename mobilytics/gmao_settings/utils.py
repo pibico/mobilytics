@@ -3,7 +3,9 @@ from __future__ import unicode_literals
 
 import frappe
 from frappe import _
-import json
+from frappe.utils.file_manager import save_url
+
+import json, os
 
 @frappe.whitelist()
 def is_not_administrator():
@@ -583,3 +585,48 @@ def update_preventive_work_order_fault(work_order, asset_name, in_fault):
   except Exception as e:
     frappe.log_error(f"Error updating preventive work order fault status: {str(e)}")
     return {"message": "error", "error": str(e)}
+
+@frappe.whitelist()
+def get_valid_attachments(doctype, docname):
+    attachments = frappe.get_all('File', 
+        filters={
+            'attached_to_doctype': doctype,
+            'attached_to_name': docname
+        },
+        fields=['name', 'file_name', 'file_url', 'is_private', 'content_hash']
+    )
+    
+    valid_attachments = []
+    for attachment in attachments:
+        file_path = frappe.get_site_path() + attachment.file_url
+        if os.path.exists(file_path):
+            valid_attachments.append(attachment)
+        else:
+            print(f"File not found: {file_path}")
+            # Optionally, you can delete the File record here if the file doesn't exist
+            # frappe.delete_doc('File', attachment.name)
+    
+    return valid_attachments
+
+@frappe.whitelist()
+def attach_file_to_asset(file_doc, asset_name):
+    try:
+        # Convert file_doc from JSON string to dict if necessary
+        if isinstance(file_doc, str):
+            file_doc = frappe.parse_json(file_doc)
+        
+        # Save the file URL to the GM Asset
+        file = save_url(
+            file_doc.get("file_url"),
+            file_doc.get("file_name"),
+            "GM Asset",
+            asset_name,
+            folder=None,
+            is_private=file_doc.get("is_private", 0),
+            df=None
+        )
+        
+        return {"success": True, "message": "File attached successfully", "file": file}
+    except Exception as e:
+        frappe.log_error(f"Error attaching file to GM Asset: {str(e)}")
+        return {"success": False, "message": str(e)}

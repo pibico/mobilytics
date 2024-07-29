@@ -608,6 +608,8 @@ def get_valid_attachments(doctype, docname):
     
     return valid_attachments
 
+from frappe.utils.file_manager import add_attachments
+
 @frappe.whitelist()
 def attach_file_to_asset(file_doc, asset_name):
     try:
@@ -615,18 +617,13 @@ def attach_file_to_asset(file_doc, asset_name):
         if isinstance(file_doc, str):
             file_doc = frappe.parse_json(file_doc)
         
-        # Save the file URL to the GM Asset
-        file = save_url(
-            file_doc.get("file_url"),
-            file_doc.get("file_name"),
-            "GM Asset",
-            asset_name,
-            folder=None,
-            is_private=file_doc.get("is_private", 0),
-            df=None
-        )
+        # Get the File document
+        file = frappe.get_doc("File", file_doc.get("name"))
         
-        return {"success": True, "message": "File attached successfully", "file": file}
+        # Attach the existing file to the GM Asset
+        add_attachments("GM Asset", asset_name, [file.name])
+        
+        return {"success": True, "message": "File attached successfully to GM Asset"}
     except Exception as e:
         frappe.log_error(f"Error attaching file to GM Asset: {str(e)}")
         return {"success": False, "message": str(e)}

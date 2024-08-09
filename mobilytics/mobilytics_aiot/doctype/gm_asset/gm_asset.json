@@ -21,7 +21,9 @@
   "id_asset",
   "address_location",
   "sb_01",
-  "data_sheet"
+  "data_sheet",
+  "gallery",
+  "pictures"
  ],
  "fields": [
   {
@@ -120,6 +122,16 @@
    "fieldname": "search_index",
    "fieldtype": "Data",
    "label": "Search Index"
+  },
+  {
+   "fieldname": "gallery",
+   "fieldtype": "Tab Break",
+   "label": "Gallery"
+  },
+  {
+   "fieldname": "pictures",
+   "fieldtype": "HTML",
+   "label": "Pictures"
   }
  ],
  "index_web_pages_for_search": 1,
@@ -138,7 +150,7 @@
    "table_fieldname": "assets_to_review"
   }
  ],
- "modified": "2024-07-10 10:25:09.008758",
+ "modified": "2024-08-09 13:25:39.303717",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",

@@ -1,6 +1,102 @@
 // Copyright (c) 2024, pibiCo and contributors
 // For license information, please see license.txt
 
+// Define the function globally
+window.showImageModal = function(url) {
+  const modalImage = document.getElementById('modal-image');
+  modalImage.src = url;
+  $('#imageModal').modal('show');
+};
+
+function loadGallery(frm) {
+  frappe.call({
+    method: "frappe.client.get_list",
+    args: {
+      doctype: "File",
+      filters: {
+        attached_to_doctype: "GM Asset",
+        attached_to_name: frm.docname
+      },
+      fields: ["file_url", "file_name", "creation"]
+    },
+    callback: function(response) {
+      const attachments = response.message.map(att => ({
+        url: att.file_url,
+        file_name: att.file_name,
+        creation: att.creation
+      }));
+      
+      if (attachments.length > 0) {
+        // If there are attachments, generate the gallery HTML
+        const galleryHTML = renderGallery(attachments);
+        
+        // Set the generated HTML to the options property of the 'pictures' field
+        frm.set_df_property('pictures', 'options', galleryHTML);
+        frm.refresh_field('pictures');
+      } else {
+        // Clear the gallery if no attachments are present
+        frm.set_df_property('pictures', 'options', '');
+        frm.refresh_field('pictures');
+      }
+    }
+  });
+}
+
+function renderGallery(attachments) {
+  const modalHTML = `
+    <div class="modal fade" id="imageModal" tabindex="-1" role="dialog" aria-labelledby="imageModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="imageModalLabel">Image Preview</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="" id="modal-image" class="img-fluid" alt="Image Preview">
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+
+  const cardsHTML = attachments.map(attachment => {
+    const fileExtension = attachment.url.split('.').pop().toLowerCase();
+    let preview;
+
+    if (['jpg', 'jpeg', 'png', 'gif'].includes(fileExtension)) {
+      // Image preview
+      preview = `<img src="${attachment.url}" class="card-img-top img-thumbnail" alt="${attachment.file_name}" onclick="showImageModal('${attachment.url}')">`;
+    } else if (fileExtension === 'pdf') {
+      // PDF preview using an iframe
+      preview = `<iframe src="${attachment.url}" class="card-img-top" style="width: 100%; height: 200px;" frameborder="0"></iframe>`;
+    } else {
+      // Fallback for unsupported file types
+      preview = `<div class="card-body">Unsupported file type: ${attachment.file_name}</div>`;
+    }
+
+    return `
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          ${preview}
+          <div class="card-body">
+            <h5 class="card-title">${attachment.file_name}</h5>
+            <p class="card-text">${new Date(attachment.creation).toLocaleDateString()}</p>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  return `
+    <div class="row">
+      ${cardsHTML}
+    </div>
+    ${modalHTML}
+  `;
+}
+
 frappe.ui.form.on('GM Asset', {
 	onload: function(frm) {
     if (frm.doc.address && !frm.doc.project) {
@@ -49,6 +145,8 @@ frappe.ui.form.on('GM Asset', {
         console.error("Error fetching address:", err);
       });
     }
+    
+    loadGallery(frm);
   },
   project: function(frm) {
     if (frm.doc.project) {

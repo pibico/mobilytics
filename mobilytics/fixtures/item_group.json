@@ -317,6 +317,19 @@
   "image": null,
   "is_group": 0,
   "item_group_defaults": [],
+  "item_group_name": "0008 Difusión",
+  "modified": "2024-02-21 16:50:59.815285",
+  "name": "0008 Difusión",
+  "old_parent": "001 Materiales Clima",
+  "parent_item_group": "001 Materiales Clima",
+  "taxes": []
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Item Group",
+  "image": null,
+  "is_group": 0,
+  "item_group_defaults": [],
   "item_group_name": "0006 Eléctrico",
   "modified": "2024-02-21 16:51:14.743638",
   "name": "0006 Eléctrico",
@@ -460,6 +473,19 @@
   "image": null,
   "is_group": 0,
   "item_group_defaults": [],
+  "item_group_name": "0055 Tubo PVC",
+  "modified": "2024-02-21 16:54:21.895287",
+  "name": "0055 Tubo PVC",
+  "old_parent": "003 Materiales fontaneria",
+  "parent_item_group": "003 Materiales fontaneria",
+  "taxes": []
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Item Group",
+  "image": null,
+  "is_group": 0,
+  "item_group_defaults": [],
   "item_group_name": "0054 Valvulería",
   "modified": "2024-02-21 16:54:34.711542",
   "name": "0054 Valvulería",
@@ -491,32 +517,6 @@
   "name": "Productos",
   "old_parent": "Todos los grupos de artículos",
   "parent_item_group": "Todos los grupos de artículos",
-  "taxes": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Item Group",
-  "image": null,
-  "is_group": 0,
-  "item_group_defaults": [],
-  "item_group_name": "0008 Difusión",
-  "modified": "2024-02-21 16:50:59.815285",
-  "name": "0008 Difusión",
-  "old_parent": "001 Materiales Clima",
-  "parent_item_group": "001 Materiales Clima",
-  "taxes": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Item Group",
-  "image": null,
-  "is_group": 0,
-  "item_group_defaults": [],
-  "item_group_name": "0055 Tubo PVC",
-  "modified": "2024-02-21 16:54:21.895287",
-  "name": "0055 Tubo PVC",
-  "old_parent": "003 Materiales fontaneria",
-  "parent_item_group": "003 Materiales fontaneria",
   "taxes": []
  }
 ]

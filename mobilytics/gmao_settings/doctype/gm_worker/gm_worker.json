@@ -48,6 +48,9 @@
   {
    "fieldname": "resource_type",
    "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Resource Type",
    "options": "\nCustomers\nVehicles\nWorkers"
   },
@@ -72,7 +75,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-07-25 10:33:38.996908",
+ "modified": "2024-08-30 19:47:46.994870",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GM Worker",

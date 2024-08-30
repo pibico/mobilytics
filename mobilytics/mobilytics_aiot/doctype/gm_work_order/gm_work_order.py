@@ -4,20 +4,11 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import get_datetime, time_diff_in_hours
+from frappe.utils import get_datetime
 from frappe.core.doctype.communication.email import make
 
 class GMWorkOrder(Document):
-  """
-  def before_insert(self):
-    if self.responsible:
-      worker = {
-        'worker': self.responsible,
-        'worker_name': frappe.db.get_value('GM Worker', self.responsible, 'resource_name'),
-        'activity_type': 'HN'
-      }
-      self.append('workers_assigned', worker)
-  """
+
   def validate(self):
     self.calculate_duration()
 
@@ -57,7 +48,15 @@ class GMWorkOrder(Document):
               <p>Saludos,</p>
               <p>Equipo de Gestión de Mantenimiento</p>
             """
-            make(subject=subject, content=message, recipients=recipient, communication_medium="Email", send_email=True)
+            make(
+              subject=subject,
+              content=message,
+              recipients=recipient,
+              communication_medium="Email",
+              send_email=True,
+              reference_doctype=self.doctype,  # Attach to the GM Work Order doctype
+              reference_name=self.name  # Attach to the specific document name
+            )
 
   def on_update(self):
     pass

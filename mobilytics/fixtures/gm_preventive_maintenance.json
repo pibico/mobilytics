@@ -90,15 +90,6 @@
   "title": "10 años"
  },
  {
-  "abbreviation": "O",
-  "days": 0,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-07-15 19:57:53.579934",
-  "name": "O-Otro",
-  "title": "Otro"
- },
- {
   "abbreviation": "M",
   "days": 30,
   "docstatus": 0,
@@ -133,5 +124,14 @@
   "modified": "2024-01-01 20:10:23.148384",
   "name": "S-Semestral",
   "title": "Semestral"
+ },
+ {
+  "abbreviation": "O",
+  "days": 0,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-07-15 19:57:53.579934",
+  "name": "O-Otro",
+  "title": "Otro"
  }
 ]

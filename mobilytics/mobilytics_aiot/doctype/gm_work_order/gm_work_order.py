@@ -5,7 +5,8 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.utils import get_datetime
-from frappe.core.doctype.communication.email import make
+from email.utils import parsedate_to_datetime
+from frappe import get_doc, _, msgprint, throw, enqueue
 
 class GMWorkOrder(Document):
 
@@ -46,17 +47,53 @@ class GMWorkOrder(Document):
               <p>Accede al sistema para más detalles y seguimiento.</p>
               <a href='/app/mobilytics-aiot?docname={self.name}'>{self.name}</a>
               <p>Saludos,</p>
-              <p>Equipo de Gestión de Mantenimiento</p>
+              <p>Equipo Mobilytics i-lanza</p>
             """
-            make(
-              subject=subject,
-              content=message,
-              recipients=recipient,
-              communication_medium="Email",
-              send_email=True,
-              reference_doctype=self.doctype,  # Attach to the GM Work Order doctype
-              reference_name=self.name  # Attach to the specific document name
-            )
+            
+            # Prepare arguments for create_communication
+            communication_args = {
+              'subject': subject,
+              'from': frappe.session.user,
+              'to': recipient,
+              'cc': '',  # Add CC if needed
+              'bcc': '',  # Add BCC if needed
+              'date': frappe.utils.now_datetime().strftime('%Y-%m-%d %H:%M:%S'),
+              'body': message,
+              'contact_doctype': self.doctype,
+              'contact': self.name,
+              'contact_owner': self.owner
+            }
+
+            # Call create_communication
+            create_communication(frappe.as_json(communication_args))
 
   def on_update(self):
     pass
+
+@frappe.whitelist()
+def create_communication(args):
+    args = frappe.parse_json(args)
+    
+    communication = get_doc({
+        'doctype': 'Communication',
+        'subject': args.get('subject'),
+        'sender': args.get('from'),
+        'recipients': args.get('to'),
+        'cc': args.get('cc'),
+        'bcc': args.get('bcc'),
+        'communication_date': args.get('date'),
+        'content': args.get('body'),
+        'communication_medium': 'Email',
+        'reference_doctype': args.get('contact_doctype'),
+        'reference_name': args.get('contact'),
+        'reference_owner': args.get('contact_owner'),
+        'communication_type': 'Communication',
+        'status': 'Linked',
+        'sent_or_received': 'Sent'
+    })
+
+    # Save the communication document
+    
+    communication.insert(ignore_permissions=True)
+
+    return communication.as_dict()

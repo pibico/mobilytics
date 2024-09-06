@@ -150,7 +150,7 @@
    "table_fieldname": "assets_to_review"
   }
  ],
- "modified": "2024-08-09 13:25:39.303717",
+ "modified": "2024-09-06 13:09:21.046540",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Asset",
@@ -184,13 +184,15 @@
    "write": 1
   },
   {
+   "create": 1,
    "email": 1,
    "export": 1,
    "print": 1,
    "read": 1,
    "report": 1,
    "role": "GMAO User",
-   "share": 1
+   "share": 1,
+   "write": 1
   }
  ],
  "search_fields": "asset_desc,asset_family,search_index, address",

@@ -227,6 +227,7 @@ fixtures = [
   "UOM",
   "Warehouse",
   "Item Group",
+  "Translation",
   "Item",
   {
     "dt": "Role",

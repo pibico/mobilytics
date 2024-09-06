@@ -421,7 +421,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-07-18 17:04:48.161820",
+  "modified": "2024-09-03 13:54:34.045599",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -437,7 +437,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 15.0,
+  "sequence_id": 50.0,
   "shortcuts": [],
   "title": "GMAO Settings"
  },
@@ -462,7 +462,7 @@
   "is_hidden": 0,
   "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2024-05-22 13:47:25.149982",
+  "modified": "2024-09-03 13:54:34.017984",
   "module": "Mobilytics AIoT",
   "name": "Mobilytics AIoT",
   "number_cards": [],
@@ -484,7 +484,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 14.0,
+  "sequence_id": 49.0,
   "shortcuts": [],
   "title": "Mobilytics AIoT"
  }

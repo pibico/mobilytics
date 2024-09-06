@@ -1,163 +1,163 @@
-GMAO Settings,Ajustes GMAO
-GM Settings,Ajustes GMAO
-GM Maintenance Type,Tipo de Mantenimiento
-GM Preventive Maintenance,Tipo de Preventivo
-GM Region,Región/Comunidad
-GM Province,Provincia
-Serial,N.Serie
-Prefix,Prefijo Contador
-Digits,Dígitos Contador
-Prefix Counter,Siguiente Contador
-GM Asset Family,Familia Activos
++ Add / Remove Columns ,+ Añade / Elimina Columnas
+Abbreviation,Abreviatura
+Access Log,Registro de Acceso
+Activities,Actividades de Revisión
+Activity,Actividad
+Activity,Trabajo
+Activity Description,Descripción del Trabajo
+Activity Log,Registro de Actividad
+Activity Sheet,Plantilla de Revisión
+Add Material,Añadir Material
+Add Participant,Añadir Participante
+All Assets,Todos los Activos
+"Apply start time, finish time, and sales qty to all participants","Aplica hora de inicio, de fin y cantidad a todos los participantes"
+Are you sure you want to delete this material?,¿Estás seguro de borrar el material?
+Asset Class,Clase de Activo
+Asset Class Description,Descripción Clase Activo
+Asset Description,Descripción Activo
+Asset Family,Familia de Activo
+Asset Group,Grupo de Activos
+Asset Range,Gama de Mantenimiento
+Assets,Activos
+Assets Intervention,Intervención
+Assigned Work Orders,Ordenes de Trabajo Asignadas
+Company,Empresa
+Company Signature,Firma Empresa
+Completed,Completado
+Contact,Contacto
+Cost Qty,Cantidad Coste
+Create Inspection Logs,Crear Registros de Mantenimiento
+Create New Work Order,Crear nueva Orden de Trabajo
+Customer Signature,Firma Cliente
+Data Fields,Ficha Técnica
 Data Sheet,Ficha Técnica
+Data Type,Tipo de Dato
+Delete Participant,Borrar Participante
+Destination coordinates are not available.,Coordenadas del destino no disponibles
+Digits,Dígitos Contador
+Do you want to create a corrective work order for this faulty asset?,¿SI para crear la Orden de Correctivo o NO para enviar presupuesto?
+Edit Order,Editar la Orden
+Enter search terms,Introduce los términos a buscar
+Enter the description of the work performed,Introduce la descripción del trabajo realizado
+Failed to create Work Order,Fallo en la creación de la Orden de Trabajo
+Failed to set work order number,Fallo al establecer el número de la Orden de Trabajo
+Failed to update participants,Fallo al actualizar los participantes
+Failed to update Work Order,Fallo en la actualización de la Orden de Trabajo
+Faulty,Averiado
+File Description,Descripción del Archivo
+Fill Assets,Rellena Activos
+Filter assets,Filtrar activos
+Finish Time,Hora de Fin
+Follow Up From,Seguimiento de
+Follow-Up,Seguimiento
+Gallery,Galería
+General Data,Datos Generales
+Geolocation is not supported by your browser,Geolocalización no admitida por el navegador
+GM Activity Sheet,Plantilla de Revisión
 GM Asset,Activo
 GM Asset Class,Clase de Activo
-Asset Class,Clase de Activo
-Series Prefix,Prefijo Contador
-Contact,Contacto
-User Permission,Permiso de Usuario
-Access Log,Registro de Acceso
-Activity Log,Registro de Actividad
-Route History,Histórico de Rutas
-Integrations,Integraciones
-Settings,Ajustes
-Logs,Registros
-Activity,Actividad
-ID Asset Class,Identificador Clase Activo
-Asset Class Description,Descripción Clase Activo
+GM Asset Family,Familia Activos
+GM Asset Group,Grupo de Activos
+GM Asset Range,Gama de Mantenimiento
+GM Company,Empresa
+GM Data Type,Tipo de Dato
+GM Inspection Log,Registro de Revisión
+GM Intervention,Intervención
+GM Maintenance Type,Tipo de Mantenimiento
+GM Plan Fields,Actividades de Revisión
+GM Preventive Maintenance,Tipo de Preventivo
+GM Province,Provincia
+GM Region,Región/Comunidad
+GM Schedule,Revisión de Mantenimiento
+GM Settings,Ajustes GMAO
+GM System,Sistema
+GM Type,Tipo de Mantenimiento
+GM Work Order,Parte de Trabajo
+GMAO Settings,Ajustes GMAO
+Go To Order,Ir a la Orden
+"Hide Sidebar, Menu, and Comments","Ocultar el Menú Lateral, Menú y Comentarios"
 ID Asset,Identificador Activo
-Asset Description,Descripción Activo
+ID Asset Class,Identificador Clase Activo
+Identifier,ID
+Image Preview,Previsualización
+Inspection Log,Registro de Mantenimiento
+Integrations,Integraciones
+Intervention,Calendario de Intervenciones
+Intervention End,Fin de la Intervención
+Intervention Start,Inicio de la Intervención
+Location Section,Ubicaciones
+Locations,Localizaciones
+Logs,Registros
+Maintenance,Mantenimiento
+Maintenance Type,Tipo de Mantenimiento
+Maintenance: ,Mantenimiento: 
+Maintentance Calendar,Calendario de Mantenimiento
+Make Attachments Public by Default,Hacer los Anexos Públicos por defecto
+Manpower,Mano de Obra
+Material Details,Detalles de Materiales
+Materials,Materiales
+No attachments found for this Work Order.,Orden de Trabajo sin Anexos
+No Code,Sin Código
+No description provided,No se ha proporcionado descripción alguna
+No Employee found for current user:,No se ha encontrado empleado para el usuario actual:
+No GM Worker found for employee:,No se ha encontrado recurso para el empleado:
+Non-Completed Assets,Revisiones no completadas
+Official Bulletin,Boletin Oficial
+Past,Pasadas
+Past Work Orders,Ordenes de Trabajo Finalizadas
+Plan Fields,Actividades de Revisión
+Plan Item,Actividades de Revisión
+Please select a material to delete,Por favor selecciona un material a borrar
+Please select a material to edit,Por favor selecciona un material a editar
+Please select a participant to delete.,Por favor selecciona un participante a borrar
+Please select a participant to edit.,Por favor selecciona un participante a editar
+Please select an asset from the Assets tab first.,Primero elige un activo de la lista
+Prefix,Prefijo Contador
+Prefix Counter,Siguiente Contador
+Print Order,Imprimir la Orden
 Project,Obra
+Project Code,Código Obra
+Project Details,Detalles de la Obra
 Project Name,Descripción Obra
 Project Type,Tipo de Obra
 Projects,Obras
-Project Code,Código Obra
-GM Schedule,Revisión de Mantenimiento
-Schedule,Revisión de Mantenimiento
-Maintenance Type,Tipo de Mantenimiento
-GM Type,Tipo de Mantenimiento
-Asset Family,Familia de Activo
+Province,Provincia
+Public,Mobilytics
+Resource,Recurso
+Resource Name,Nombre
+Route History,Histórico de Rutas
 Rule,Norma
-Official Bulletin,Boletin Oficial
-Data Fields,Ficha Técnica
-GM Plan Fields,Actividades de Revisión
-Plan Fields,Actividades de Revisión
-GM Asset Group,Grupo de Activos
-Asset Group,Grupo de Activos
-GM Activity Sheet,Plantilla de Revisión
-Activity Sheet,Plantilla de Revisión
-Activity,Trabajo
-Identifier,ID
+Sales Qty,Cantidad Venta
+Schedule,Revisión de Mantenimiento
+Schedule Type,Tipo Programa
+Scheduled Time,Tiempo Planificado
+Search assets,Buscar activos
+Serial,N.Serie
+Series Prefix,Prefijo Contador
+Settings,Ajustes
+Share Order,Compartir la Orden
+Sidebar,Menú
+Signatures,Firmas
+Site,Obra
+Site,Obra
+System,Sistema
+Technician,Técnico
 Time,Tiempo
 Time in minutes,Duración en minutos
-GM Intervention,Intervención
-Maintentance Calendar,Calendario de Mantenimiento
-GM Work Order,Parte de Trabajo
-GM Inspection Log,Registro de Revisión
-Inspection Log,Registro de Mantenimiento
-Create Inspection Logs,Crear Registros de Mantenimiento
-Works,Trabajos
-Workers,Operarios
-GM Company,Empresa
-Company,Empresa
-GM Asset Range,Gama de Mantenimiento
-GM System,Sistema
-System,Sistema
-Plan Item,Actividades de Revisión
-Scheduled Time,Tiempo Planificado
-Maintenance,Mantenimiento
-Site,Obra
-Intervention,Calendario de Intervenciones
-GM Data Type,Tipo de Dato
-Data Type,Tipo de Dato
-Asset Range,Gama de Mantenimiento
-Province,Provincia
-Resource,Recurso
-Abbreviation,Abreviatura
-Activities,Actividades de Revisión
-Work Description,Descripción del Trabajo
-Work Status,Estado
-Work Priority,Prioridad
-Intervention Start,Inicio de la Intervención
-Intervention End,Fin de la Intervención
-Resource Name,Nombre
-Project Details,Detalles de la Obra
-Signatures,Firmas
-Customer Signature,Firma Cliente
-Company Signature,Firma Empresa
-Material Details,Detalles de Materiales
-Sales Qty,Cantidad Venta
-Assets Intervention,Intervención
-+ Add / Remove Columns ,+ Añade / Elimina Columnas
-Manpower,Mano de Obra
 Type a reply / comment,Teclea un comentario / réplica
-Public,Mobilytics
-No Code,Sin Código
-Materials,Materiales
-Workers Assignment,Asignación de Recursos
-Finish Time,Hora de Fin
-Cost Qty,Cantidad Coste
-Activity Description,Descripción del Trabajo
-General Data,Datos Generales
-Make Attachments Public by Default,Hacer los Anexos Públicos por defecto
-"Hide Sidebar, Menu, and Comments","Ocultar el Menú Lateral, Menú y Comentarios"
-UOM,UdM
-Assets,Activos
-Work Order Number,Nº Trabajo
-Schedule Type,Tipo Programa
-Fill Assets,Rellena Activos
-Work Order Details,Detalles OT
-Go To Order,Ir a la Orden
-Print Order,Imprimir la Orden
-Edit Order,Editar la Orden
-Share Order,Compartir la Orden
-No description provided,No se ha proporcionado descripción alguna
-Location Section,Ubicaciones
-Locations,Localizaciones
-Maintenance: ,Mantenimiento: 
-Search assets,Buscar activos
-Filter assets,Filtrar activos
-Enter search terms,Introduce los términos a buscar
-Non-Completed Assets,Revisiones no completadas
-Completed,Completado
-All Assets,Todos los Activos
-Enter the description of the work performed,Introduce la descripción del trabajo realizado
-Update Inspection Log,Actualiza el Registro de Inspección
-Assigned Work Orders,Ordenes de Trabajo Asignadas
-Please select a material to edit,Por favor selecciona un material a editar
-Please select a material to delete,Por favor selecciona un material a borrar
-Add Material,Añadir Material
-Are you sure you want to delete this material?,¿Estás seguro de borrar el material?
-Past,Pasadas
-Please select an asset from the Assets tab first.,Primero elige un activo de la lista
-No Employee found for current user:,No se ha encontrado empleado para el usuario actual:
-No GM Worker found for employee:,No se ha encontrado recurso para el empleado:
-Create New Work Order,Crear nueva Orden de Trabajo
-Failed to set work order number,Fallo al establecer el número de la Orden de Trabajo
-Work Order created successfully,Orden de Trabajo creada satisfactoriamente
-Failed to create Work Order,Fallo en la creación de la Orden de Trabajo
-Work Order updated successfully,Orden de Trabajo actualizada satisfactoriamente
-Failed to update Work Order,Fallo en la actualización de la Orden de Trabajo
-Destination coordinates are not available.,Coordenadas del destino no disponibles
 Unable to access you location. Please enable location services and try again.,Geolocalización desactivada. Actívala
-Geolocation is not supported by your browser,Geolocalización no admitida por el navegador
-Please select a participant to edit.,Por favor selecciona un participante a editar
-Please select a participant to delete.,Por favor selecciona un participante a borrar
-Add Participant,Añadir Participante
+UOM,UdM
+Update Inspection Log,Actualiza el Registro de Inspección
 Update Participant,Actualizar Participant
-Delete Participant,Borrar Participante
-"Apply start time, finish time, and sales qty to all participants","Aplica hora de inicio, de fin y cantidad a todos los participantes"
-Failed to update participants,Fallo al actualizar los participantes
+User Permission,Permiso de Usuario
 Verified,Verificado
-Technician,Técnico
-Follow-Up,Seguimiento
-Do you want to create a corrective work order for this faulty asset?,¿SI para crear la Orden de Correctivo o NO para enviar presupuesto?
-Faulty,Averiado
-Follow Up From,Seguimiento de
-Gallery,Galería
-Image Preview,Previsualización
-No attachments found for this Work Order.,Orden de Trabajo sin Anexos
-Site,Obra
-Past Work Orders,Ordenes de Trabajo Finalizadas
-Sidebar,Menú
-File Description,Descripción del Archivo
+Work Description,Descripción del Trabajo
+Work Order created successfully,Orden de Trabajo creada satisfactoriamente
+Work Order Details,Detalles OT
+Work Order Number,Nº Trabajo
+Work Order updated successfully,Orden de Trabajo actualizada satisfactoriamente
+Work Priority,Prioridad
+Work Status,Estado
+Workers,Operarios
+Workers Assignment,Asignación de Recursos
+Works,Trabajos

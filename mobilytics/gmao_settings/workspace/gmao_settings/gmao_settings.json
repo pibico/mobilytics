@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
- "creation": "2024-07-18 14:17:31.428911",
+ "creation": "2024-09-01 20:05:16.931734",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -251,7 +251,7 @@
    "type": "Link"
   }
  ],
- "modified": "2024-07-18 17:04:48.161820",
+ "modified": "2024-09-03 13:54:34.045599",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GMAO Settings",
@@ -265,7 +265,7 @@
    "role": "GMAO Administrator"
   }
  ],
- "sequence_id": 15.0,
+ "sequence_id": 50.0,
  "shortcuts": [],
  "title": "GMAO Settings"
 }

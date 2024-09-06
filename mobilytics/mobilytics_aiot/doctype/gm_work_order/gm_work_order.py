@@ -23,6 +23,14 @@ class GMWorkOrder(Document):
       self.duration = 0
 
   def after_insert(self):
+    self.send_responsible_email()
+
+  def on_update(self):
+    # Check if the responsible field has changed
+    if self.has_value_changed('responsible'):
+      self.send_responsible_email()
+
+  def send_responsible_email(self):
     if self.responsible:
       # Fetch the employee linked to GM Worker
       employee = frappe.db.get_value('GM Worker', self.responsible, 'employee')
@@ -49,7 +57,7 @@ class GMWorkOrder(Document):
               <p>Saludos,</p>
               <p>Equipo Mobilytics i-lanza</p>
             """
-            
+
             # Prepare arguments for create_communication
             communication_args = {
               'subject': subject,
@@ -64,36 +72,46 @@ class GMWorkOrder(Document):
               'contact_owner': self.owner
             }
 
-            # Call create_communication
+            # Call create_communication and send the email
             create_communication(frappe.as_json(communication_args))
-
-  def on_update(self):
-    pass
 
 @frappe.whitelist()
 def create_communication(args):
-    args = frappe.parse_json(args)
-    
-    communication = get_doc({
-        'doctype': 'Communication',
-        'subject': args.get('subject'),
-        'sender': args.get('from'),
-        'recipients': args.get('to'),
-        'cc': args.get('cc'),
-        'bcc': args.get('bcc'),
-        'communication_date': args.get('date'),
-        'content': args.get('body'),
-        'communication_medium': 'Email',
-        'reference_doctype': args.get('contact_doctype'),
-        'reference_name': args.get('contact'),
-        'reference_owner': args.get('contact_owner'),
-        'communication_type': 'Communication',
-        'status': 'Linked',
-        'sent_or_received': 'Sent'
-    })
+  args = frappe.parse_json(args)
 
-    # Save the communication document
-    
-    communication.insert(ignore_permissions=True)
+  # Create the communication document
+  communication = frappe.get_doc({
+    'doctype': 'Communication',
+    'subject': args.get('subject'),
+    'sender': args.get('from'),
+    'recipients': args.get('to'),
+    'cc': args.get('cc'),
+    'bcc': args.get('bcc'),
+    'communication_date': args.get('date'),
+    'content': args.get('body'),
+    'communication_medium': 'Email',
+    'reference_doctype': args.get('contact_doctype'),
+    'reference_name': args.get('contact'),
+    'reference_owner': args.get('contact_owner'),
+    'communication_type': 'Communication',
+    'status': 'Linked',
+    'sent_or_received': 'Sent'
+  })
 
-    return communication.as_dict()
+  # Insert the communication document
+  communication.insert(ignore_permissions=True)
+
+  # Enqueue the email to be sent
+  frappe.sendmail(
+    recipients=args.get('to'),
+    cc=args.get('cc'),
+    bcc=args.get('bcc'),
+    subject=args.get('subject'),
+    message=args.get('body'),
+    reference_doctype=args.get('contact_doctype'),
+    reference_name=args.get('contact'),
+    attachments=None,  # Add any attachments if needed
+    delayed=True  # This will enqueue the email
+  )
+
+  return communication.as_dict()

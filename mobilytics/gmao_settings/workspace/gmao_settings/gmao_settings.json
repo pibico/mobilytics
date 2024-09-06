@@ -1,8 +1,13 @@
 {
  "charts": [],
- "content": "[{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
+ "content": "[{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
  "creation": "2024-09-01 20:05:16.931734",
- "custom_blocks": [],
+ "custom_blocks": [
+  {
+   "custom_block_name": "GM Workspace Footer",
+   "label": "GM Workspace Footer"
+  }
+ ],
  "docstatus": 0,
  "doctype": "Workspace",
  "for_user": "",
@@ -251,7 +256,7 @@
    "type": "Link"
   }
  ],
- "modified": "2024-09-03 13:54:34.045599",
+ "modified": "2024-09-06 19:03:33.371905",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GMAO Settings",

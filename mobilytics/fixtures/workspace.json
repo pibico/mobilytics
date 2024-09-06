@@ -1,8 +1,16 @@
 [
  {
   "charts": [],
-  "content": "[{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
-  "custom_blocks": [],
+  "content": "[{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "GMAO Settings",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
   "docstatus": 0,
   "doctype": "Workspace",
   "for_user": "",
@@ -421,7 +429,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-09-03 13:54:34.045599",
+  "modified": "2024-09-06 19:03:33.371905",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -443,8 +451,15 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}}]",
+  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
    {
     "custom_block_name": "GM Mobilytics AIoT",
     "label": "GM Mobilytics AIoT",
@@ -462,7 +477,7 @@
   "is_hidden": 0,
   "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2024-09-03 13:54:34.017984",
+  "modified": "2024-09-06 19:03:11.124691",
   "module": "Mobilytics AIoT",
   "name": "Mobilytics AIoT",
   "number_cards": [],

@@ -209,7 +209,7 @@ fixtures = [
   {
     "dt": "Workspace",
     "filters": {
-      "module": ["in", ["Mobilytics AIoT", "GMAO Settings", "GMAO Customer"]]
+      "module": ["in", ["Mobilytics AIoT", "GMAO Settings", ""]]
     }
   },
   {

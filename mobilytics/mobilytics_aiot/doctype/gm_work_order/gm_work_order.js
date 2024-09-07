@@ -18,7 +18,8 @@ frappe.ui.form.on('GM Work Order', {
       frm.add_custom_button(__('Follow-Up'), function() {
         create_follow_up_work_order(frm);
       });
-    }    
+    }
+    gmFileDescription(frm);    
   },
   maintenance_type: function(frm) {
     generate_work_order_number(frm);
@@ -37,6 +38,24 @@ frappe.ui.form.on('GM Work Order', {
     fill_address(frm);
   }
 });
+
+async function gmFileDescription(frm) {
+  var liElements = document.querySelectorAll('li.attachment-row');
+	if (liElements && liElements.length > 0 ) {
+	    liElements.forEach(function(liElement) {
+	        let nameFileHref = liElement.querySelector('a[href]:not([href=""])');
+          let nameFile = nameFileHref.getAttribute('href').split('/').pop();
+	        frappe.db.get_value("File", nameFile, "gm_file_description").then(function(res) {
+    	        let resp = (res && res.message ? res.message : {} );
+                if (resp && resp.gm_file_description && resp.gm_file_description !== "") {
+    	            var fileElement = liElement.querySelector('a.ellipsis[title]:not([title=""])');
+                  fileElement.textContent = resp.gm_file_description;
+                  fileElement.setAttribute('title', resp.gm_file_description);
+                }
+	        });
+	    });
+	}
+}
 
 function create_follow_up_work_order(frm) {
   frappe.call({

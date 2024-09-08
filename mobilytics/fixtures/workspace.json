@@ -1,6 +1,85 @@
 [
  {
   "charts": [],
+  "content": "[{\"id\":\"2kQAdA-3T1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">ERPNext</span>\",\"col\":12}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "folder-normal-large",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "ERPNext",
+  "links": [],
+  "modified": "2024-08-31 17:25:18.894765",
+  "module": null,
+  "name": "ERPNext",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "ERPNext",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "System Manager"
+   },
+   {
+    "parent": "ERPNext",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "AIDUCT Administrator"
+   },
+   {
+    "parent": "ERPNext",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO Administrator"
+   }
+  ],
+  "sequence_id": 15.0,
+  "shortcuts": [],
+  "title": "ERPNext"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"WRwf07soR4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">kkkk</span>\",\"col\":12}},{\"id\":\"7HJEuRFy33\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GR Multi Data\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GR Multi Data",
+    "label": "GR Multi Data",
+    "parent": "kkkk",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "kkkk",
+  "links": [],
+  "modified": "2024-08-31 17:25:18.473795",
+  "module": null,
+  "name": "kkkk",
+  "number_cards": [],
+  "parent_page": "AIDUCT Pro",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 5.0,
+  "shortcuts": [],
+  "title": "kkkk"
+ },
+ {
+  "charts": [],
   "content": "[{\"id\":\"iYgjbL9S_2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">SISTEMAS I-LANZA</span>\",\"col\":12}}]",
   "custom_blocks": [],
   "docstatus": 0,
@@ -484,7 +563,109 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"XX-Ya748Wg\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"16SxYBkkMr\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hola,</b></span>\",\"col\":12}},{\"id\":\"_l3AlTENxF\",\"type\":\"paragraph\",\"data\":{\"text\":\"&nbsp; Aquí encontrará una forma ágil de acceder a la funcionalidad del sistema AIDUCT Pro diseñado para el&nbsp;<b>Grupo I-Lanza</b>. Este espacio de trabajo irá presentando nuevas opciones accesibles para los empleados.\",\"col\":12}},{\"id\":\"tbgXq93lys\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KhkF6jj0As\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo\",\"col\":3}},{\"id\":\"MVFPDymHnC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VPwtTnZ4At\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Documentos del Taller\",\"col\":3}},{\"id\":\"1UQnU0ollT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fbK2VmehqC\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"510T856lFG\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">GMAO Customer</span>\",\"col\":12}},{\"id\":\"omqwOGgQYt\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics Customer\",\"col\":12}},{\"id\":\"bqIVSLDISn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "GMAO Customer",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "GM Mobilytics Customer",
+    "label": "GM Mobilytics Customer",
+    "parent": "GMAO Customer",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "gmao",
+  "indicator_color": "",
+  "is_hidden": 0,
+  "label": "GMAO Customer",
+  "links": [],
+  "modified": "2024-09-06 23:41:22.784919",
+  "module": "",
+  "name": "GMAO Customer",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "GMAO Customer",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Customer"
+   }
+  ],
+  "sequence_id": 51.0,
+  "shortcuts": [],
+  "title": "GMAO Customer"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "GM Mobilytics AIoT",
+    "label": "GM Mobilytics AIoT",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "mobilytics",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Mobilytics AIoT",
+  "links": [],
+  "modified": "2024-09-06 19:03:11.124691",
+  "module": "Mobilytics AIoT",
+  "name": "Mobilytics AIoT",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO Administrator"
+   },
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO User"
+   }
+  ],
+  "sequence_id": 49.0,
+  "shortcuts": [],
+  "title": "Mobilytics AIoT"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"XX-Ya748Wg\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"16SxYBkkMr\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hola,</b></span>\",\"col\":12}},{\"id\":\"_l3AlTENxF\",\"type\":\"paragraph\",\"data\":{\"text\":\"&nbsp; Aquí encontrará una forma ágil de acceder a la funcionalidad del sistema AIDUCT Pro diseñado para el&nbsp;<b>Grupo I-Lanza</b>. Este espacio de trabajo irá presentando nuevas opciones accesibles para los empleados.\",\"col\":12}},{\"id\":\"tbgXq93lys\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KhkF6jj0As\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo\",\"col\":3}},{\"id\":\"6cNgDK62uc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Gasto\",\"col\":3}},{\"id\":\"MVFPDymHnC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VPwtTnZ4At\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Documentos del Taller\",\"col\":3}},{\"id\":\"1UQnU0ollT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fbK2VmehqC\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AID Workspace Footer",
@@ -510,7 +691,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2024-09-03 13:54:32.412193",
+  "modified": "2024-09-05 12:09:12.004749",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -536,6 +717,22 @@
     "stats_filter": null,
     "type": "URL",
     "url": "/aiduct-pro-docs-taller/new"
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Hojas de Gasto",
+    "link_to": null,
+    "parent": "AIDUCT Pro",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "/aiduct-pro-expense-claim/new"
    },
    {
     "color": "Grey",
@@ -704,7 +901,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-09-03 13:54:32.434092",
+  "modified": "2024-07-01 09:41:47.499645",
   "module": "",
   "name": "Comercial y OT",
   "number_cards": [
@@ -777,7 +974,7 @@
     "role": "Sales User"
    }
   ],
-  "sequence_id": 3.0,
+  "sequence_id": 47.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -864,7 +1061,7 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"xuHS9yN4N8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cuadro de Mando - Actividad\",\"col\":4}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"tHoqYfHzmo\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipo de Gasto\",\"col\":3}},{\"id\":\"5dju-Sewkq\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Gasto\",\"col\":3}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"xuHS9yN4N8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cuadro de Mando - Actividad\",\"col\":4}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AID Workspace Header",
@@ -890,7 +1087,7 @@
   "is_hidden": 0,
   "label": "Recursos Humanos",
   "links": [],
-  "modified": "2024-09-03 13:54:32.460194",
+  "modified": "2024-09-05 11:50:25.878607",
   "module": "",
   "name": "Recursos Humanos",
   "number_cards": [],
@@ -912,7 +1109,7 @@
     "role": "HR User"
    }
   ],
-  "sequence_id": 4.0,
+  "sequence_id": 48.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -936,6 +1133,22 @@
     "format": null,
     "icon": null,
     "kanban_board": null,
+    "label": "Tipo de Gasto",
+    "link_to": "Expense Claim Type",
+    "parent": "Recursos Humanos",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
     "label": "Datos Nómina por Empleado",
     "link_to": "Datos Nómina por Empleado",
     "parent": "Recursos Humanos",
@@ -944,6 +1157,22 @@
     "restrict_to_domain": null,
     "stats_filter": null,
     "type": "Report",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Hojas de Gasto",
+    "link_to": "Expense Claim",
+    "parent": "Recursos Humanos",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
     "url": null
    },
    {
@@ -1092,107 +1321,5 @@
    }
   ],
   "title": "Recursos Humanos"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"510T856lFG\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">GMAO Customer</span>\",\"col\":12}},{\"id\":\"omqwOGgQYt\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics Customer\",\"col\":12}},{\"id\":\"bqIVSLDISn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
-  "custom_blocks": [
-   {
-    "custom_block_name": "GM Workspace Footer",
-    "label": "GM Workspace Footer",
-    "parent": "GMAO Customer",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   },
-   {
-    "custom_block_name": "GM Mobilytics Customer",
-    "label": "GM Mobilytics Customer",
-    "parent": "GMAO Customer",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "gmao",
-  "indicator_color": "",
-  "is_hidden": 0,
-  "label": "GMAO Customer",
-  "links": [],
-  "modified": "2024-09-06 23:41:22.784919",
-  "module": "",
-  "name": "GMAO Customer",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "GMAO Customer",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "Customer"
-   }
-  ],
-  "sequence_id": 51.0,
-  "shortcuts": [],
-  "title": "GMAO Customer"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
-  "custom_blocks": [
-   {
-    "custom_block_name": "GM Workspace Footer",
-    "label": "GM Workspace Footer",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   },
-   {
-    "custom_block_name": "GM Mobilytics AIoT",
-    "label": "GM Mobilytics AIoT",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "mobilytics",
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "Mobilytics AIoT",
-  "links": [],
-  "modified": "2024-09-06 19:03:11.124691",
-  "module": "Mobilytics AIoT",
-  "name": "Mobilytics AIoT",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO Administrator"
-   },
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO User"
-   }
-  ],
-  "sequence_id": 49.0,
-  "shortcuts": [],
-  "title": "Mobilytics AIoT"
  }
 ]

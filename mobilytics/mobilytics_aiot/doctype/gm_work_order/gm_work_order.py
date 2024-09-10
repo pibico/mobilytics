@@ -22,8 +22,10 @@ class GMWorkOrder(Document):
     else:
       self.duration = 0
 
+  """
   def after_insert(self):
     self.send_responsible_email()
+  """
 
   def on_update(self):
     # Check if the responsible field has changed

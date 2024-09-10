@@ -665,7 +665,7 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"XX-Ya748Wg\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"16SxYBkkMr\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hola,</b></span>\",\"col\":12}},{\"id\":\"_l3AlTENxF\",\"type\":\"paragraph\",\"data\":{\"text\":\"&nbsp; Aquí encontrará una forma ágil de acceder a la funcionalidad del sistema AIDUCT Pro diseñado para el&nbsp;<b>Grupo I-Lanza</b>. Este espacio de trabajo irá presentando nuevas opciones accesibles para los empleados.\",\"col\":12}},{\"id\":\"tbgXq93lys\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KhkF6jj0As\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo\",\"col\":3}},{\"id\":\"6cNgDK62uc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Gasto\",\"col\":3}},{\"id\":\"MVFPDymHnC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VPwtTnZ4At\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Documentos del Taller\",\"col\":3}},{\"id\":\"1UQnU0ollT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fbK2VmehqC\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"XX-Ya748Wg\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"16SxYBkkMr\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hola,</b></span>\",\"col\":12}},{\"id\":\"_l3AlTENxF\",\"type\":\"paragraph\",\"data\":{\"text\":\"&nbsp; Aquí encontrará una forma ágil de acceder a la funcionalidad del sistema AIDUCT Pro diseñado para el&nbsp;<b>Grupo I-Lanza</b>. Este espacio de trabajo irá presentando nuevas opciones accesibles para los empleados.\",\"col\":12}},{\"id\":\"tbgXq93lys\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KhkF6jj0As\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo\",\"col\":3}},{\"id\":\"MVFPDymHnC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VPwtTnZ4At\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Documentos del Taller\",\"col\":3}},{\"id\":\"1UQnU0ollT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fbK2VmehqC\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AID Workspace Footer",
@@ -691,7 +691,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2024-09-05 12:09:12.004749",
+  "modified": "2024-09-03 13:54:32.412193",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -717,22 +717,6 @@
     "stats_filter": null,
     "type": "URL",
     "url": "/aiduct-pro-docs-taller/new"
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Hojas de Gasto",
-    "link_to": null,
-    "parent": "AIDUCT Pro",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/aiduct-pro-expense-claim/new"
    },
    {
     "color": "Grey",
@@ -901,7 +885,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-07-01 09:41:47.499645",
+  "modified": "2024-09-03 13:54:32.434092",
   "module": "",
   "name": "Comercial y OT",
   "number_cards": [
@@ -974,7 +958,7 @@
     "role": "Sales User"
    }
   ],
-  "sequence_id": 47.0,
+  "sequence_id": 3.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -1061,7 +1045,7 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"tHoqYfHzmo\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipo de Gasto\",\"col\":3}},{\"id\":\"5dju-Sewkq\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Gasto\",\"col\":3}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"xuHS9yN4N8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cuadro de Mando - Actividad\",\"col\":4}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"xuHS9yN4N8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cuadro de Mando - Actividad\",\"col\":4}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AID Workspace Header",
@@ -1087,7 +1071,7 @@
   "is_hidden": 0,
   "label": "Recursos Humanos",
   "links": [],
-  "modified": "2024-09-05 11:50:25.878607",
+  "modified": "2024-09-03 13:54:32.460194",
   "module": "",
   "name": "Recursos Humanos",
   "number_cards": [],
@@ -1109,7 +1093,7 @@
     "role": "HR User"
    }
   ],
-  "sequence_id": 48.0,
+  "sequence_id": 4.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -1133,22 +1117,6 @@
     "format": null,
     "icon": null,
     "kanban_board": null,
-    "label": "Tipo de Gasto",
-    "link_to": "Expense Claim Type",
-    "parent": "Recursos Humanos",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": "[]",
-    "type": "DocType",
-    "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
     "label": "Datos Nómina por Empleado",
     "link_to": "Datos Nómina por Empleado",
     "parent": "Recursos Humanos",
@@ -1157,22 +1125,6 @@
     "restrict_to_domain": null,
     "stats_filter": null,
     "type": "Report",
-    "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Hojas de Gasto",
-    "link_to": "Expense Claim",
-    "parent": "Recursos Humanos",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": "[]",
-    "type": "DocType",
     "url": null
    },
    {

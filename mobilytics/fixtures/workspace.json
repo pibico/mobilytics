@@ -1,51 +1,6 @@
 [
  {
   "charts": [],
-  "content": "[{\"id\":\"2kQAdA-3T1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">ERPNext</span>\",\"col\":12}}]",
-  "custom_blocks": [],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "folder-normal-large",
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "ERPNext",
-  "links": [],
-  "modified": "2024-08-31 17:25:18.894765",
-  "module": null,
-  "name": "ERPNext",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "ERPNext",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "System Manager"
-   },
-   {
-    "parent": "ERPNext",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "AIDUCT Administrator"
-   },
-   {
-    "parent": "ERPNext",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO Administrator"
-   }
-  ],
-  "sequence_id": 15.0,
-  "shortcuts": [],
-  "title": "ERPNext"
- },
- {
-  "charts": [],
   "content": "[{\"id\":\"WRwf07soR4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">kkkk</span>\",\"col\":12}},{\"id\":\"7HJEuRFy33\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GR Multi Data\",\"col\":12}}]",
   "custom_blocks": [
    {
@@ -608,60 +563,6 @@
   "sequence_id": 51.0,
   "shortcuts": [],
   "title": "GMAO Customer"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
-  "custom_blocks": [
-   {
-    "custom_block_name": "GM Workspace Footer",
-    "label": "GM Workspace Footer",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   },
-   {
-    "custom_block_name": "GM Mobilytics AIoT",
-    "label": "GM Mobilytics AIoT",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "mobilytics",
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "Mobilytics AIoT",
-  "links": [],
-  "modified": "2024-09-06 19:03:11.124691",
-  "module": "Mobilytics AIoT",
-  "name": "Mobilytics AIoT",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO Administrator"
-   },
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO User"
-   }
-  ],
-  "sequence_id": 49.0,
-  "shortcuts": [],
-  "title": "Mobilytics AIoT"
  },
  {
   "charts": [],
@@ -1273,5 +1174,59 @@
    }
   ],
   "title": "Recursos Humanos"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "GM Mobilytics AIoT",
+    "label": "GM Mobilytics AIoT",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "mobilytics",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Mobilytics AIoT",
+  "links": [],
+  "modified": "2024-09-06 19:03:11.124691",
+  "module": "Mobilytics AIoT",
+  "name": "Mobilytics AIoT",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO Administrator"
+   },
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO User"
+   }
+  ],
+  "sequence_id": 49.0,
+  "shortcuts": [],
+  "title": "Mobilytics AIoT"
  }
 ]

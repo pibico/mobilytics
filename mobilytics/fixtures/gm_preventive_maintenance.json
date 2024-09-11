@@ -90,15 +90,6 @@
   "title": "10 años"
  },
  {
-  "abbreviation": "M",
-  "days": 30,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:03:08.351439",
-  "name": "M-Mensual",
-  "title": "Mensual"
- },
- {
   "abbreviation": "O",
   "days": 0,
   "docstatus": 0,
@@ -108,15 +99,6 @@
   "title": "Otro"
  },
  {
-  "abbreviation": "T",
-  "days": 90,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.771711",
-  "name": "T-Trimestral",
-  "title": "Trimestral"
- },
- {
   "abbreviation": "6M",
   "days": 180,
   "docstatus": 0,
@@ -124,6 +106,24 @@
   "modified": "2024-01-01 20:10:23.148384",
   "name": "S-Semestral",
   "title": "Semestral"
+ },
+ {
+  "abbreviation": "M",
+  "days": 30,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:03:08.351439",
+  "name": "M-Mensual",
+  "title": "Mensual"
+ },
+ {
+  "abbreviation": "T",
+  "days": 90,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.771711",
+  "name": "T-Trimestral",
+  "title": "Trimestral"
  },
  {
   "abbreviation": "A",

@@ -80,6 +80,7 @@
    "fieldname": "customer",
    "fieldtype": "Data",
    "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Customer",
    "read_only": 1
   },
@@ -363,7 +364,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-09-06 22:58:02.104498",
+ "modified": "2024-09-11 20:23:04.943968",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

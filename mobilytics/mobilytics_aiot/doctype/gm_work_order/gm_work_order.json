@@ -110,7 +110,8 @@
   {
    "fieldname": "end_intervention",
    "fieldtype": "Datetime",
-   "label": "Intervention End"
+   "label": "Intervention End",
+   "read_only": 1
   },
   {
    "fieldname": "maintenance_type",
@@ -364,7 +365,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-09-11 20:23:04.943968",
+ "modified": "2024-09-12 17:31:08.318227",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

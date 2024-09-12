@@ -5389,10 +5389,10 @@
   "docstatus": 0,
   "doctype": "Translation",
   "language": "es",
-  "modified": "2021-11-18 09:32:54.835671",
+  "modified": "2024-09-12 18:09:06.232106",
   "name": "0a60b08801",
   "source_text": "Timesheet",
-  "translated_text": "Parte de Trabajo"
+  "translated_text": "Hoja de Trabajo"
  },
  {
   "context": null,
@@ -7577,5 +7577,18 @@
   "name": "u4p1o0lpu8",
   "source_text": "Reset Password",
   "translated_text": "Restablecer Contraseña"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-09-12 17:17:43.851718",
+  "name": "sf7e7h122k",
+  "source_text": "Finished",
+  "translated_text": "Concluido"
  }
 ]

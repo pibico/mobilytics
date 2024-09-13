@@ -395,14 +395,15 @@ def remove_asset_and_inspection_log(work_order, asset_inspection):
         return {"success": False, "message": _("Failed to remove Asset and Inspection Log")}
 
 @frappe.whitelist()
-def create_follow_up_work_order(original_work_order):
+def create_follow_up_work_order(original_work_order, responsible=None):
     original_doc = frappe.get_doc("GM Work Order", original_work_order)
     
+    # Create a new work order
     new_work_order = frappe.new_doc("GM Work Order")
     new_work_order.work_description = f"Seguimiento: {original_doc.work_description}"
     new_work_order.project = original_doc.project
     new_work_order.address = original_doc.address
-    new_work_order.responsible = original_doc.responsible
+    new_work_order.responsible = responsible or original_doc.responsible  # Use the selected responsible or fallback to the original one
     new_work_order.maintenance_type = original_doc.maintenance_type
     new_work_order.work_priority = original_doc.work_priority
     new_work_order.work_status = "Assigned"

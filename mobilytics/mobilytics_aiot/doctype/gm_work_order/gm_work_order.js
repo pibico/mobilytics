@@ -3,24 +3,29 @@ frappe.ui.form.on('GM Work Order', {
     setup_address_query(frm);
     fill_address(frm);
   },
+  
   refresh: function(frm) {
     set_asset_query(frm);
     set_inspection_log_query(frm);
     setup_address_query(frm);
     fill_address(frm);
+    
     if (frm.doc.maintenance_type === 'Preventivo') {
       frm.add_custom_button(__('Fill Assets'), function() {
         show_fill_assets_dialog(frm);
       });
     }
+    
     // Add the "Create Follow-Up Work Order" button for finished work orders
     if (frm.doc.work_status === 'Finished' && frm.doc.maintenance_type !== 'Preventivo') {
       frm.add_custom_button(__('Follow-Up'), function() {
-        create_follow_up_work_order(frm);
+        show_follow_up_responsible_dialog(frm);
       });
     }
+    
     gmFileDescription(frm);    
   },
+
   maintenance_type: function(frm) {
     generate_work_order_number(frm);
   },
@@ -38,6 +43,30 @@ frappe.ui.form.on('GM Work Order', {
     fill_address(frm);
   }
 });
+
+function show_follow_up_responsible_dialog(frm) {
+  let dialog = new frappe.ui.Dialog({
+    title: __('Select Responsible for Follow-Up'),
+    fields: [
+      {
+        label: 'Responsible',
+        fieldname: 'responsible',
+        fieldtype: 'Link',
+        options: 'GM Worker',
+        default: frm.doc.responsible,
+        reqd: 1
+      }
+    ],
+    primary_action_label: 'Create Follow-Up',
+    primary_action(values) {
+      // Pass the selected responsible to the follow-up creation function
+      create_follow_up_work_order(frm, values.responsible);
+      dialog.hide();
+    }
+  });
+  
+  dialog.show();
+}
 
 async function gmFileDescription(frm) {
   var liElements = document.querySelectorAll('li.attachment-row');
@@ -61,7 +90,8 @@ function create_follow_up_work_order(frm) {
   frappe.call({
     method: 'mobilytics.gmao_settings.utils.create_follow_up_work_order',
     args: {
-      original_work_order: frm.doc.name
+      original_work_order: frm.doc.name,
+      responsible: responsible
     },
     callback: function(r) {
       if (r.message) {

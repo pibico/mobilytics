@@ -11,16 +11,16 @@ from frappe import get_doc, _, msgprint, throw, enqueue
 class GMWorkOrder(Document):
 
   def validate(self):
-    self.calculate_duration()
+    self.calculate_total_men_hours()
 
-  def calculate_duration(self):
-    if self.start_intervention and self.end_intervention:
-      start = get_datetime(self.start_intervention)
-      end = get_datetime(self.end_intervention)
-      duration = (end - start).total_seconds() / 3600  # Convert to hours
-      self.duration = round(duration, 2)
-    else:
-      self.duration = 0
+  def calculate_total_men_hours(self):
+    # Summing up the sales_qty (man-hours) only for rows with activity_type 'HN'
+    total_sales_qty = sum(
+      [float(row.sales_qty) for row in self.workers_assigned if row.activity_type == 'HN' and row.sales_qty]
+    )
+    
+    # Set the total man-hours to the duration field
+    self.duration = round(total_sales_qty, 2) if total_sales_qty > 0 else 0
 
   """
   def after_insert(self):

@@ -213,6 +213,12 @@ fixtures = [
     }
   },
   {
+    "dt": "Print Format",
+    "filters": {
+      "module": ["in", ["Mobilytics AIoT", "GMAO Settings", ""]]
+    }
+  },
+  {
     "dt": "Custom HTML Block",
     "filters": {"name": ["like", "GM%"]}
   },

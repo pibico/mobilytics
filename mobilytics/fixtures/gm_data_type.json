@@ -255,6 +255,96 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-02 12:41:33.079885",
+  "name": "Año Fabricación",
+  "title": "Año Fabricación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:46:29.366487",
+  "name": "Potencia Frigorífica",
+  "title": "Potencia Frigorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 14:53:25.249891",
+  "name": "Numero lazos/zonas",
+  "title": "Numero lazos/zonas",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-06-14 10:25:05.513769",
+  "name": "Tipo de Extintor",
+  "title": "Tipo de Extintor",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-06-14 10:26:25.305121",
+  "name": "Fecha de retimbrado",
+  "title": "Fecha de retimbrado",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:22.487799",
+  "name": "Tipo Instalación",
+  "title": "Tipo Instalación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-03 20:49:36.464200",
+  "name": "Observaciones",
+  "title": "Observaciones",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:44:39.664651",
+  "name": "kg Refrigerante",
+  "title": "kg Refrigerante",
+  "uom": "kg"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:49.200100",
+  "name": "Número de serie",
+  "title": "Número de serie",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-07-04 10:57:46.978836",
   "name": "Botella 04",
   "title": "Botella 04",
@@ -327,96 +417,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-02 12:41:33.079885",
-  "name": "Año Fabricación",
-  "title": "Año Fabricación",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:46:29.366487",
-  "name": "Potencia Frigorífica",
-  "title": "Potencia Frigorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-02 14:53:25.249891",
-  "name": "Numero lazos/zonas",
-  "title": "Numero lazos/zonas",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:49.599048",
-  "name": "Potencia Calorífica",
-  "title": "Potencia Calorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-06-14 10:25:05.513769",
-  "name": "Tipo de Extintor",
-  "title": "Tipo de Extintor",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-06-14 10:26:25.305121",
-  "name": "Fecha de retimbrado",
-  "title": "Fecha de retimbrado",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:49.200100",
-  "name": "Número de serie",
-  "title": "Número de serie",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:22.487799",
-  "name": "Tipo Instalación",
-  "title": "Tipo Instalación",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-03 20:49:36.464200",
-  "name": "Observaciones",
-  "title": "Observaciones",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:44:39.664651",
-  "name": "kg Refrigerante",
-  "title": "kg Refrigerante",
-  "uom": "kg"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-02 13:36:58.753721",
   "name": "Tipo",
   "title": "Tipo",
@@ -435,15 +435,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:09.942474",
-  "name": "Modelo",
-  "title": "Modelo",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 21:00:20.368925",
   "name": "Marca",
   "title": "Marca",
@@ -456,6 +447,15 @@
   "modified": "2024-02-16 21:00:31.860741",
   "name": "Ubicación",
   "title": "Ubicación",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:09.942474",
+  "name": "Modelo",
+  "title": "Modelo",
   "uom": "NA"
  }
 ]

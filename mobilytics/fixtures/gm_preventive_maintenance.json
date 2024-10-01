@@ -9,24 +9,6 @@
   "title": "Bimensual"
  },
  {
-  "abbreviation": "2A",
-  "days": 730,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.793532",
-  "name": "2A-Bianual",
-  "title": "Bianual"
- },
- {
-  "abbreviation": "3A",
-  "days": 1095,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.800247",
-  "name": "3A-Trienal",
-  "title": "Trienal"
- },
- {
   "abbreviation": "4A",
   "days": 1460,
   "docstatus": 0,
@@ -63,15 +45,6 @@
   "title": "Quincenal"
  },
  {
-  "abbreviation": "s",
-  "days": 7,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:10:38.368802",
-  "name": "s-Semanal",
-  "title": "Semanal"
- },
- {
   "abbreviation": "5A",
   "days": 1825,
   "docstatus": 0,
@@ -90,6 +63,15 @@
   "title": "10 años"
  },
  {
+  "abbreviation": "s",
+  "days": 7,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:10:38.368802",
+  "name": "s-Semanal",
+  "title": "Semanal"
+ },
+ {
   "abbreviation": "O",
   "days": 0,
   "docstatus": 0,
@@ -97,6 +79,24 @@
   "modified": "2024-07-15 19:57:53.579934",
   "name": "O-Otro",
   "title": "Otro"
+ },
+ {
+  "abbreviation": "3A",
+  "days": 1095,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.800247",
+  "name": "3A-Trienal",
+  "title": "Trienal"
+ },
+ {
+  "abbreviation": "2A",
+  "days": 730,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.793532",
+  "name": "2A-Bianual",
+  "title": "Bianual"
  },
  {
   "abbreviation": "6M",

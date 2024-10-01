@@ -7603,5 +7603,31 @@
   "name": "v3oht8jkip",
   "source_text": "Customer",
   "translated_text": "Cliente"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-10-01 20:20:18.225804",
+  "name": "kpemem0i1q",
+  "source_text": "Start time cannot be in the future.",
+  "translated_text": "La hora de inicio no puede ser futura"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-10-01 20:21:13.581951",
+  "name": "kpvv6c3094",
+  "source_text": "Finish time cannot be in the future.",
+  "translated_text": "La hora de finalización no puede ser futura"
  }
 ]

@@ -102,24 +102,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-04 10:59:26.975989",
-  "name": "Botella 10",
-  "title": "Botella 10",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 10:59:26.983252",
-  "name": "Botella 11",
-  "title": "Botella 11",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:59.143300",
   "name": "Refrigerante",
   "title": "Refrigerante",
@@ -168,33 +150,6 @@
   "modified": "2024-07-02 14:53:46.603559",
   "name": "Cobertura instalación",
   "title": "Cobertura instalación",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 10:59:26.947332",
-  "name": "Botella 07",
-  "title": "Botella 07",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 10:59:26.954710",
-  "name": "Botella 08",
-  "title": "Botella 08",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 10:59:26.968262",
-  "name": "Botella 09",
-  "title": "Botella 09",
   "uom": "Nos."
  },
  {
@@ -259,6 +214,51 @@
   "name": "Observaciones",
   "title": "Observaciones",
   "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 10:59:26.975989",
+  "name": "Botella 10",
+  "title": "Botella 10",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 10:59:26.983252",
+  "name": "Botella 11",
+  "title": "Botella 11",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 10:59:26.947332",
+  "name": "Botella 07",
+  "title": "Botella 07",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 10:59:26.954710",
+  "name": "Botella 08",
+  "title": "Botella 08",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 10:59:26.968262",
+  "name": "Botella 09",
+  "title": "Botella 09",
+  "uom": "Nos."
  },
  {
   "description": null,

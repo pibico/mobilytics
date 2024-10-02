@@ -1366,21 +1366,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.317031",
-  "name": "Central de Detección",
-  "prefix": "CTI",
-  "prefix_counter": 58,
-  "serial": "CTI",
-  "system": null,
-  "title": "Central de Detección"
- },
- {
-  "asset_family": null,
   "digits": 4,
   "disable": 0,
   "docstatus": 0,
@@ -1423,6 +1408,21 @@
   "serial": "EquiBombeo",
   "system": null,
   "title": "PCI Equipo de Bombeo Grupo Diesel"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.317031",
+  "name": "Central de Detección",
+  "prefix": "CTI",
+  "prefix_counter": 58,
+  "serial": "CTI",
+  "system": null,
+  "title": "Central de Detección"
  },
  {
   "asset_family": null,
@@ -1561,21 +1561,6 @@
  },
  {
   "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-09 18:06:30.120554",
-  "name": "PCI Red de bocas de incendio",
-  "prefix": "B.I.",
-  "prefix_counter": 1,
-  "serial": "BocasIncen",
-  "system": "PCI",
-  "title": "PCI Red de bocas de incendio"
- },
- {
-  "asset_family": null,
   "digits": 6,
   "disable": 0,
   "docstatus": 0,
@@ -1591,21 +1576,6 @@
  },
  {
   "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.365182",
-  "name": "PCI Sistema de Extinción de Diluvio",
-  "prefix": "S.E.D",
-  "prefix_counter": 4,
-  "serial": "Diluvio",
-  "system": null,
-  "title": "PCI Sistema de Extinción de Diluvio"
- },
- {
-  "asset_family": null,
   "digits": 0,
   "disable": 0,
   "docstatus": 0,
@@ -1618,6 +1588,36 @@
   "serial": "0",
   "system": null,
   "title": "EDIF"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-09 18:06:30.120554",
+  "name": "PCI Red de bocas de incendio",
+  "prefix": "B.I.",
+  "prefix_counter": 1,
+  "serial": "BocasIncen",
+  "system": "PCI",
+  "title": "PCI Red de bocas de incendio"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.365182",
+  "name": "PCI Sistema de Extinción de Diluvio",
+  "prefix": "S.E.D",
+  "prefix_counter": 4,
+  "serial": "Diluvio",
+  "system": null,
+  "title": "PCI Sistema de Extinción de Diluvio"
  },
  {
   "asset_family": null,
@@ -1656,21 +1656,6 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.095820",
-  "name": "BIES",
-  "prefix": "BIE",
-  "prefix_counter": 37,
-  "serial": "BIE",
-  "system": null,
-  "title": "BIES"
- },
- {
-  "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
   "modified": "2024-01-01 21:01:06.140020",
   "name": "Central de Extinción",
   "prefix": "CDE",
@@ -1693,6 +1678,21 @@
   "serial": "Centrales",
   "system": null,
   "title": "PCI Centrales de extinción"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.095820",
+  "name": "BIES",
+  "prefix": "BIE",
+  "prefix_counter": 37,
+  "serial": "BIE",
+  "system": null,
+  "title": "BIES"
  },
  {
   "asset_family": null,
@@ -1740,21 +1740,6 @@
   "title": "PCI Sistemas de Señalización Luminiscente"
  },
  {
-  "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.523796",
-  "name": "PCI Conjunto Botellas de Gases",
-  "prefix": "S.G.",
-  "prefix_counter": 1,
-  "serial": "Gases",
-  "system": null,
-  "title": "PCI Conjunto Botellas de Gases"
- },
- {
   "asset_family": "RITE-UVE",
   "digits": 6,
   "disable": 0,
@@ -1783,6 +1768,21 @@
   "serial": "INS",
   "system": null,
   "title": "Instalación Saneamiento"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.523796",
+  "name": "PCI Conjunto Botellas de Gases",
+  "prefix": "S.G.",
+  "prefix_counter": 1,
+  "serial": "Gases",
+  "system": null,
+  "title": "PCI Conjunto Botellas de Gases"
  },
  {
   "asset_family": null,

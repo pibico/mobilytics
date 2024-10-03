@@ -59,6 +59,7 @@ function show_follow_up_responsible_dialog(frm) {
     ],
     primary_action_label: 'Create Follow-Up',
     primary_action(values) {
+      console.log(values);
       // Pass the selected responsible to the follow-up creation function
       create_follow_up_work_order(frm, values.responsible);
       dialog.hide();
@@ -86,7 +87,7 @@ async function gmFileDescription(frm) {
 	}
 }
 
-function create_follow_up_work_order(frm) {
+function create_follow_up_work_order(frm, responsible) {
   frappe.call({
     method: 'mobilytics.gmao_settings.utils.create_follow_up_work_order',
     args: {

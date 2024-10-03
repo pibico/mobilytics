@@ -417,19 +417,19 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:49.200100",
-  "name": "Número de serie",
-  "title": "Número de serie",
-  "uom": "NA"
+  "modified": "2024-07-02 13:36:58.753721",
+  "name": "Tipo",
+  "title": "Tipo",
+  "uom": "Nos."
  },
  {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-02 13:36:58.753721",
-  "name": "Tipo",
-  "title": "Tipo",
-  "uom": "Nos."
+  "modified": "2024-02-16 20:59:49.200100",
+  "name": "Número de serie",
+  "title": "Número de serie",
+  "uom": "NA"
  },
  {
   "description": null,

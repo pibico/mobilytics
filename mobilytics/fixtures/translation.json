@@ -7629,5 +7629,18 @@
   "name": "kpvv6c3094",
   "source_text": "Finish time cannot be in the future.",
   "translated_text": "La hora de finalización no puede ser futura"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-10-03 20:46:45.810489",
+  "name": "a0eqgch9sl",
+  "source_text": "You cannot complete the revision of the asset since all activities are not filled.",
+  "translated_text": "No puedes dar por completada la revisión sin responder a las preguntas."
  }
 ]

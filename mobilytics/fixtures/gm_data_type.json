@@ -102,15 +102,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:59.143300",
-  "name": "Refrigerante",
-  "title": "Refrigerante",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-04 09:49:43.701503",
   "name": "Agua suministro (p en manómetro)",
   "title": "Agua suministro (p en manómetro)",
@@ -273,33 +264,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:46:29.366487",
-  "name": "Potencia Frigorífica",
-  "title": "Potencia Frigorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:49.599048",
-  "name": "Potencia Calorífica",
-  "title": "Potencia Calorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:44:39.664651",
-  "name": "kg Refrigerante",
-  "title": "kg Refrigerante",
-  "uom": "kg"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-01 22:40:07.568793",
   "name": "Año Último Retimbrado",
   "title": "Año Último Retimbrado",
@@ -408,10 +372,46 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:59.143300",
+  "name": "Refrigerante",
+  "title": "Refrigerante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-07-03 20:50:30.635602",
   "name": "Nº D.O.",
   "title": "Nº D.O.",
   "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:46:29.366487",
+  "name": "Potencia Frigorífica",
+  "title": "Potencia Frigorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:44:39.664651",
+  "name": "kg Refrigerante",
+  "title": "kg Refrigerante",
+  "uom": "kg"
  },
  {
   "description": null,

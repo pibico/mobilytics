@@ -1335,21 +1335,6 @@
   "title": "Climatizadores  de aire acondicionado de más de 70 kw"
  },
  {
-  "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.413559",
-  "name": "Enfriadora Unidad Exterior de menos de 70",
-  "prefix": "ENFE7",
-  "prefix_counter": 278,
-  "serial": "ENFE70",
-  "system": null,
-  "title": "Enfriadora Unidad Exterior de menos de 70"
- },
- {
   "asset_family": "RITE-REAA",
   "digits": 6,
   "disable": 0,
@@ -1456,21 +1441,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.502777",
-  "name": "Fancoils - Unidad interior de menos de 70 kw",
-  "prefix": "FIE7",
-  "prefix_counter": 448,
-  "serial": "FIE7",
-  "system": null,
-  "title": "Fancoils - Unidad interior de menos de 70 kw"
- },
- {
-  "asset_family": null,
   "digits": 4,
   "disable": 0,
   "docstatus": 0,
@@ -1483,6 +1453,21 @@
   "serial": "PCORT",
   "system": null,
   "title": "PCI Puertas Costafuegos"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.413559",
+  "name": "Enfriadora Unidad Exterior de menos de 70",
+  "prefix": "ENFE7",
+  "prefix_counter": 278,
+  "serial": "ENFE70",
+  "system": null,
+  "title": "Enfriadora Unidad Exterior de menos de 70"
  },
  {
   "asset_family": null,
@@ -1543,6 +1528,21 @@
   "serial": "CasetasDo",
   "system": null,
   "title": "PCI Casetas Dotación"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.502777",
+  "name": "Fancoils - Unidad interior de menos de 70 kw",
+  "prefix": "FIE7",
+  "prefix_counter": 448,
+  "serial": "FIE7",
+  "system": null,
+  "title": "Fancoils - Unidad interior de menos de 70 kw"
  },
  {
   "asset_family": null,
@@ -1740,21 +1740,6 @@
   "title": "PCI Sistemas de Señalización Luminiscente"
  },
  {
-  "asset_family": "RITE-UVE",
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 22:08:35.563812",
-  "name": "Ventiladores extractores",
-  "prefix": "VTE",
-  "prefix_counter": 77,
-  "serial": "VTE",
-  "system": null,
-  "title": "Ventiladores extractores"
- },
- {
   "asset_family": null,
   "digits": 6,
   "disable": 0,
@@ -1768,6 +1753,21 @@
   "serial": "INS",
   "system": null,
   "title": "Instalación Saneamiento"
+ },
+ {
+  "asset_family": "RITE-UVE",
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 22:08:35.563812",
+  "name": "Ventiladores extractores",
+  "prefix": "VTE",
+  "prefix_counter": 77,
+  "serial": "VTE",
+  "system": null,
+  "title": "Ventiladores extractores"
  },
  {
   "asset_family": null,

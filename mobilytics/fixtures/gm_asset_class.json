@@ -1711,21 +1711,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-23 17:26:33.341220",
-  "name": "Climatizadores  de aire acondicionado de más de 70 kw",
-  "prefix": "CLIA7",
-  "prefix_counter": 25,
-  "serial": "CLIA70",
-  "system": "HVAC",
-  "title": "Climatizadores  de aire acondicionado de más de 70 kw"
- },
- {
-  "asset_family": null,
   "digits": 4,
   "disable": 0,
   "docstatus": 0,
@@ -1768,6 +1753,21 @@
   "serial": "RYT",
   "system": null,
   "title": "Rack y telecomuncaciones"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-23 17:26:33.341220",
+  "name": "Climatizadores  de aire acondicionado de más de 70 kw",
+  "prefix": "CLIA7",
+  "prefix_counter": 25,
+  "serial": "CLIA70",
+  "system": "HVAC",
+  "title": "Climatizadores  de aire acondicionado de más de 70 kw"
  },
  {
   "asset_family": null,

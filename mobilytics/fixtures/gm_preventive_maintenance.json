@@ -72,15 +72,6 @@
   "title": "Semanal"
  },
  {
-  "abbreviation": "O",
-  "days": 0,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-07-15 19:57:53.579934",
-  "name": "O-Otro",
-  "title": "Otro"
- },
- {
   "abbreviation": "3A",
   "days": 1095,
   "docstatus": 0,
@@ -88,6 +79,15 @@
   "modified": "2024-01-01 20:09:20.800247",
   "name": "3A-Trienal",
   "title": "Trienal"
+ },
+ {
+  "abbreviation": "O",
+  "days": 0,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-07-15 19:57:53.579934",
+  "name": "O-Otro",
+  "title": "Otro"
  },
  {
   "abbreviation": "2A",
@@ -108,15 +108,6 @@
   "title": "Semestral"
  },
  {
-  "abbreviation": "M",
-  "days": 30,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:03:08.351439",
-  "name": "M-Mensual",
-  "title": "Mensual"
- },
- {
   "abbreviation": "T",
   "days": 90,
   "docstatus": 0,
@@ -124,6 +115,15 @@
   "modified": "2024-01-01 20:09:20.771711",
   "name": "T-Trimestral",
   "title": "Trimestral"
+ },
+ {
+  "abbreviation": "M",
+  "days": 30,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:03:08.351439",
+  "name": "M-Mensual",
+  "title": "Mensual"
  },
  {
   "abbreviation": "A",

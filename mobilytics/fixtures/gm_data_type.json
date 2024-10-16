@@ -255,15 +255,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:22.487799",
-  "name": "Tipo Instalación",
-  "title": "Tipo Instalación",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-01 22:40:07.568793",
   "name": "Año Último Retimbrado",
   "title": "Año Último Retimbrado",
@@ -286,15 +277,6 @@
   "name": "Numero lazos/zonas",
   "title": "Numero lazos/zonas",
   "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:36.705364",
-  "name": "Fecha de Fabricación",
-  "title": "Fecha de Fabricación",
-  "uom": "NA"
  },
  {
   "description": null,
@@ -372,27 +354,54 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:49.599048",
-  "name": "Potencia Calorífica",
-  "title": "Potencia Calorífica",
-  "uom": "kW"
+  "modified": "2024-07-03 20:50:30.635602",
+  "name": "Nº D.O.",
+  "title": "Nº D.O.",
+  "uom": "Nos."
  },
  {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:59.143300",
-  "name": "Refrigerante",
-  "title": "Refrigerante",
+  "modified": "2024-10-10 11:13:31.801538",
+  "name": "T-CO2 eq.",
+  "title": "T-CO2 eq.",
+  "uom": "kg"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:49.200100",
+  "name": "Número de serie",
+  "title": "Número de serie",
   "uom": "NA"
  },
  {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-03 20:50:30.635602",
-  "name": "Nº D.O.",
-  "title": "Nº D.O.",
+  "modified": "2024-02-16 20:59:36.705364",
+  "name": "Fecha de Fabricación",
+  "title": "Fecha de Fabricación",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:44:39.664651",
+  "name": "kg Refrigerante",
+  "title": "kg Refrigerante",
+  "uom": "kg"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:22.487799",
+  "name": "Tipo Instalación",
+  "title": "Tipo Instalación",
   "uom": "Nos."
  },
  {
@@ -408,10 +417,10 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:44:39.664651",
-  "name": "kg Refrigerante",
-  "title": "kg Refrigerante",
-  "uom": "kg"
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
  },
  {
   "description": null,
@@ -426,15 +435,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:49.200100",
-  "name": "Número de serie",
-  "title": "Número de serie",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 21:00:31.860741",
   "name": "Ubicación",
   "title": "Ubicación",
@@ -444,9 +444,9 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:20.368925",
-  "name": "Marca",
-  "title": "Marca",
+  "modified": "2024-02-16 20:59:59.143300",
+  "name": "Refrigerante",
+  "title": "Refrigerante",
   "uom": "NA"
  },
  {
@@ -456,6 +456,15 @@
   "modified": "2024-02-16 21:00:09.942474",
   "name": "Modelo",
   "title": "Modelo",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:20.368925",
+  "name": "Marca",
+  "title": "Marca",
   "uom": "NA"
  }
 ]

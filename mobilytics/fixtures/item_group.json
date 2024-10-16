@@ -291,19 +291,6 @@
   "image": null,
   "is_group": 0,
   "item_group_defaults": [],
-  "item_group_name": "0004 Desagües",
-  "modified": "2024-02-21 16:50:44.932471",
-  "name": "0004 Desagües",
-  "old_parent": "001 Materiales Clima",
-  "parent_item_group": "001 Materiales Clima",
-  "taxes": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Item Group",
-  "image": null,
-  "is_group": 0,
-  "item_group_defaults": [],
   "item_group_name": "0008 Difusión",
   "modified": "2024-02-21 16:50:59.815285",
   "name": "0008 Difusión",
@@ -504,6 +491,19 @@
   "name": "Servicios",
   "old_parent": "Todos los grupos de artículos",
   "parent_item_group": "Todos los grupos de artículos",
+  "taxes": []
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Item Group",
+  "image": null,
+  "is_group": 0,
+  "item_group_defaults": [],
+  "item_group_name": "0004 Desagües",
+  "modified": "2024-02-21 16:50:44.932471",
+  "name": "0004 Desagües",
+  "old_parent": "001 Materiales Clima",
+  "parent_item_group": "001 Materiales Clima",
   "taxes": []
  },
  {

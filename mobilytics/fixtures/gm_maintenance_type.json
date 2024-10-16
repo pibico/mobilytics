@@ -9,15 +9,6 @@
   "title": "Parte Diario"
  },
  {
-  "abbreviation": "PC",
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Maintenance Type",
-  "modified": "2024-01-01 19:45:32.508860",
-  "name": "Presupuesto Cerrado",
-  "title": "Presupuesto Cerrado"
- },
- {
   "abbreviation": "CO",
   "description": null,
   "docstatus": 0,
@@ -25,6 +16,15 @@
   "modified": "2024-01-01 19:45:48.101974",
   "name": "Correctivo",
   "title": "Correctivo"
+ },
+ {
+  "abbreviation": "PC",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Maintenance Type",
+  "modified": "2024-01-01 19:45:32.508860",
+  "name": "Presupuesto Cerrado",
+  "title": "Presupuesto Cerrado"
  },
  {
   "abbreviation": "PR",

@@ -10,6 +10,25 @@ frappe.ui.form.on('GM Work Order', {
     setup_address_query(frm);
     fill_address(frm);
     
+    frm.page.set_secondary_action(frappe.utils.icon('workflow', 'sm'), function() {
+      const currentOrder = JSON.parse(localStorage.getItem('currentOrder'));
+      const currentDocName = frm.doc.name; // Get the current document name from the form
+      // Check if the current order from local storage is not the same as doc.name
+      if (!currentOrder || (currentOrder.name !== currentDocName)) {
+        // Update local storage to reflect the current order
+        localStorage.setItem('currentOrder', JSON.stringify(frm.doc));
+      }
+      // Navigate to the desired workspace page if currentDocName is valid
+      if (currentDocName) {
+        // Redirect to the "mobilytics-aiot" workspace with the current doc name as a parameter
+        frappe.set_route('mobilytics-aiot', { docname: currentDocName });
+      } else {
+        // Output an error message for an invalid document name
+        frappe.show_alert({ message: __('Document Name is invalid.'), indicator: 'red' });
+      }
+    }).addClass("btn btn-default btn-primary");
+
+    
     if (frm.doc.maintenance_type === 'Preventivo') {
       frm.add_custom_button(__('Fill Assets'), function() {
         show_fill_assets_dialog(frm);

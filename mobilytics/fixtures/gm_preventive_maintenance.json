@@ -108,15 +108,6 @@
   "title": "Semestral"
  },
  {
-  "abbreviation": "T",
-  "days": 90,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.771711",
-  "name": "T-Trimestral",
-  "title": "Trimestral"
- },
- {
   "abbreviation": "A",
   "days": 365,
   "docstatus": 0,
@@ -124,6 +115,15 @@
   "modified": "2024-01-01 20:09:20.786209",
   "name": "A-Anual",
   "title": "Anual"
+ },
+ {
+  "abbreviation": "T",
+  "days": 90,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.771711",
+  "name": "T-Trimestral",
+  "title": "Trimestral"
  },
  {
   "abbreviation": "M",

@@ -227,6 +227,10 @@ fixtures = [
     "filters": {"name": ["like", "gm_%"]}
   },
   {
+    "dt": "Client Script",
+    "filters": {"name": ["like", "gm_%"]}
+  },
+  {
     "dt": "DocType",
     "filters": {"name": ["in", ["Address", "Stock", "UOM", "Timesheet", "Shift Assignment", "Activity Cost"] ]}
   },

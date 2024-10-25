@@ -705,80 +705,6 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"XX-Ya748Wg\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"16SxYBkkMr\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hola,</b></span>\",\"col\":12}},{\"id\":\"_l3AlTENxF\",\"type\":\"paragraph\",\"data\":{\"text\":\"&nbsp; Aquí encontrará una forma ágil de acceder a la funcionalidad del sistema AIDUCT Pro diseñado para el&nbsp;<b>Grupo I-Lanza</b>. Este espacio de trabajo irá presentando nuevas opciones accesibles para los empleados.\",\"col\":12}},{\"id\":\"tbgXq93lys\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KhkF6jj0As\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo\",\"col\":3}},{\"id\":\"MVFPDymHnC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VPwtTnZ4At\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Documentos del Taller\",\"col\":3}},{\"id\":\"1UQnU0ollT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fbK2VmehqC\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
-  "custom_blocks": [
-   {
-    "custom_block_name": "AID Workspace Footer",
-    "label": "AID Workspace Footer",
-    "parent": "AIDUCT Pro",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   },
-   {
-    "custom_block_name": "AID Workspace Header",
-    "label": "AID Workspace Header",
-    "parent": "AIDUCT Pro",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "projects",
-  "indicator_color": "green",
-  "is_hidden": 1,
-  "label": "AIDUCT Pro",
-  "links": [],
-  "modified": "2024-09-03 13:54:32.412193",
-  "module": "",
-  "name": "AIDUCT Pro",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [],
-  "sequence_id": 2.0,
-  "shortcuts": [
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Documentos del Taller",
-    "link_to": null,
-    "parent": "AIDUCT Pro",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/aiduct-pro-docs-taller/new"
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Hojas de Trabajo",
-    "link_to": null,
-    "parent": "AIDUCT Pro",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/aiduct-pro-timesheet/new"
-   }
-  ],
-  "title": "AIDUCT Pro"
- },
- {
-  "charts": [],
   "content": "[{\"id\":\"FGo_KXXNSu\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"sSc0C-NJpq\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ofertas Ptes. de Envío\",\"col\":4}},{\"id\":\"PfFQ8yPFWL\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ofertas Vencidas ult. semana\",\"col\":4}},{\"id\":\"ShEef9BaX9\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ofertas último mes\",\"col\":4}},{\"id\":\"TL7aUPnHB-\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"APERTURA DE OFERTA\",\"col\":3}},{\"id\":\"mvwZryAv7E\",\"type\":\"card\",\"data\":{\"card_name\":\"Listas Principales\",\"col\":5}},{\"id\":\"-ir0BzOs1n\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}},{\"id\":\"SnjBuaRBgt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"PLANIFICACIÓN DE OBRAS\",\"col\":3}},{\"id\":\"9JRvXMOPFL\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Obras Prioritarias\",\"col\":4}},{\"id\":\"GYrYSSpC_M\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Hn_52FzSWt\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Informes y Cuadros de Mando</b></span>\",\"col\":12}},{\"id\":\"4Q6tixAkUQ\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ofertado último mes\",\"col\":4}},{\"id\":\"eU0tIKuZA0\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Venta último mes\",\"col\":4}},{\"id\":\"-7_VAWPh5P\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"G8tbfykN0w\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo - Ptes validación\",\"col\":4}},{\"id\":\"VC7us_SF16\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Listado de Ofertas\",\"col\":3}},{\"id\":\"q2TLYwG4Uq\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cuadro de Mando de Actividad (ejemplo)\",\"col\":4}},{\"id\":\"friTz2UrBx\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Rs_2jMSfeY\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
@@ -1313,5 +1239,79 @@
    }
   ],
   "title": "Recursos Humanos"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"XX-Ya748Wg\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"16SxYBkkMr\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hola,</b></span>\",\"col\":12}},{\"id\":\"_l3AlTENxF\",\"type\":\"paragraph\",\"data\":{\"text\":\"&nbsp; Aquí encontrará una forma ágil de acceder a la funcionalidad del sistema AIDUCT Pro diseñado para el&nbsp;<b>Grupo I-Lanza</b>. Este espacio de trabajo irá presentando nuevas opciones accesibles para los empleados.\",\"col\":12}},{\"id\":\"tbgXq93lys\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KhkF6jj0As\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hojas de Trabajo\",\"col\":3}},{\"id\":\"MVFPDymHnC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VPwtTnZ4At\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Documentos del Taller\",\"col\":3}},{\"id\":\"1UQnU0ollT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fbK2VmehqC\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "AID Workspace Footer",
+    "label": "AID Workspace Footer",
+    "parent": "AIDUCT Pro",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AID Workspace Header",
+    "label": "AID Workspace Header",
+    "parent": "AIDUCT Pro",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "projects",
+  "indicator_color": "green",
+  "is_hidden": 1,
+  "label": "AIDUCT Pro",
+  "links": [],
+  "modified": "2024-09-03 13:54:32.412193",
+  "module": "",
+  "name": "AIDUCT Pro",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 2.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Documentos del Taller",
+    "link_to": null,
+    "parent": "AIDUCT Pro",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "/aiduct-pro-docs-taller/new"
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Hojas de Trabajo",
+    "link_to": null,
+    "parent": "AIDUCT Pro",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "/aiduct-pro-timesheet/new"
+   }
+  ],
+  "title": "AIDUCT Pro"
  }
 ]

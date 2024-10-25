@@ -1,0 +1,13 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "File",
+  "enabled": 1,
+  "modified": "2024-10-25 10:38:01.675993",
+  "module": "Mobilytics AIoT",
+  "name": "gm_goto_document",
+  "script": "frappe.ui.form.on('File', {\n  refresh: function(frm) {\n    if (frm.doc.attached_to_name && frm.doc.attached_to_doctype) {\n      // Convert the doctype to a lowercase hyphenated string (slug)\n      let doctype_slug = frm.doc.attached_to_doctype.toLowerCase().replace(/ /g, '-');\n      // Create the complete URL using frappe.get_url()\n      let link = `${frappe.urllib.get_base_url()}/app/${doctype_slug}/${frm.doc.attached_to_name}`;\n      let urllink = `<a href=\"${link}\" target=\"_blank\">${__(\"Goto Document\")}</a>`;\n      // Set the URL to your custom field\n      frm.set_value('gm_goto_document', urllink);\n    } else {\n      // Clear the field if there's no attached document\n      frm.set_value('gm_goto_document', '');\n    }\n  }\n});",
+  "view": "Form"
+ }
+]

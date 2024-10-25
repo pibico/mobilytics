@@ -7642,5 +7642,18 @@
   "name": "a0eqgch9sl",
   "source_text": "You cannot complete the revision of the asset since all activities are not filled.",
   "translated_text": "No puedes dar por completada la revisión sin responder a las preguntas."
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-10-25 10:38:21.924408",
+  "name": "2ufb40pdc5",
+  "source_text": "Goto Document",
+  "translated_text": "Ir al Documento"
  }
 ]

@@ -297,6 +297,7 @@
   {
    "fieldname": "return",
    "fieldtype": "HTML",
+   "hidden": 1,
    "options": "<div style=\"display: flex; justify-content: flex-start;\">\n    <a class=\"btn btn-sm btn-warning\" href=\"/app/mobilytics-aiot?docname={{doc.name}}\">Regresar</a>\n</div>"
   },
   {
@@ -365,7 +366,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2024-10-22 20:04:37.413916",
+ "modified": "2024-10-25 10:43:20.311182",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

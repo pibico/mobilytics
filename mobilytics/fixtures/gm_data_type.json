@@ -264,15 +264,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-02 14:53:25.249891",
-  "name": "Numero lazos/zonas",
-  "title": "Numero lazos/zonas",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-04 10:57:46.978836",
   "name": "Botella 04",
   "title": "Botella 04",
@@ -372,6 +363,33 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-02 13:36:58.753721",
+  "name": "Tipo",
+  "title": "Tipo",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-05 13:23:22.503883",
+  "name": "Potencia",
+  "title": "Potencia",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 14:53:25.249891",
+  "name": "Numero lazos/zonas",
+  "title": "Numero lazos/zonas",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-07-01 19:45:22.487799",
   "name": "Tipo Instalación",
   "title": "Tipo Instalación",
@@ -390,36 +408,9 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-02 13:36:58.753721",
-  "name": "Tipo",
-  "title": "Tipo",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:59.143300",
   "name": "Refrigerante",
   "title": "Refrigerante",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-05 13:23:22.503883",
-  "name": "Potencia",
-  "title": "Potencia",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:49.200100",
-  "name": "Número de serie",
-  "title": "Número de serie",
   "uom": "NA"
  },
  {
@@ -465,6 +456,15 @@
   "modified": "2024-02-16 21:00:20.368925",
   "name": "Marca",
   "title": "Marca",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:49.200100",
+  "name": "Número de serie",
+  "title": "Número de serie",
   "uom": "NA"
  }
 ]

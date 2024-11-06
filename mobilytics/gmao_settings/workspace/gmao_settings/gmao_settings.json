@@ -1,7 +1,7 @@
 {
  "charts": [],
- "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
- "creation": "2024-10-16 20:03:49.399768",
+ "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisi\u00f3n de Actividad Mensual\",\"col\":3}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+ "creation": "2024-10-27 11:38:47.336998",
  "custom_blocks": [
   {
    "custom_block_name": "GM Workspace Footer",
@@ -305,7 +305,7 @@
    "type": "Link"
   }
  ],
- "modified": "2024-10-21 16:03:22.613844",
+ "modified": "2024-10-29 11:39:35.808558",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GMAO Settings",
@@ -319,7 +319,15 @@
    "role": "GMAO Administrator"
   }
  ],
- "sequence_id": 50.0,
- "shortcuts": [],
+ "sequence_id": 48.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Revisi\u00f3n de Actividad Mensual",
+   "type": "URL",
+   "url": "/app/aid-revisar-actividad"
+  }
+ ],
  "title": "GMAO Settings"
 }

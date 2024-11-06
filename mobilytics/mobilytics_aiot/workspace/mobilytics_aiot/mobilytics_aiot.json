@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
- "creation": "2024-09-01 20:05:16.970736",
+ "creation": "2024-10-27 11:38:47.392044",
  "custom_blocks": [
   {
    "custom_block_name": "GM Workspace Footer",
@@ -17,12 +17,12 @@
  "for_user": "",
  "hide_custom": 0,
  "icon": "mobilytics",
- "idx": 9,
+ "idx": 1,
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Mobilytics AIoT",
  "links": [],
- "modified": "2024-09-06 19:03:11.124691",
+ "modified": "2024-10-29 11:39:35.782322",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mobilytics AIoT",
@@ -39,7 +39,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 49.0,
+ "sequence_id": 47.0,
  "shortcuts": [],
  "title": "Mobilytics AIoT"
 }

@@ -12,7 +12,7 @@
   "is_hidden": 0,
   "label": "SISTEMAS I-LANZA",
   "links": [],
-  "modified": "2024-09-03 13:54:32.622337",
+  "modified": "2024-10-29 11:39:34.421439",
   "module": null,
   "name": "SISTEMAS I-LANZA",
   "number_cards": [],
@@ -28,7 +28,7 @@
     "role": "Administrator"
    }
   ],
-  "sequence_id": 10.0,
+  "sequence_id": 6.0,
   "shortcuts": [],
   "title": "SISTEMAS I-LANZA"
  },
@@ -60,7 +60,7 @@
   "is_hidden": 0,
   "label": "GMAO Customer",
   "links": [],
-  "modified": "2024-09-06 23:41:22.784919",
+  "modified": "2024-10-29 11:39:35.842813",
   "module": "",
   "name": "GMAO Customer",
   "number_cards": [],
@@ -76,13 +76,13 @@
     "role": "Customer"
    }
   ],
-  "sequence_id": 51.0,
+  "sequence_id": 49.0,
   "shortcuts": [],
   "title": "GMAO Customer"
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisión de Actividad Mensual\",\"col\":3}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "GM Workspace Footer",
@@ -595,7 +595,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-10-21 16:03:22.613844",
+  "modified": "2024-10-29 11:39:35.808558",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -611,9 +611,94 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 50.0,
-  "shortcuts": [],
+  "sequence_id": 48.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Revisión de Actividad Mensual",
+    "link_to": null,
+    "parent": "GMAO Settings",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "/app/aid-revisar-actividad"
+   }
+  ],
   "title": "GMAO Settings"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"grheu6g6tO\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">GPT</span>\",\"col\":12}},{\"id\":\"xU36O-5kqZ\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "AH Assistant Chat",
+    "label": "AH Assistant Chat",
+    "parent": "GPT-emilio.seoane@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "emilio.seoane@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "GPT-emilio.seoane@i-lanza.com",
+  "links": [],
+  "modified": "2024-10-27 23:15:04.146759",
+  "module": null,
+  "name": "GPT-emilio.seoane@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 25.0,
+  "shortcuts": [],
+  "title": "GPT"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"UsONOC0q4p\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">GPT</span>\",\"col\":12}},{\"id\":\"4z0RNFQFDm\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "AH Assistant Chat",
+    "label": "AH Assistant Chat",
+    "parent": "GPT-hugo.ulloa@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "hugo.ulloa@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "GPT-hugo.ulloa@i-lanza.com",
+  "links": [],
+  "modified": "2024-10-27 23:20:29.371733",
+  "module": null,
+  "name": "GPT-hugo.ulloa@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 22.0,
+  "shortcuts": [],
+  "title": "GPT"
  },
  {
   "charts": [],
@@ -643,7 +728,7 @@
   "is_hidden": 0,
   "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2024-09-06 19:03:11.124691",
+  "modified": "2024-10-29 11:39:35.782322",
   "module": "Mobilytics AIoT",
   "name": "Mobilytics AIoT",
   "number_cards": [],
@@ -665,7 +750,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 49.0,
+  "sequence_id": 47.0,
   "shortcuts": [],
   "title": "Mobilytics AIoT"
  },
@@ -1268,7 +1353,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2024-09-03 13:54:32.412193",
+  "modified": "2024-10-29 11:39:34.332984",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -1313,5 +1398,53 @@
    }
   ],
   "title": "AIDUCT Pro"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"h965bC-ih7\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Revisar Actividad\",\"col\":12}},{\"id\":\"1U8vVh92Vq\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"a2VUKCuC93\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"I0au_UReHQ\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ITm0Zfxr3d\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"KnYl0ZC8wx\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"pAkMqgTZiJ\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "AID Revisar Actividad",
+    "label": "AID Revisar Actividad",
+    "parent": "AID Revisar Actividad",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "AID Revisar Actividad",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "unhide",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "AID Revisar Actividad",
+  "links": [],
+  "modified": "2024-10-29 11:45:58.993746",
+  "module": "",
+  "name": "AID Revisar Actividad",
+  "number_cards": [],
+  "parent_page": "SISTEMAS I-LANZA",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "AID Revisar Actividad",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO Administrator"
+   }
+  ],
+  "sequence_id": 37.0,
+  "shortcuts": [],
+  "title": "AID Revisar Actividad"
  }
 ]

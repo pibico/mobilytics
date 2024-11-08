@@ -435,6 +435,15 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:49.200100",
+  "name": "Número de serie",
+  "title": "Número de serie",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-02-16 21:00:31.860741",
   "name": "Ubicación",
   "title": "Ubicación",
@@ -456,15 +465,6 @@
   "modified": "2024-02-16 21:00:20.368925",
   "name": "Marca",
   "title": "Marca",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:49.200100",
-  "name": "Número de serie",
-  "title": "Número de serie",
   "uom": "NA"
  }
 ]

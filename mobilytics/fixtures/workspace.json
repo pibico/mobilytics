@@ -12,7 +12,7 @@
   "is_hidden": 0,
   "label": "SISTEMAS I-LANZA",
   "links": [],
-  "modified": "2024-10-29 11:39:34.421439",
+  "modified": "2024-11-06 11:47:35.342317",
   "module": null,
   "name": "SISTEMAS I-LANZA",
   "number_cards": [],
@@ -60,7 +60,7 @@
   "is_hidden": 0,
   "label": "GMAO Customer",
   "links": [],
-  "modified": "2024-10-29 11:39:35.842813",
+  "modified": "2024-11-06 11:47:36.876526",
   "module": "",
   "name": "GMAO Customer",
   "number_cards": [],
@@ -76,7 +76,7 @@
     "role": "Customer"
    }
   ],
-  "sequence_id": 49.0,
+  "sequence_id": 51.0,
   "shortcuts": [],
   "title": "GMAO Customer"
  },
@@ -595,7 +595,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-10-29 11:39:35.808558",
+  "modified": "2024-11-06 11:47:36.840252",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -611,7 +611,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 48.0,
+  "sequence_id": 50.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -728,7 +728,7 @@
   "is_hidden": 0,
   "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2024-10-29 11:39:35.782322",
+  "modified": "2024-11-06 11:47:36.812949",
   "module": "Mobilytics AIoT",
   "name": "Mobilytics AIoT",
   "number_cards": [],
@@ -750,7 +750,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 47.0,
+  "sequence_id": 49.0,
   "shortcuts": [],
   "title": "Mobilytics AIoT"
  },
@@ -775,7 +775,7 @@
   "is_hidden": 0,
   "label": "kkkk",
   "links": [],
-  "modified": "2024-08-31 17:25:18.473795",
+  "modified": "2024-11-06 11:47:35.323245",
   "module": null,
   "name": "kkkk",
   "number_cards": [],
@@ -936,7 +936,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-09-03 13:54:32.434092",
+  "modified": "2024-11-06 11:47:35.271619",
   "module": "",
   "name": "Comercial y OT",
   "number_cards": [
@@ -1122,7 +1122,7 @@
   "is_hidden": 0,
   "label": "Recursos Humanos",
   "links": [],
-  "modified": "2024-09-03 13:54:32.460194",
+  "modified": "2024-11-06 11:47:35.299218",
   "module": "",
   "name": "Recursos Humanos",
   "number_cards": [],
@@ -1353,7 +1353,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2024-10-29 11:39:34.332984",
+  "modified": "2024-11-06 11:47:35.250002",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -1427,7 +1427,7 @@
   "is_hidden": 0,
   "label": "AID Revisar Actividad",
   "links": [],
-  "modified": "2024-10-29 11:45:58.993746",
+  "modified": "2024-11-06 11:47:36.413682",
   "module": "",
   "name": "AID Revisar Actividad",
   "number_cards": [],
@@ -1443,8 +1443,42 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 37.0,
+  "sequence_id": 39.0,
   "shortcuts": [],
   "title": "AID Revisar Actividad"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"IPz1a0DSTD\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Chat Mode\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "AH Chat Mode",
+    "label": "AH Chat Mode",
+    "parent": "AH Chat Mode",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "aida",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "AH Chat Mode",
+  "links": [],
+  "modified": "2024-11-06 11:47:35.447464",
+  "module": null,
+  "name": "AH Chat Mode",
+  "number_cards": [],
+  "parent_page": "AH AIHUB",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 10.0,
+  "shortcuts": [],
+  "title": "AH Chat Mode"
  }
 ]

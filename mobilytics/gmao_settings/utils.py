@@ -650,3 +650,21 @@ def attach_file_to_asset(file_doc, asset_name):
     except Exception as e:
         frappe.log_error(f"Error attaching file to GM Asset: {str(e)}")
         return {"success": False, "message": str(e)}
+
+@frappe.whitelist()
+def get_user_customer_permissions(user):
+    """
+    Get list of customer values from User Permission for current user.
+    Returns:
+        list: List of customer names from User Permission
+    """
+    user_permissions = frappe.get_all(
+        "User Permission",
+        filters={
+            "user": user,
+            "allow": "Customer"
+        },
+        fields=["for_value"]
+    )
+    
+    return [p.for_value for p in user_permissions]

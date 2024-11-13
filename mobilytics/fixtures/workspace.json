@@ -1480,5 +1480,31 @@
   "sequence_id": 10.0,
   "shortcuts": [],
   "title": "AH Chat Mode"
+ },
+ {
+  "charts": [],
+  "content": "[{\"type\":\"header\",\"data\":{\"text\":\"Leonardo Saluzzi \"}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "leonardo@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "red",
+  "is_hidden": 0,
+  "label": "Leonardo Saluzzi -leonardo@i-lanza.com",
+  "links": [],
+  "modified": "2024-11-13 22:07:40.202905",
+  "module": null,
+  "name": "Leonardo Saluzzi -leonardo@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 1.0,
+  "shortcuts": [],
+  "title": "Leonardo Saluzzi "
  }
 ]

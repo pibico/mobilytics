@@ -9,15 +9,6 @@
   "title": "Correctivo"
  },
  {
-  "abbreviation": "PR",
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Maintenance Type",
-  "modified": "2024-01-01 19:38:09.961135",
-  "name": "Preventivo",
-  "title": "Preventivo"
- },
- {
   "abbreviation": "PC",
   "description": null,
   "docstatus": 0,
@@ -34,5 +25,14 @@
   "modified": "2024-02-16 12:01:08.238064",
   "name": "Parte Diario",
   "title": "Parte Diario"
+ },
+ {
+  "abbreviation": "PR",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Maintenance Type",
+  "modified": "2024-01-01 19:38:09.961135",
+  "name": "Preventivo",
+  "title": "Preventivo"
  }
 ]

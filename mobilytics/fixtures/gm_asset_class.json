@@ -1816,21 +1816,6 @@
  },
  {
   "asset_family": null,
-  "digits": 4,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.160813",
-  "name": "PCI Central de Incendios",
-  "prefix": "C.I.",
-  "prefix_counter": 9,
-  "serial": "CentralIn",
-  "system": null,
-  "title": "PCI Central de Incendios"
- },
- {
-  "asset_family": null,
   "digits": 6,
   "disable": 0,
   "docstatus": 0,
@@ -1858,6 +1843,21 @@
   "serial": "CLIA70",
   "system": "HVAC",
   "title": "Climatizadores  de aire acondicionado de más de 70 kw"
+ },
+ {
+  "asset_family": null,
+  "digits": 4,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.160813",
+  "name": "PCI Central de Incendios",
+  "prefix": "C.I.",
+  "prefix_counter": 9,
+  "serial": "CentralIn",
+  "system": null,
+  "title": "PCI Central de Incendios"
  },
  {
   "asset_family": null,

@@ -7811,5 +7811,44 @@
   "name": "56cnguodim",
   "source_text": "WOs",
   "translated_text": "OTs"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-11-15 10:10:04.194034",
+  "name": "d7pqptmueb",
+  "source_text": "Middle Name",
+  "translated_text": "Primer Apellido"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-11-15 10:11:13.313100",
+  "name": "d8fdrfl1s4",
+  "source_text": "Last Name",
+  "translated_text": "Segundo Apellido"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-11-16 15:19:59.340528",
+  "name": "d94pnl0lqb",
+  "source_text": "Timetable",
+  "translated_text": "Hoja Trabajo"
  }
 ]

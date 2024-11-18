@@ -1816,21 +1816,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.495725",
-  "name": "Fancoils - Unidad interior de más 70 kw",
-  "prefix": "FIA7",
-  "prefix_counter": 833,
-  "serial": "FIA7",
-  "system": null,
-  "title": "Fancoils - Unidad interior de más 70 kw"
- },
- {
-  "asset_family": null,
   "digits": 4,
   "disable": 0,
   "docstatus": 0,
@@ -1888,5 +1873,20 @@
   "serial": "ENFA70",
   "system": null,
   "title": "Enfriadora Unidad Exterior de más de 70"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.495725",
+  "name": "Fancoils - Unidad interior de más 70 kw",
+  "prefix": "FIA7",
+  "prefix_counter": 833,
+  "serial": "FIA7",
+  "system": null,
+  "title": "Fancoils - Unidad interior de más 70 kw"
  }
 ]

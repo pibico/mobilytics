@@ -668,3 +668,23 @@ def get_user_customer_permissions(user):
     )
     
     return [p.for_value for p in user_permissions]
+
+@frappe.whitelist()
+def get_assigned_work_orders_count():
+    # Get the current user's employee
+    employee_name = frappe.db.get_value('Employee', {'user_id': frappe.session.user}, 'name')  
+    if not employee_name:
+        return 0  # No employee found for the user
+    # Get the GM Worker associated with the employee
+    gm_worker_name = frappe.db.get_value('GM Worker', {'employee': employee_name}, 'name')
+    
+    if not gm_worker_name:
+        return 0  # No GM Worker found for the employee
+
+    # Count assigned work orders for the GM Worker
+    count = frappe.db.count('GM Work Order', filters={
+        'responsible': gm_worker_name,
+        'work_status': 'Assigned'
+    })
+    
+    return count

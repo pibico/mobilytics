@@ -7850,5 +7850,18 @@
   "name": "d94pnl0lqb",
   "source_text": "Timetable",
   "translated_text": "Hoja Trabajo"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-11-16 15:33:10.673439",
+  "name": "dgs2qqfpmu",
+  "source_text": "Expenses",
+  "translated_text": "Gastos"
  }
 ]

@@ -7863,5 +7863,31 @@
   "name": "dgs2qqfpmu",
   "source_text": "Expenses",
   "translated_text": "Gastos"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-11-28 10:42:25.213104",
+  "name": "4jgcn6i0do",
+  "source_text": "Draft",
+  "translated_text": "Borrador"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-12-03 14:01:23.648704",
+  "name": "c2r4prhqhl",
+  "source_text": "Availability Amount",
+  "translated_text": "Importe Disponibilidad"
  }
 ]

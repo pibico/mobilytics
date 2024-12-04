@@ -1,14 +1,5 @@
 [
  {
-  "abbreviation": "CO",
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Maintenance Type",
-  "modified": "2024-01-01 19:45:48.101974",
-  "name": "Correctivo",
-  "title": "Correctivo"
- },
- {
   "abbreviation": "PC",
   "description": null,
   "docstatus": 0,
@@ -25,6 +16,15 @@
   "modified": "2024-02-16 12:01:08.238064",
   "name": "Parte Diario",
   "title": "Parte Diario"
+ },
+ {
+  "abbreviation": "CO",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Maintenance Type",
+  "modified": "2024-01-01 19:45:48.101974",
+  "name": "Correctivo",
+  "title": "Correctivo"
  },
  {
   "abbreviation": "PR",

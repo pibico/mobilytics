@@ -12,7 +12,7 @@
   "is_hidden": 0,
   "label": "SISTEMAS I-LANZA",
   "links": [],
-  "modified": "2024-11-06 11:47:35.342317",
+  "modified": "2024-11-28 10:05:22.412738",
   "module": null,
   "name": "SISTEMAS I-LANZA",
   "number_cards": [],
@@ -28,7 +28,7 @@
     "role": "Administrator"
    }
   ],
-  "sequence_id": 6.0,
+  "sequence_id": 5.0,
   "shortcuts": [],
   "title": "SISTEMAS I-LANZA"
  },
@@ -60,7 +60,7 @@
   "is_hidden": 0,
   "label": "GMAO Customer",
   "links": [],
-  "modified": "2024-11-06 11:47:36.876526",
+  "modified": "2024-11-28 10:05:24.251511",
   "module": "",
   "name": "GMAO Customer",
   "number_cards": [],
@@ -612,7 +612,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-11-16 15:25:39.310256",
+  "modified": "2024-11-28 10:05:24.186270",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -628,7 +628,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 50.0,
+  "sequence_id": 49.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -651,11 +651,25 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"grheu6g6tO\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">GPT</span>\",\"col\":12}},{\"id\":\"xU36O-5kqZ\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}}]",
+  "content": "[{\"id\":\"3IjorPyfAn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Chat Agent\",\"col\":12}},{\"id\":\"xU36O-5kqZ\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}},{\"id\":\"Xn-_Zftvpu\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AH Assistant Chat",
     "label": "AH Assistant Chat",
+    "parent": "GPT-emilio.seoane@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AH Chat Agent",
+    "label": "AH Chat Agent",
+    "parent": "GPT-emilio.seoane@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AH Footer",
+    "label": "AH Footer",
     "parent": "GPT-emilio.seoane@i-lanza.com",
     "parentfield": "custom_blocks",
     "parenttype": "Workspace"
@@ -670,7 +684,7 @@
   "is_hidden": 0,
   "label": "GPT-emilio.seoane@i-lanza.com",
   "links": [],
-  "modified": "2024-10-27 23:15:04.146759",
+  "modified": "2024-11-28 10:25:41.535912",
   "module": null,
   "name": "GPT-emilio.seoane@i-lanza.com",
   "number_cards": [],
@@ -685,11 +699,25 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"UsONOC0q4p\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">GPT</span>\",\"col\":12}},{\"id\":\"4z0RNFQFDm\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}}]",
+  "content": "[{\"id\":\"Dx9qdiEEj8\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Chat Agent\",\"col\":12}},{\"id\":\"opOYqI0XfT\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}},{\"id\":\"-Hi_AGFfxB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AH Assistant Chat",
     "label": "AH Assistant Chat",
+    "parent": "GPT-hugo.ulloa@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AH Chat Agent",
+    "label": "AH Chat Agent",
+    "parent": "GPT-hugo.ulloa@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AH Footer",
+    "label": "AH Footer",
     "parent": "GPT-hugo.ulloa@i-lanza.com",
     "parentfield": "custom_blocks",
     "parenttype": "Workspace"
@@ -704,7 +732,7 @@
   "is_hidden": 0,
   "label": "GPT-hugo.ulloa@i-lanza.com",
   "links": [],
-  "modified": "2024-10-27 23:20:29.371733",
+  "modified": "2024-11-28 10:13:00.566426",
   "module": null,
   "name": "GPT-hugo.ulloa@i-lanza.com",
   "number_cards": [],
@@ -719,61 +747,7 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
-  "custom_blocks": [
-   {
-    "custom_block_name": "GM Workspace Footer",
-    "label": "GM Workspace Footer",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   },
-   {
-    "custom_block_name": "GM Mobilytics AIoT",
-    "label": "GM Mobilytics AIoT",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "mobilytics",
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "Mobilytics AIoT",
-  "links": [],
-  "modified": "2024-11-06 11:47:36.812949",
-  "module": "Mobilytics AIoT",
-  "name": "Mobilytics AIoT",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO Administrator"
-   },
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO User"
-   }
-  ],
-  "sequence_id": 49.0,
-  "shortcuts": [],
-  "title": "Mobilytics AIoT"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"n9L6uTU3g9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Conceptos de Gasto (Viajes)\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"_wpLGWPCrQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Gasto\",\"col\":3}},{\"id\":\"M7YGhM1B4t\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"54ahMBRnz2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina Porcentaje por Obra\",\"col\":3}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"n9L6uTU3g9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Conceptos de Gasto (Viajes)\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"_wpLGWPCrQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Gasto\",\"col\":3}},{\"id\":\"M7YGhM1B4t\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"54ahMBRnz2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina Porcentaje por Obra\",\"col\":4}},{\"id\":\"18n8dtsxDi\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Distribución de Horas\",\"col\":3}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AID Workspace Header",
@@ -799,7 +773,7 @@
   "is_hidden": 0,
   "label": "Recursos Humanos",
   "links": [],
-  "modified": "2024-11-15 11:53:13.440813",
+  "modified": "2024-11-28 10:14:27.523458",
   "module": "",
   "name": "Recursos Humanos",
   "number_cards": [],
@@ -821,7 +795,7 @@
     "role": "HR User"
    }
   ],
-  "sequence_id": 4.0,
+  "sequence_id": 50.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -837,6 +811,22 @@
     "restrict_to_domain": null,
     "stats_filter": "[]",
     "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Distribución de Horas",
+    "link_to": "Distribución de Horas",
+    "parent": "Recursos Humanos",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
     "url": null
    },
    {
@@ -1081,7 +1071,7 @@
   "is_hidden": 0,
   "label": "kkkk",
   "links": [],
-  "modified": "2024-11-06 11:47:35.323245",
+  "modified": "2024-11-28 10:05:22.387374",
   "module": null,
   "name": "kkkk",
   "number_cards": [],
@@ -1090,7 +1080,7 @@
   "quick_lists": [],
   "restrict_to_domain": null,
   "roles": [],
-  "sequence_id": 5.0,
+  "sequence_id": 4.0,
   "shortcuts": [],
   "title": "kkkk"
  },
@@ -1242,7 +1232,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-11-06 11:47:35.271619",
+  "modified": "2024-11-28 10:05:22.357183",
   "module": "",
   "name": "Comercial y OT",
   "number_cards": [
@@ -1428,7 +1418,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2024-11-15 10:06:18.395774",
+  "modified": "2024-11-28 10:05:22.332729",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -1502,7 +1492,7 @@
   "is_hidden": 0,
   "label": "AID Revisar Actividad",
   "links": [],
-  "modified": "2024-11-06 11:47:36.413682",
+  "modified": "2024-11-28 10:05:23.792321",
   "module": "",
   "name": "AID Revisar Actividad",
   "number_cards": [],
@@ -1524,12 +1514,67 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"IPz1a0DSTD\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Chat Mode\",\"col\":12}}]",
+  "content": "[{\"id\":\"YDly51NDeB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Chat Agent\",\"col\":12}},{\"id\":\"YHNCpEIB8y\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Chat\",\"col\":12}},{\"id\":\"tlW_pgCczn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
-    "custom_block_name": "AH Chat Mode",
-    "label": "AH Chat Mode",
-    "parent": "AH Chat Mode",
+    "custom_block_name": "AH Assistant Chat",
+    "label": "AH Assistant Chat",
+    "parent": "GPT-lucia@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AH Chat Agent",
+    "label": "AH Chat Agent",
+    "parent": "GPT-lucia@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "AH Footer",
+    "label": "AH Footer",
+    "parent": "GPT-lucia@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "lucia@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "blue",
+  "is_hidden": 0,
+  "label": "GPT-lucia@i-lanza.com",
+  "links": [],
+  "modified": "2024-11-28 10:16:15.181440",
+  "module": null,
+  "name": "GPT-lucia@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 19.0,
+  "shortcuts": [],
+  "title": "GPT"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "GM Mobilytics AIoT",
+    "label": "GM Mobilytics AIoT",
+    "parent": "Mobilytics AIoT",
     "parentfield": "custom_blocks",
     "parenttype": "Workspace"
    }
@@ -1538,22 +1583,35 @@
   "doctype": "Workspace",
   "for_user": "",
   "hide_custom": 0,
-  "icon": "aida",
+  "icon": "mobilytics",
   "indicator_color": "green",
   "is_hidden": 0,
-  "label": "AH Chat Mode",
+  "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2024-11-06 11:47:35.447464",
-  "module": null,
-  "name": "AH Chat Mode",
+  "modified": "2024-11-28 10:05:24.157470",
+  "module": "Mobilytics AIoT",
+  "name": "Mobilytics AIoT",
   "number_cards": [],
-  "parent_page": "AH AIHUB",
+  "parent_page": "",
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
-  "sequence_id": 10.0,
+  "roles": [
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO Administrator"
+   },
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO User"
+   }
+  ],
+  "sequence_id": 48.0,
   "shortcuts": [],
-  "title": "AH Chat Mode"
+  "title": "Mobilytics AIoT"
  }
 ]

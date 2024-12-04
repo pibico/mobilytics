@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisi\u00f3n de Actividad Mensual\",\"col\":3}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
- "creation": "2024-11-06 11:43:29.415630",
+ "creation": "2024-11-28 10:02:02.598857",
  "custom_blocks": [
   {
    "custom_block_name": "GM Workspace Footer",
@@ -315,7 +315,7 @@
    "type": "Link"
   }
  ],
- "modified": "2024-11-16 15:25:39.310256",
+ "modified": "2024-11-28 10:05:24.186270",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GMAO Settings",
@@ -329,7 +329,7 @@
    "role": "GMAO Administrator"
   }
  ],
- "sequence_id": 50.0,
+ "sequence_id": 49.0,
  "shortcuts": [
   {
    "color": "Grey",

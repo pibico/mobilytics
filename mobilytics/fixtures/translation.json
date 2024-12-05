@@ -7889,5 +7889,18 @@
   "name": "c2r4prhqhl",
   "source_text": "Availability Amount",
   "translated_text": "Importe Disponibilidad"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2024-12-05 00:30:21.002842",
+  "name": "hv42i7ljkf",
+  "source_text": "Faulty Assets",
+  "translated_text": "Activos Averiados"
  }
 ]

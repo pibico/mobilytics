@@ -82,7 +82,7 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisión de Actividad Mensual\",\"col\":3}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisión de Actividad Mensual\",\"col\":3}},{\"id\":\"SY1kdcZOV2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Estado de Partes\",\"col\":3}},{\"id\":\"HvSv33lxGm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación de Partes (con detalle imputación)\",\"col\":4}},{\"id\":\"eFHyskn9Q-\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "GM Workspace Footer",
@@ -612,7 +612,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2024-11-28 10:05:24.186270",
+  "modified": "2024-12-05 18:54:51.014973",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -636,6 +636,22 @@
     "format": null,
     "icon": null,
     "kanban_board": null,
+    "label": "Validación de Partes (con detalle imputación)",
+    "link_to": "VALIDACION DE PARTES",
+    "parent": "GMAO Settings",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
     "label": "Revisión de Actividad Mensual",
     "link_to": null,
     "parent": "GMAO Settings",
@@ -645,6 +661,22 @@
     "stats_filter": null,
     "type": "URL",
     "url": "/app/aid-revisar-actividad"
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Estado de Partes",
+    "link_to": "ESTADO DE PARTES",
+    "parent": "GMAO Settings",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
    }
   ],
   "title": "GMAO Settings"
@@ -747,7 +779,7 @@
  },
  {
   "charts": [],
-  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"n9L6uTU3g9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Conceptos de Gasto (Viajes)\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"_wpLGWPCrQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Gasto\",\"col\":3}},{\"id\":\"M7YGhM1B4t\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"54ahMBRnz2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina Porcentaje por Obra\",\"col\":4}},{\"id\":\"18n8dtsxDi\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Distribución de Horas\",\"col\":3}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
+  "content": "[{\"id\":\"0MAhUwKNBM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Header\",\"col\":12}},{\"id\":\"tseRVmYbHV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nuevo Empleado\",\"col\":3}},{\"id\":\"FTyk8AONov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora Nuevo Empleado\",\"col\":3}},{\"id\":\"q86H4ypViR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grabar Plus de Disponibilidad\",\"col\":3}},{\"id\":\"dA87czuqZg\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nueva Asignacion Turno\",\"col\":3}},{\"id\":\"6kw2hZbG5c\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Pyf-lOTpaH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Empleados\",\"col\":3}},{\"id\":\"NNizDuaAkW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tipos de Jornada Laboral\",\"col\":3}},{\"id\":\"EpojZ19q2S\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Calendarios Laborales\",\"col\":3}},{\"id\":\"tfOfR0q8nd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Puestos\",\"col\":3}},{\"id\":\"Dwu7C3A9ZA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Coste Hora por Empleado\",\"col\":3}},{\"id\":\"n9L6uTU3g9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Conceptos de Gasto (Viajes)\",\"col\":3}},{\"id\":\"HEoUKTmIkp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"woR8DdbAXX\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Informes de Actividad y Retribución</b></span>\",\"col\":12}},{\"id\":\"aR6k-OahXA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Trabajo\",\"col\":4}},{\"id\":\"_wpLGWPCrQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Validación - Hojas de Gasto\",\"col\":3}},{\"id\":\"M7YGhM1B4t\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"WGpkMFUKFh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina por Empleado\",\"col\":3}},{\"id\":\"54ahMBRnz2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Datos Nómina Porcentaje por Obra\",\"col\":4}},{\"id\":\"18n8dtsxDi\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Distribución de Horas\",\"col\":3}},{\"id\":\"M812HZb7AG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FH_tcYaLfe\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AID Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "AID Workspace Header",
@@ -773,7 +805,7 @@
   "is_hidden": 0,
   "label": "Recursos Humanos",
   "links": [],
-  "modified": "2024-11-28 10:14:27.523458",
+  "modified": "2024-12-05 09:48:16.899416",
   "module": "",
   "name": "Recursos Humanos",
   "number_cards": [],
@@ -805,6 +837,22 @@
     "kanban_board": null,
     "label": "Conceptos de Gasto (Viajes)",
     "link_to": "Expense Claim Type",
+    "parent": "Recursos Humanos",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "New",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Nueva Asignacion Turno",
+    "link_to": "Shift Assignment",
     "parent": "Recursos Humanos",
     "parentfield": "shortcuts",
     "parenttype": "Workspace",
@@ -1097,60 +1145,6 @@
   "sequence_id": 19.0,
   "shortcuts": [],
   "title": "GPT"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
-  "custom_blocks": [
-   {
-    "custom_block_name": "GM Workspace Footer",
-    "label": "GM Workspace Footer",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   },
-   {
-    "custom_block_name": "GM Mobilytics AIoT",
-    "label": "GM Mobilytics AIoT",
-    "parent": "Mobilytics AIoT",
-    "parentfield": "custom_blocks",
-    "parenttype": "Workspace"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "",
-  "hide_custom": 0,
-  "icon": "mobilytics",
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "Mobilytics AIoT",
-  "links": [],
-  "modified": "2024-11-28 10:05:24.157470",
-  "module": "Mobilytics AIoT",
-  "name": "Mobilytics AIoT",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 1,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO Administrator"
-   },
-   {
-    "parent": "Mobilytics AIoT",
-    "parentfield": "roles",
-    "parenttype": "Workspace",
-    "role": "GMAO User"
-   }
-  ],
-  "sequence_id": 48.0,
-  "shortcuts": [],
-  "title": "Mobilytics AIoT"
  },
  {
   "charts": [],
@@ -1613,5 +1607,59 @@
   "sequence_id": 39.0,
   "shortcuts": [],
   "title": "AID Revisar Actividad"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "GM Workspace Footer",
+    "label": "GM Workspace Footer",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "GM Mobilytics AIoT",
+    "label": "GM Mobilytics AIoT",
+    "parent": "Mobilytics AIoT",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "mobilytics",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Mobilytics AIoT",
+  "links": [],
+  "modified": "2024-11-28 10:05:24.157470",
+  "module": "Mobilytics AIoT",
+  "name": "Mobilytics AIoT",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO Administrator"
+   },
+   {
+    "parent": "Mobilytics AIoT",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "GMAO User"
+   }
+  ],
+  "sequence_id": 48.0,
+  "shortcuts": [],
+  "title": "Mobilytics AIoT"
  }
 ]

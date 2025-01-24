@@ -340,7 +340,9 @@ function generate_work_order_number(frm) {
     let nextNumber = 1;
     if (records.length > 0) {
       let numbers = records.map(record => {
-        return parseInt(record.work_order_number.replace(abbreviation, '')) || 0;
+        // Extract only the numeric part after abbreviation and before any text
+        let match = record.work_order_number.replace(abbreviation, '').match(/^\d+/);
+        return match ? parseInt(match[0]) : 0;
       });
       nextNumber = Math.max(...numbers) + 1;
     }

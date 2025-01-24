@@ -12,15 +12,6 @@
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2024-05-27 10:30:46.925578",
-  "must_be_whole_number": 0,
-  "name": "Hour",
-  "uom_name": "Hour"
- },
- {
-  "docstatus": 0,
-  "doctype": "UOM",
-  "enabled": 1,
   "modified": "2024-05-22 17:17:51.836619",
   "must_be_whole_number": 1,
   "name": "Caja",
@@ -988,15 +979,6 @@
   "must_be_whole_number": 0,
   "name": "Día",
   "uom_name": "Día"
- },
- {
-  "docstatus": 0,
-  "doctype": "UOM",
-  "enabled": 1,
-  "modified": "2024-02-16 20:00:57.698897",
-  "must_be_whole_number": 0,
-  "name": "Hora",
-  "uom_name": "Hora"
  },
  {
   "docstatus": 0,
@@ -2181,10 +2163,10 @@
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2024-07-01 19:45:47.767437",
+  "modified": "2024-02-16 20:00:57.698897",
   "must_be_whole_number": 0,
-  "name": "kW",
-  "uom_name": "kW"
+  "name": "Hora",
+  "uom_name": "Hora"
  },
  {
   "docstatus": 0,
@@ -2194,6 +2176,24 @@
   "must_be_whole_number": 0,
   "name": "kg",
   "uom_name": "kg"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-05-27 10:30:46.925578",
+  "must_be_whole_number": 0,
+  "name": "Hour",
+  "uom_name": "Hour"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2024-07-01 19:45:47.767437",
+  "must_be_whole_number": 0,
+  "name": "kW",
+  "uom_name": "kW"
  },
  {
   "docstatus": 0,

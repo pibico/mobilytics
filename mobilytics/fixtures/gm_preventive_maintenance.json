@@ -27,15 +27,6 @@
   "title": "15 años"
  },
  {
-  "abbreviation": "25A",
-  "days": 9125,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.845375",
-  "name": "25A-25 años",
-  "title": "25 años"
- },
- {
   "abbreviation": "2s",
   "days": 15,
   "docstatus": 0,
@@ -90,6 +81,15 @@
   "title": "Otro"
  },
  {
+  "abbreviation": "25A",
+  "days": 9125,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.845375",
+  "name": "25A-25 años",
+  "title": "25 años"
+ },
+ {
   "abbreviation": "2A",
   "days": 730,
   "docstatus": 0,
@@ -97,15 +97,6 @@
   "modified": "2024-01-01 20:09:20.793532",
   "name": "2A-Bianual",
   "title": "Bianual"
- },
- {
-  "abbreviation": "A",
-  "days": 365,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.786209",
-  "name": "A-Anual",
-  "title": "Anual"
  },
  {
   "abbreviation": "6M",
@@ -117,15 +108,6 @@
   "title": "Semestral"
  },
  {
-  "abbreviation": "M",
-  "days": 30,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:03:08.351439",
-  "name": "M-Mensual",
-  "title": "Mensual"
- },
- {
   "abbreviation": "T",
   "days": 90,
   "docstatus": 0,
@@ -133,5 +115,23 @@
   "modified": "2024-01-01 20:09:20.771711",
   "name": "T-Trimestral",
   "title": "Trimestral"
+ },
+ {
+  "abbreviation": "A",
+  "days": 365,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.786209",
+  "name": "A-Anual",
+  "title": "Anual"
+ },
+ {
+  "abbreviation": "M",
+  "days": 30,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:03:08.351439",
+  "name": "M-Mensual",
+  "title": "Mensual"
  }
 ]

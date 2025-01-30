@@ -5,7 +5,7 @@ import frappe
 from frappe import _
 from frappe.utils.file_manager import save_url
 
-import json, os
+import json, os, re
 
 @frappe.whitelist()
 def is_not_administrator():
@@ -447,7 +447,6 @@ def create_follow_up_work_order(original_work_order, responsible=None):
     return new_work_order.name
 
 def generate_work_order_number(abbreviation):
-    # Get the list of existing work order numbers with the same abbreviation
     existing_numbers = frappe.get_all(
         'GM Work Order',
         filters={'work_order_number': ('like', f'{abbreviation}%')},
@@ -457,7 +456,11 @@ def generate_work_order_number(abbreviation):
     
     next_number = 1
     if existing_numbers:
-        numbers = [int(num.work_order_number.replace(abbreviation, '') or 0) for num in existing_numbers]
+        numbers = []
+        for num in existing_numbers:
+            # Extract only the numeric part after abbreviation
+            match = re.match(r'^\d+', num.work_order_number.replace(abbreviation, ''))
+            numbers.append(int(match.group(0)) if match else 0)
         next_number = max(numbers) + 1
     
     formatted_number = f"{next_number:09d}"

@@ -1009,6 +1009,40 @@
  },
  {
   "charts": [],
+  "content": "[{\"id\":\"keXpNtZFBa\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"AH Assistant Mode\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "AH Assistant Mode",
+    "label": "AH Assistant Mode",
+    "parent": "Asistente-javier@i-lanza.com",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "javier@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "blue",
+  "is_hidden": 0,
+  "label": "Asistente-javier@i-lanza.com",
+  "links": [],
+  "modified": "2025-01-28 22:41:13.699289",
+  "module": null,
+  "name": "Asistente-javier@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 1.0,
+  "shortcuts": [],
+  "title": "Asistente"
+ },
+ {
+  "charts": [],
   "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisión de Actividad Mensual\",\"col\":3}},{\"id\":\"SY1kdcZOV2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Estado de Partes\",\"col\":3}},{\"id\":\"HvSv33lxGm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Consulta de Partes a Validar (con detalle imputación)\",\"col\":4}},{\"id\":\"eFHyskn9Q-\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
   "custom_blocks": [
    {

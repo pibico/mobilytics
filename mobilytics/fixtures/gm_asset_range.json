@@ -19801,48 +19801,6 @@
  },
  {
   "address": null,
-  "asset_class": "Datos consumo",
-  "customer": null,
-  "docstatus": 0,
-  "doctype": "GM Asset Range",
-  "equipment": null,
-  "modified": "2024-01-23 17:36:19.413063",
-  "name": "Datos consumo-1-087",
-  "plan_item": [
-   {
-    "activity": "Realización de toma de datos de los consumos.",
-    "def_value": null,
-    "mandatory": 0,
-    "max_value": null,
-    "min_value": null,
-    "options": null,
-    "parent": "Datos consumo-1-087",
-    "parentfield": "plan_item",
-    "parenttype": "GM Asset Range",
-    "response": "Check",
-    "schedule": "M-Mensual"
-   },
-   {
-    "activity": "Mediciones de consumo",
-    "def_value": null,
-    "mandatory": 0,
-    "max_value": null,
-    "min_value": null,
-    "options": null,
-    "parent": "Datos consumo-1-087",
-    "parentfield": "plan_item",
-    "parenttype": "GM Asset Range",
-    "response": "Text",
-    "schedule": "M-Mensual"
-   }
-  ],
-  "project": null,
-  "serial": "Datos",
-  "standard": 1,
-  "system": null
- },
- {
-  "address": null,
   "asset_class": "PCI Casetas Dotación",
   "customer": null,
   "docstatus": 0,
@@ -20331,6 +20289,48 @@
   ],
   "project": null,
   "serial": "COM",
+  "standard": 1,
+  "system": null
+ },
+ {
+  "address": null,
+  "asset_class": "Datos consumo",
+  "customer": null,
+  "docstatus": 0,
+  "doctype": "GM Asset Range",
+  "equipment": null,
+  "modified": "2024-01-23 17:36:19.413063",
+  "name": "Datos consumo-1-087",
+  "plan_item": [
+   {
+    "activity": "Realización de toma de datos de los consumos.",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Datos consumo-1-087",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Check",
+    "schedule": "M-Mensual"
+   },
+   {
+    "activity": "Mediciones de consumo",
+    "def_value": null,
+    "mandatory": 0,
+    "max_value": null,
+    "min_value": null,
+    "options": null,
+    "parent": "Datos consumo-1-087",
+    "parentfield": "plan_item",
+    "parenttype": "GM Asset Range",
+    "response": "Text",
+    "schedule": "M-Mensual"
+   }
+  ],
+  "project": null,
+  "serial": "Datos",
   "standard": 1,
   "system": null
  },

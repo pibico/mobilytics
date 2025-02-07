@@ -93,7 +93,8 @@
   {
    "fieldname": "customer_signature",
    "fieldtype": "Signature",
-   "label": "Customer Signature"
+   "label": "Customer Signature",
+   "no_copy": 1
   },
   {
    "fieldname": "cb_01",
@@ -131,13 +132,15 @@
   {
    "fieldname": "company_signature",
    "fieldtype": "Signature",
-   "label": "Company Signature"
+   "label": "Company Signature",
+   "no_copy": 1
   },
   {
    "default": "0",
    "fieldname": "complete",
    "fieldtype": "Check",
-   "label": "Completed"
+   "label": "Completed",
+   "no_copy": 1
   },
   {
    "fieldname": "sb_01",
@@ -148,6 +151,7 @@
    "fieldname": "workers_assigned",
    "fieldtype": "Table",
    "label": "Workers Assignment",
+   "no_copy": 1,
    "options": "GM Worker Item"
   },
   {
@@ -159,6 +163,7 @@
    "fieldname": "assets_to_review",
    "fieldtype": "Table",
    "label": "Assets Intervention",
+   "no_copy": 1,
    "options": "GM Inspection Item"
   },
   {
@@ -173,6 +178,7 @@
    "fieldname": "work_order_number",
    "fieldtype": "Data",
    "label": "Work Order Number",
+   "read_only": 1,
    "unique": 1
   },
   {
@@ -248,6 +254,7 @@
    "fieldname": "material_item",
    "fieldtype": "Table",
    "label": "Material Details",
+   "no_copy": 1,
    "options": "GM Material Item"
   },
   {
@@ -277,7 +284,8 @@
   {
    "fieldname": "customer_name",
    "fieldtype": "Data",
-   "label": "Customer Name"
+   "label": "Customer Name",
+   "no_copy": 1
   },
   {
    "fieldname": "duration",
@@ -366,7 +374,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-02-07 11:38:43.430126",
+ "modified": "2025-02-07 13:28:53.640248",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

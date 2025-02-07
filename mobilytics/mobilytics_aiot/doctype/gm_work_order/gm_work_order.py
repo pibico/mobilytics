@@ -7,6 +7,7 @@ from frappe.model.document import Document
 from frappe.utils import get_datetime
 from email.utils import parsedate_to_datetime
 from frappe import get_doc, _, msgprint, throw, enqueue
+import re
 
 class GMWorkOrder(Document):
 
@@ -22,10 +23,39 @@ class GMWorkOrder(Document):
     # Set the total man-hours to the duration field
     self.duration = round(total_sales_qty, 2) if total_sales_qty > 0 else 0
 
-  """
-  def after_insert(self):
-    self.send_responsible_email()
-  """
+  def before_insert(self):
+    # Check if this is a duplicate entry
+    if self.is_new() and self.work_order_number:
+        # Clear the existing work_order_number if it's a new doc (including duplicates)
+        self.work_order_number = None
+    
+    # Now generate new work_order_number
+    if not self.work_order_number:
+        if self.maintenance_type:
+            abbreviation = frappe.db.get_value('GM Maintenance Type', self.maintenance_type, 'abbreviation')
+            if abbreviation:
+                self.work_order_number = self.generate_work_order_number(abbreviation)  
+  
+  def generate_work_order_number(self, abbreviation):
+    existing_numbers = frappe.get_all(
+        'GM Work Order',
+        filters={'work_order_number': ('like', f'{abbreviation}%')},
+        fields=['work_order_number'],
+        order_by='name desc'
+    )
+    
+    next_number = 1
+    if existing_numbers:
+        numbers = []
+        for num in existing_numbers:
+            # Extract only the numeric part after abbreviation
+            match = re.match(r'^\d+', num.work_order_number.replace(abbreviation, ''))
+            numbers.append(int(match.group(0)) if match else 0)
+        if numbers:
+            next_number = max(numbers) + 1
+    
+    formatted_number = f"{next_number:09d}"
+    return f"{abbreviation}{formatted_number}"
 
   def on_update(self):
     # Check if the responsible field has changed

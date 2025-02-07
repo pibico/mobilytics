@@ -417,15 +417,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:49.599048",
-  "name": "Potencia Calorífica",
-  "title": "Potencia Calorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-03 20:49:36.464200",
   "name": "Observaciones",
   "title": "Observaciones",
@@ -435,9 +426,27 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:49.200100",
   "name": "Número de serie",
   "title": "Número de serie",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:31.860741",
+  "name": "Ubicación",
+  "title": "Ubicación",
   "uom": "NA"
  },
  {
@@ -456,15 +465,6 @@
   "modified": "2024-02-16 21:00:09.942474",
   "name": "Modelo",
   "title": "Modelo",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:31.860741",
-  "name": "Ubicación",
-  "title": "Ubicación",
   "uom": "NA"
  }
 ]

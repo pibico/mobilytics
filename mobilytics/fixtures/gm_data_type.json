@@ -390,15 +390,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:44:39.664651",
-  "name": "kg Refrigerante",
-  "title": "kg Refrigerante",
-  "uom": "kg"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-01 19:46:29.366487",
   "name": "Potencia Frigorífica",
   "title": "Potencia Frigorífica",
@@ -426,15 +417,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:49.599048",
-  "name": "Potencia Calorífica",
-  "title": "Potencia Calorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:49.200100",
   "name": "Número de serie",
   "title": "Número de serie",
@@ -444,10 +426,19 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:20.368925",
-  "name": "Marca",
-  "title": "Marca",
-  "uom": "NA"
+  "modified": "2024-07-01 19:44:39.664651",
+  "name": "kg Refrigerante",
+  "title": "kg Refrigerante",
+  "uom": "kg"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
  },
  {
   "description": null,
@@ -456,6 +447,15 @@
   "modified": "2024-02-16 21:00:31.860741",
   "name": "Ubicación",
   "title": "Ubicación",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:20.368925",
+  "name": "Marca",
+  "title": "Marca",
   "uom": "NA"
  },
  {

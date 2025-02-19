@@ -108,13 +108,13 @@
   "title": "Semestral"
  },
  {
-  "abbreviation": "T",
-  "days": 90,
+  "abbreviation": "M",
+  "days": 30,
   "docstatus": 0,
   "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.771711",
-  "name": "T-Trimestral",
-  "title": "Trimestral"
+  "modified": "2024-01-01 20:03:08.351439",
+  "name": "M-Mensual",
+  "title": "Mensual"
  },
  {
   "abbreviation": "A",
@@ -126,12 +126,12 @@
   "title": "Anual"
  },
  {
-  "abbreviation": "M",
-  "days": 30,
+  "abbreviation": "T",
+  "days": 90,
   "docstatus": 0,
   "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:03:08.351439",
-  "name": "M-Mensual",
-  "title": "Mensual"
+  "modified": "2024-01-01 20:09:20.771711",
+  "name": "T-Trimestral",
+  "title": "Trimestral"
  }
 ]

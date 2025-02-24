@@ -10,7 +10,8 @@ frappe.ui.form.on('GM Work Order', {
     setup_address_query(frm);
     fill_address(frm);
     
-    frm.page.set_secondary_action(frappe.utils.icon('workflow', 'sm'), function() {
+    //frm.page.set_secondary_action(frappe.utils.icon('workflow', 'sm'), function() {
+    frm.page.add_action_icon('workflow', function() {  
       const currentOrder = JSON.parse(localStorage.getItem('currentOrder'));
       const currentDocName = frm.doc.name; // Get the current document name from the form
       // Check if the current order from local storage is not the same as doc.name
@@ -26,7 +27,7 @@ frappe.ui.form.on('GM Work Order', {
         // Output an error message for an invalid document name
         frappe.show_alert({ message: __('Document Name is invalid.'), indicator: 'red' });
       }
-    }).addClass("btn btn-default btn-primary");
+    }, 'sm', __('Return')).addClass("btn btn-default btn-primary");
 
     
     if (frm.doc.maintenance_type === 'Preventivo') {

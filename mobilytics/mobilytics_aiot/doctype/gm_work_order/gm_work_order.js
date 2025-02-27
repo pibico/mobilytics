@@ -49,18 +49,31 @@ frappe.ui.form.on('GM Work Order', {
   maintenance_type: function(frm) {
     generate_work_order_number(frm);
   },
+  
   responsible: function(frm) {
     if (frm.doc.responsible) {
       frm.set_value('work_status', 'Assigned');
       frm.refresh_field('work_status');
     }
   },
+  
   project: function(frm) {
     frm.set_value('address', null);
     setup_address_query(frm);
   },
+  
   address: function(frm) {
     fill_address(frm);
+  },
+  
+  before_submit: function(frm) {
+    if (frm.doc.work_status !== 'Finished') {
+      // Throw error to prevent submission
+      frappe.throw(__('Work Order cannot be submitted unless the Work Status is "Finished".'));
+      return false;
+    }
+    
+    return true;
   }
 });
 

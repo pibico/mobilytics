@@ -205,6 +205,7 @@
    "reqd": 1
   },
   {
+   "allow_on_submit": 1,
    "default": "Open",
    "fieldname": "work_status",
    "fieldtype": "Select",
@@ -374,7 +375,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-02-24 16:08:19.137586",
+ "modified": "2025-02-27 11:07:43.444488",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

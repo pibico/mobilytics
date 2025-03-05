@@ -7902,5 +7902,18 @@
   "name": "hv42i7ljkf",
   "source_text": "Faulty Assets",
   "translated_text": "Activos Averiados"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-03-05 14:17:15.387064",
+  "name": "64igk9i4bm",
+  "source_text": "Required By",
+  "translated_text": "Fecha entrega solicitada"
  }
 ]

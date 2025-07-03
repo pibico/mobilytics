@@ -1,13 +1,5 @@
 [
  {
-  "abbreviation": "HD",
-  "docstatus": 0,
-  "doctype": "GM Activity Type",
-  "modified": "2024-02-16 13:45:15.582258",
-  "name": "HD",
-  "title": "Desplazamiento"
- },
- {
   "abbreviation": "DS",
   "docstatus": 0,
   "doctype": "GM Activity Type",
@@ -22,6 +14,14 @@
   "modified": "2024-02-16 13:45:36.608826",
   "name": "KM",
   "title": "Kilómetros"
+ },
+ {
+  "abbreviation": "HD",
+  "docstatus": 0,
+  "doctype": "GM Activity Type",
+  "modified": "2024-02-16 13:45:15.582258",
+  "name": "HD",
+  "title": "Desplazamiento"
  },
  {
   "abbreviation": "HN",

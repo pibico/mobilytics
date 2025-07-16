@@ -542,6 +542,48 @@
   "doctype": "Item Group",
   "image": null,
   "is_group": 0,
+  "item_group_defaults": [
+   {
+    "buying_cost_center": null,
+    "company": "Ingeniería Proyectos y Consulting Lanza SL (I-LANZA)",
+    "default_discount_account": null,
+    "default_price_list": null,
+    "default_provisional_account": null,
+    "default_supplier": null,
+    "default_warehouse": "Sucursales - ILNZ",
+    "deferred_expense_account": null,
+    "deferred_revenue_account": null,
+    "expense_account": null,
+    "income_account": null,
+    "parent": "Equipos aire acondicionado",
+    "parentfield": "item_group_defaults",
+    "parenttype": "Item Group",
+    "selling_cost_center": null
+   }
+  ],
+  "item_group_name": "Equipos aire acondicionado",
+  "modified": "2025-07-10 15:34:46.259756",
+  "name": "Equipos aire acondicionado",
+  "old_parent": "001 Materiales Clima",
+  "parent_item_group": "001 Materiales Clima",
+  "taxes": [
+   {
+    "item_tax_template": "Spain Tax - ILNZ",
+    "maximum_net_rate": 0.0,
+    "minimum_net_rate": 0.0,
+    "parent": "Equipos aire acondicionado",
+    "parentfield": "taxes",
+    "parenttype": "Item Group",
+    "tax_category": null,
+    "valid_from": null
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Item Group",
+  "image": null,
+  "is_group": 0,
   "item_group_defaults": [],
   "item_group_name": "Productos",
   "modified": "2024-02-16 20:00:55.128377",

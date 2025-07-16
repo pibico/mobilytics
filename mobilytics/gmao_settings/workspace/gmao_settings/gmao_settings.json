@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"EaI1g6oL3I\",\"type\":\"card\",\"data\":{\"card_name\":\"Projects\",\"col\":3}},{\"id\":\"-p1976_eJR\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":3}},{\"id\":\"q1YUFvViFz\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":3}},{\"id\":\"cj8WwCW2t8\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":3}},{\"id\":\"EyFM_MlY_s\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revisi\u00f3n de Actividad Mensual\",\"col\":3}},{\"id\":\"SY1kdcZOV2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Estado de Partes\",\"col\":3}},{\"id\":\"HvSv33lxGm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Consulta de Partes a Validar (con detalle imputaci\u00f3n)\",\"col\":4}},{\"id\":\"eFHyskn9Q-\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"BdoaASEG9o\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
- "creation": "2024-12-06 22:23:40.772196",
+ "creation": "2025-07-03 18:36:13.752290",
  "custom_blocks": [
   {
    "custom_block_name": "GM Workspace Footer",
@@ -315,7 +315,7 @@
    "type": "Link"
   }
  ],
- "modified": "2024-12-12 12:07:59.806714",
+ "modified": "2025-07-03 18:40:45.174434",
  "modified_by": "Administrator",
  "module": "GMAO Settings",
  "name": "GMAO Settings",

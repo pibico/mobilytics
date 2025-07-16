@@ -2208,18 +2208,18 @@
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2025-02-26 10:47:10.663903",
+  "modified": "2024-02-21 16:55:50.681021",
   "must_be_whole_number": 0,
-  "name": "Unidad(es)",
-  "uom_name": "Unidad(es)"
+  "name": "Ud.",
+  "uom_name": "Ud."
  },
  {
   "docstatus": 0,
   "doctype": "UOM",
   "enabled": 1,
-  "modified": "2024-02-21 16:55:50.681021",
+  "modified": "2025-02-26 10:47:10.663903",
   "must_be_whole_number": 0,
-  "name": "Ud.",
-  "uom_name": "Ud."
+  "name": "Unidad(es)",
+  "uom_name": "Unidad(es)"
  }
 ]

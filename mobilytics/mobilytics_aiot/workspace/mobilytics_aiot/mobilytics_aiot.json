@@ -1,7 +1,7 @@
 {
  "charts": [],
  "content": "[{\"id\":\"bE0BscPLEn\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Mobilytics AIoT\",\"col\":12}},{\"id\":\"WQuke7RKmB\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GM Workspace Footer\",\"col\":12}}]",
- "creation": "2024-11-28 10:02:02.745367",
+ "creation": "2025-07-03 18:36:13.468786",
  "custom_blocks": [
   {
    "custom_block_name": "GM Workspace Footer",
@@ -22,7 +22,7 @@
  "is_hidden": 0,
  "label": "Mobilytics AIoT",
  "links": [],
- "modified": "2024-11-28 10:05:24.157470",
+ "modified": "2025-07-03 18:40:45.150288",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mobilytics AIoT",

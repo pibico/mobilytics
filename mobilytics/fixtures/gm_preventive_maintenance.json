@@ -72,13 +72,13 @@
   "title": "25 años"
  },
  {
-  "abbreviation": "5 AÑOS",
-  "days": 1825,
+  "abbreviation": "10A",
+  "days": 3650,
   "docstatus": 0,
   "doctype": "GM Preventive Maintenance",
-  "modified": "2025-02-26 08:35:50.663778",
-  "name": "5 AÑOS-QUINQUENAL",
-  "title": "QUINQUENAL"
+  "modified": "2024-01-01 20:09:20.821302",
+  "name": "10A-10 años",
+  "title": "10 años"
  },
  {
   "abbreviation": "5A",
@@ -90,6 +90,15 @@
   "title": "5 años"
  },
  {
+  "abbreviation": "5 AÑOS",
+  "days": 1825,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2025-02-26 08:35:50.663778",
+  "name": "5 AÑOS-QUINQUENAL",
+  "title": "QUINQUENAL"
+ },
+ {
   "abbreviation": "2A",
   "days": 730,
   "docstatus": 0,
@@ -97,24 +106,6 @@
   "modified": "2024-01-01 20:09:20.793532",
   "name": "2A-Bianual",
   "title": "Bianual"
- },
- {
-  "abbreviation": "10A",
-  "days": 3650,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.821302",
-  "name": "10A-10 años",
-  "title": "10 años"
- },
- {
-  "abbreviation": "A",
-  "days": 365,
-  "docstatus": 0,
-  "doctype": "GM Preventive Maintenance",
-  "modified": "2024-01-01 20:09:20.786209",
-  "name": "A-Anual",
-  "title": "Anual"
  },
  {
   "abbreviation": "6M",
@@ -133,6 +124,15 @@
   "modified": "2024-01-01 20:03:08.351439",
   "name": "M-Mensual",
   "title": "Mensual"
+ },
+ {
+  "abbreviation": "A",
+  "days": 365,
+  "docstatus": 0,
+  "doctype": "GM Preventive Maintenance",
+  "modified": "2024-01-01 20:09:20.786209",
+  "name": "A-Anual",
+  "title": "Anual"
  },
  {
   "abbreviation": "T",

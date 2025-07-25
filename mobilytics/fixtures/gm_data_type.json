@@ -354,6 +354,15 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-04 11:05:18.899484",
+  "name": "Bocas 70",
+  "title": "Bocas 70",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-07-01 19:45:22.487799",
   "name": "Tipo Instalación",
   "title": "Tipo Instalación",
@@ -363,28 +372,10 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-04 11:05:18.899484",
-  "name": "Bocas 70",
-  "title": "Bocas 70",
+  "modified": "2024-07-03 20:50:30.635602",
+  "name": "Nº D.O.",
+  "title": "Nº D.O.",
   "uom": "Nos."
- },
- {
-  "description": "CIRCUITO FRIGORÍFICO AL QUE PERTENECE EL EQUIPO",
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2025-07-09 07:52:35.186327",
-  "name": "SISTEMA",
-  "title": "SISTEMA",
-  "uom": "Ud."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:59.143300",
-  "name": "Refrigerante",
-  "title": "Refrigerante",
-  "uom": "NA"
  },
  {
   "description": null,
@@ -408,15 +399,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-03 20:50:30.635602",
-  "name": "Nº D.O.",
-  "title": "Nº D.O.",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-01 19:46:29.366487",
   "name": "Potencia Frigorífica",
   "title": "Potencia Frigorífica",
@@ -432,13 +414,13 @@
   "uom": "kW"
  },
  {
-  "description": null,
+  "description": "CIRCUITO FRIGORÍFICO AL QUE PERTENECE EL EQUIPO",
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:49.200100",
-  "name": "Número de serie",
-  "title": "Número de serie",
-  "uom": "NA"
+  "modified": "2025-07-09 07:52:35.186327",
+  "name": "SISTEMA",
+  "title": "SISTEMA",
+  "uom": "Ud."
  },
  {
   "description": null,
@@ -448,6 +430,24 @@
   "name": "kg Refrigerante",
   "title": "kg Refrigerante",
   "uom": "kg"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:59.143300",
+  "name": "Refrigerante",
+  "title": "Refrigerante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:49.200100",
+  "name": "Número de serie",
+  "title": "Número de serie",
+  "uom": "NA"
  },
  {
   "description": null,

@@ -30,15 +30,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-03 22:05:15.857964",
-  "name": "Descripción Zona",
-  "title": "Descripción Zona",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-04 10:59:26.990673",
   "name": "Botella 12",
   "title": "Botella 12",
@@ -102,24 +93,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-04 09:49:43.701503",
-  "name": "Agua suministro (p en manómetro)",
-  "title": "Agua suministro (p en manómetro)",
-  "uom": "bar"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 09:50:52.264029",
-  "name": "Agua sistema (p en manómetro)",
-  "title": "Agua sistema (p en manómetro)",
-  "uom": "bar"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-04 11:05:18.891863",
   "name": "Bocas 100",
   "title": "Bocas 100",
@@ -133,24 +106,6 @@
   "name": "Cobertura instalación",
   "title": "Cobertura instalación",
   "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 09:38:01.948830",
-  "name": "Caudal",
-  "title": "Caudal",
-  "uom": "m3/h"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 09:38:41.503549",
-  "name": "Presión",
-  "title": "Presión",
-  "uom": "bar"
  },
  {
   "description": null,
@@ -213,15 +168,6 @@
   "modified": "2024-07-04 10:59:26.968262",
   "name": "Botella 09",
   "title": "Botella 09",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-02 12:41:33.079885",
-  "name": "Año Fabricación",
-  "title": "Año Fabricación",
   "uom": "Nos."
  },
  {
@@ -327,24 +273,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-04 11:05:18.880113",
-  "name": "Diámetro",
-  "title": "Diámetro",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-03 20:49:36.464200",
-  "name": "Observaciones",
-  "title": "Observaciones",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-01 22:40:07.568793",
   "name": "Año Último Retimbrado",
   "title": "Año Último Retimbrado",
@@ -369,13 +297,31 @@
   "uom": "Nos."
  },
  {
+  "description": "CIRCUITO FRIGORÍFICO AL QUE PERTENECE EL EQUIPO",
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2025-07-09 07:52:35.186327",
+  "name": "SISTEMA",
+  "title": "SISTEMA",
+  "uom": "Ud."
+ },
+ {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-03 20:50:30.635602",
-  "name": "Nº D.O.",
-  "title": "Nº D.O.",
-  "uom": "Nos."
+  "modified": "2024-07-04 09:49:43.701503",
+  "name": "Agua suministro (p en manómetro)",
+  "title": "Agua suministro (p en manómetro)",
+  "uom": "bar"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 09:50:52.264029",
+  "name": "Agua sistema (p en manómetro)",
+  "title": "Agua sistema (p en manómetro)",
+  "uom": "bar"
  },
  {
   "description": null,
@@ -385,6 +331,24 @@
   "name": "Numero lazos/zonas",
   "title": "Numero lazos/zonas",
   "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:59.143300",
+  "name": "Refrigerante",
+  "title": "Refrigerante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-03 20:49:36.464200",
+  "name": "Observaciones",
+  "title": "Observaciones",
+  "uom": "NA"
  },
  {
   "description": null,
@@ -414,15 +378,6 @@
   "uom": "kW"
  },
  {
-  "description": "CIRCUITO FRIGORÍFICO AL QUE PERTENECE EL EQUIPO",
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2025-07-09 07:52:35.186327",
-  "name": "SISTEMA",
-  "title": "SISTEMA",
-  "uom": "Ud."
- },
- {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
@@ -435,10 +390,46 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:59.143300",
-  "name": "Refrigerante",
-  "title": "Refrigerante",
+  "modified": "2024-07-03 22:05:15.857964",
+  "name": "Descripción Zona",
+  "title": "Descripción Zona",
   "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 09:38:01.948830",
+  "name": "Caudal",
+  "title": "Caudal",
+  "uom": "m3/h"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 09:38:41.503549",
+  "name": "Presión",
+  "title": "Presión",
+  "uom": "bar"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 12:41:33.079885",
+  "name": "Año Fabricación",
+  "title": "Año Fabricación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 11:05:18.880113",
+  "name": "Diámetro",
+  "title": "Diámetro",
+  "uom": "Nos."
  },
  {
   "description": null,
@@ -448,6 +439,15 @@
   "name": "Número de serie",
   "title": "Número de serie",
   "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-03 20:50:30.635602",
+  "name": "Nº D.O.",
+  "title": "Nº D.O.",
+  "uom": "Nos."
  },
  {
   "description": null,

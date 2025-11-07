@@ -164,9 +164,10 @@ function show_fill_assets_dialog(frm) {
             label: 'Asset',
             get_query: function() {
               let selected_assets = dialog.fields_dict.selected_assets.grid.get_data().map(row => row.asset);
-              
+
               let filters = [
                 ['GM Asset', 'address', '=', frm.doc.address],
+                ['GM Asset', 'disabled', '=', 0],
                 ['GM Asset', 'name', 'not in', selected_assets],
                 ['GM Asset', 'name', 'not in', existing_assets],
               ];
@@ -287,7 +288,8 @@ function set_asset_query(frm) {
   frm.fields_dict['assets_to_review'].grid.get_field('asset').get_query = function() {
     return {
       filters: {
-        'address': frm.doc.address
+        'address': frm.doc.address,
+        'disabled': 0
       }
     };
   };

@@ -7915,5 +7915,18 @@
   "name": "64igk9i4bm",
   "source_text": "Required By",
   "translated_text": "Fecha entrega solicitada"
+ },
+ {
+  "context": "Payment Schedule",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-10-30 08:31:58.400261",
+  "name": "tj2g7ipjs8",
+  "source_text": "Description",
+  "translated_text": "Hito"
  }
 ]

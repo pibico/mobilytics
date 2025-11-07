@@ -115,18 +115,18 @@ def get_new_id_asset(preffix):
 
 @frappe.whitelist()
 def get_assets_by_address(address, asset_classes=None, existing_assets=None):
-  filters = {'address': address}
-    
+  filters = {'address': address, 'disabled': 0}
+
   if asset_classes:
     asset_classes = json.loads(asset_classes)  # Parse JSON string into a list
     if asset_classes:  # Only add to filters if the list is not empty
       filters['id_asset_class'] = ['in', asset_classes]
-    
+
   if existing_assets:
     existing_assets = json.loads(existing_assets)  # Parse JSON string into a list
     if existing_assets:  # Only add to filters if the list is not empty
       filters['name'] = ['not in', existing_assets]
-    
+
   assets = frappe.get_all('GM Asset', filters=filters, fields=['name'])
   return assets
 

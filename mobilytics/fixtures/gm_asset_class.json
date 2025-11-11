@@ -1125,21 +1125,6 @@
   "title": "Extintores"
  },
  {
-  "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2024-01-01 21:01:06.289323",
-  "name": "Unidades Compactas",
-  "prefix": "COMPACT",
-  "prefix_counter": 48,
-  "serial": "COMPC",
-  "system": null,
-  "title": "Unidades Compactas"
- },
- {
   "asset_family": "RITE-UVE",
   "digits": 4,
   "disable": 0,
@@ -1641,6 +1626,21 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
+  "modified": "2024-01-01 21:01:06.289323",
+  "name": "Unidades Compactas",
+  "prefix": "COMPACT",
+  "prefix_counter": 48,
+  "serial": "COMPC",
+  "system": null,
+  "title": "Unidades Compactas"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
   "modified": "2025-06-10 13:55:18.837983",
   "name": "Fancoils - Unidad interior de menos de 70 kw",
   "prefix": "FIE7",
@@ -1666,21 +1666,6 @@
  },
  {
   "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
-  "modified": "2025-08-29 10:51:20.421956",
-  "name": "Enfriadora Unidad Exterior de menos de 70",
-  "prefix": "ENFE7",
-  "prefix_counter": 278,
-  "serial": "ENFE70",
-  "system": "HVAC",
-  "title": "Enfriadora Unidad Exterior de menos de 70"
- },
- {
-  "asset_family": null,
   "digits": 4,
   "disable": 0,
   "docstatus": 0,
@@ -1701,13 +1686,13 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-01 21:01:06.495725",
-  "name": "Fancoils - Unidad interior de más 70 kw",
-  "prefix": "FIA7",
-  "prefix_counter": 833,
-  "serial": "FIA7",
-  "system": null,
-  "title": "Fancoils - Unidad interior de más 70 kw"
+  "modified": "2025-08-29 10:51:20.421956",
+  "name": "Enfriadora Unidad Exterior de menos de 70",
+  "prefix": "ENFE7",
+  "prefix_counter": 278,
+  "serial": "ENFE70",
+  "system": "HVAC",
+  "title": "Enfriadora Unidad Exterior de menos de 70"
  },
  {
   "asset_family": null,
@@ -1993,5 +1978,20 @@
   "serial": "CasetasDo",
   "system": null,
   "title": "PCI Casetas Dotación"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-01 21:01:06.495725",
+  "name": "Fancoils - Unidad interior de más 70 kw",
+  "prefix": "FIA7",
+  "prefix_counter": 833,
+  "serial": "FIA7",
+  "system": null,
+  "title": "Fancoils - Unidad interior de más 70 kw"
  }
 ]

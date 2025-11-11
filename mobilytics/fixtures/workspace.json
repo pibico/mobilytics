@@ -1952,6 +1952,84 @@
  },
  {
   "charts": [],
+  "content": "[{\"id\":\"Ys2Bc3b0ih\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">CRM</span>\",\"col\":12}},{\"id\":\"Rz2Ewn3ar5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nueva Oportunidad\",\"col\":3}},{\"id\":\"SFlpbC7tE6\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"LauzKgToNm\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "angela@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "CRM-angela@i-lanza.com",
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Documentos",
+    "link_count": 1,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "parent": "CRM-angela@i-lanza.com",
+    "parentfield": "links",
+    "parenttype": "Workspace",
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Oportunidad",
+    "link_count": 0,
+    "link_to": "Opportunity",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "parent": "CRM-angela@i-lanza.com",
+    "parentfield": "links",
+    "parenttype": "Workspace",
+    "type": "Link"
+   }
+  ],
+  "modified": "2025-10-06 11:00:11.856430",
+  "module": null,
+  "name": "CRM-angela@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 1.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "New",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Nueva Oportunidad",
+    "link_to": "Opportunity",
+    "parent": "CRM-angela@i-lanza.com",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "title": "CRM"
+ },
+ {
+  "charts": [],
   "content": "[{\"id\":\"WRwf07soR4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">kkkk</span>\",\"col\":12}},{\"id\":\"7HJEuRFy33\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GR Multi Data\",\"col\":12}}]",
   "custom_blocks": [
    {
@@ -2380,83 +2458,5 @@
    }
   ],
   "title": "AIDUCT Pro"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"Ys2Bc3b0ih\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">CRM</span>\",\"col\":12}},{\"id\":\"Rz2Ewn3ar5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nueva Oportunidad\",\"col\":3}},{\"id\":\"SFlpbC7tE6\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"LauzKgToNm\",\"type\":\"card\",\"data\":{\"card_name\":\"Documentos\",\"col\":4}}]",
-  "custom_blocks": [],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "angela@i-lanza.com",
-  "hide_custom": 0,
-  "icon": null,
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "CRM-angela@i-lanza.com",
-  "links": [
-   {
-    "dependencies": null,
-    "description": null,
-    "hidden": 0,
-    "icon": null,
-    "is_query_report": 0,
-    "label": "Documentos",
-    "link_count": 1,
-    "link_to": null,
-    "link_type": "DocType",
-    "onboard": 0,
-    "only_for": null,
-    "parent": "CRM-angela@i-lanza.com",
-    "parentfield": "links",
-    "parenttype": "Workspace",
-    "type": "Card Break"
-   },
-   {
-    "dependencies": null,
-    "description": null,
-    "hidden": 0,
-    "icon": null,
-    "is_query_report": 0,
-    "label": "Oportunidad",
-    "link_count": 0,
-    "link_to": "Opportunity",
-    "link_type": "DocType",
-    "onboard": 0,
-    "only_for": null,
-    "parent": "CRM-angela@i-lanza.com",
-    "parentfield": "links",
-    "parenttype": "Workspace",
-    "type": "Link"
-   }
-  ],
-  "modified": "2025-10-06 11:00:11.856430",
-  "module": null,
-  "name": "CRM-angela@i-lanza.com",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 0,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [],
-  "sequence_id": 1.0,
-  "shortcuts": [
-   {
-    "color": "Grey",
-    "doc_view": "New",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Nueva Oportunidad",
-    "link_to": "Opportunity",
-    "parent": "CRM-angela@i-lanza.com",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": "[]",
-    "type": "DocType",
-    "url": null
-   }
-  ],
-  "title": "CRM"
  }
 ]

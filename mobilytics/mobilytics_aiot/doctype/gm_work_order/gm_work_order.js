@@ -1,5 +1,6 @@
 frappe.ui.form.on('GM Work Order', {
   onload: function(frm) {
+    setup_project_query(frm);
     setup_address_query(frm);
     fill_address(frm);
   },
@@ -304,6 +305,16 @@ function set_inspection_log_query(frm) {
     }
     return { filters: filters };
   };
+}
+
+function setup_project_query(frm) {
+  frm.set_query('project', function() {
+    return {
+      filters: {
+        'status': 'Open'
+      }
+    };
+  });
 }
 
 function setup_address_query(frm) {

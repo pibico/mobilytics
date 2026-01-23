@@ -7928,5 +7928,31 @@
   "name": "tj2g7ipjs8",
   "source_text": "Description",
   "translated_text": "Hito"
+ },
+ {
+  "context": "Quotation",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-12-17 19:20:14.264434",
+  "name": "r2teh51nfe",
+  "source_text": "Estimated Award Date",
+  "translated_text": "Fecha Estimada de Adjudicación"
+ },
+ {
+  "context": "Quotation",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-12-17 19:20:59.081365",
+  "name": "r3be5v3ns4",
+  "source_text": "Probability of quotation award",
+  "translated_text": "Probabilidad de adjudicación"
  }
 ]

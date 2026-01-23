@@ -21,15 +21,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:20.368925",
-  "name": "Fabricante",
-  "title": "Fabricante",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-04 10:59:26.990673",
   "name": "Botella 12",
   "title": "Botella 12",
@@ -87,15 +78,6 @@
   "modified": "2024-07-04 10:59:27.079485",
   "name": "Botella 18",
   "title": "Botella 18",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-04 11:05:18.891863",
-  "name": "Bocas 100",
-  "title": "Bocas 100",
   "uom": "Nos."
  },
  {
@@ -243,15 +225,6 @@
   "uom": "kW"
  },
  {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:22.487799",
-  "name": "Tipo Instalación",
-  "title": "Tipo Instalación",
-  "uom": "Nos."
- },
- {
   "description": "CIRCUITO FRIGORÍFICO AL QUE PERTENECE EL EQUIPO",
   "docstatus": 0,
   "doctype": "GM Data Type",
@@ -300,15 +273,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-02 14:53:25.249891",
-  "name": "Numero lazos/zonas",
-  "title": "Numero lazos/zonas",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-01 22:40:07.568793",
   "name": "Año Último Retimbrado",
   "title": "Año Último Retimbrado",
@@ -318,9 +282,45 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:36.705364",
+  "name": "Fecha de Fabricación",
+  "title": "Fecha de Fabricación",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-06-14 10:26:25.305121",
+  "name": "Fecha de retimbrado",
+  "title": "Fecha de retimbrado",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2025-10-14 13:31:35.904373",
+  "name": "Equipamiento",
+  "title": "Equipamiento",
+  "uom": "Establecer"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:59.143300",
   "name": "Refrigerante",
   "title": "Refrigerante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 21:00:20.368925",
+  "name": "Fabricante",
+  "title": "Fabricante",
   "uom": "NA"
  },
  {
@@ -372,6 +372,33 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:22.487799",
+  "name": "Tipo Instalación",
+  "title": "Tipo Instalación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-04 11:05:18.891863",
+  "name": "Bocas 100",
+  "title": "Bocas 100",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 14:53:25.249891",
+  "name": "Numero lazos/zonas",
+  "title": "Numero lazos/zonas",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-07-04 11:05:18.899484",
   "name": "Bocas 70",
   "title": "Bocas 70",
@@ -399,33 +426,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:46:29.366487",
-  "name": "Potencia Frigorífica",
-  "title": "Potencia Frigorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:49.599048",
-  "name": "Potencia Calorífica",
-  "title": "Potencia Calorífica",
-  "uom": "kW"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:36.705364",
-  "name": "Fecha de Fabricación",
-  "title": "Fecha de Fabricación",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-03 20:49:36.464200",
   "name": "Observaciones",
   "title": "Observaciones",
@@ -439,6 +439,24 @@
   "name": "Diámetro",
   "title": "Diámetro",
   "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:46:29.366487",
+  "name": "Potencia Frigorífica",
+  "title": "Potencia Frigorífica",
+  "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:49.599048",
+  "name": "Potencia Calorífica",
+  "title": "Potencia Calorífica",
+  "uom": "kW"
  },
  {
   "description": null,
@@ -462,24 +480,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-06-14 10:26:25.305121",
-  "name": "Fecha de retimbrado",
-  "title": "Fecha de retimbrado",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:09.942474",
-  "name": "Modelo",
-  "title": "Modelo",
-  "uom": "NA"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 21:00:20.368925",
   "name": "Marca",
   "title": "Marca",
@@ -489,9 +489,9 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2025-10-14 13:31:35.904373",
-  "name": "Equipamiento",
-  "title": "Equipamiento",
-  "uom": "Establecer"
+  "modified": "2024-02-16 21:00:09.942474",
+  "name": "Modelo",
+  "title": "Modelo",
+  "uom": "NA"
  }
 ]

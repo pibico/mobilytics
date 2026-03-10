@@ -22,7 +22,7 @@
  "is_hidden": 0,
  "label": "Mobilytics AIoT",
  "links": [],
- "modified": "2026-01-22 12:51:58.657492",
+ "modified": "2026-01-28 19:59:44.060699",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "Mobilytics AIoT",
@@ -39,7 +39,7 @@
    "role": "GMAO User"
   }
  ],
- "sequence_id": 50.0,
+ "sequence_id": 51.0,
  "shortcuts": [],
  "title": "Mobilytics AIoT"
 }

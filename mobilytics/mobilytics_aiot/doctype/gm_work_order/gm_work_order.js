@@ -2,6 +2,7 @@ frappe.ui.form.on('GM Work Order', {
   onload: function(frm) {
     setup_project_query(frm);
     setup_address_query(frm);
+    setup_delivery_note_query(frm);
     fill_address(frm);
   },
   
@@ -375,5 +376,15 @@ function generate_work_order_number(frm) {
     }
     let formattedNumber = nextNumber.toString().padStart(9, '0');
     frm.set_value('work_order_number', abbreviation + formattedNumber);
+  });
+}
+
+function setup_delivery_note_query(frm) {
+  frm.set_query('delivery_note', function() {
+    let filters = { 'docstatus': 1 };
+    if (frm.doc.project) {
+      filters['project'] = frm.doc.project;
+    }
+    return { filters: filters };
   });
 }

@@ -273,15 +273,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 22:40:07.568793",
-  "name": "Año Último Retimbrado",
-  "title": "Año Último Retimbrado",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-02-16 20:59:36.705364",
   "name": "Fecha de Fabricación",
   "title": "Fecha de Fabricación",
@@ -304,15 +295,6 @@
   "name": "Equipamiento",
   "title": "Equipamiento",
   "uom": "Establecer"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-02-16 20:59:59.143300",
-  "name": "Refrigerante",
-  "title": "Refrigerante",
-  "uom": "NA"
  },
  {
   "description": null,
@@ -363,24 +345,6 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:44:39.664651",
-  "name": "kg Refrigerante",
-  "title": "kg Refrigerante",
-  "uom": "kg"
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-01 19:45:22.487799",
-  "name": "Tipo Instalación",
-  "title": "Tipo Instalación",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
   "modified": "2024-07-04 11:05:18.891863",
   "name": "Bocas 100",
   "title": "Bocas 100",
@@ -402,15 +366,6 @@
   "modified": "2024-07-04 11:05:18.899484",
   "name": "Bocas 70",
   "title": "Bocas 70",
-  "uom": "Nos."
- },
- {
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Data Type",
-  "modified": "2024-07-02 13:36:58.753721",
-  "name": "Tipo",
-  "title": "Tipo",
   "uom": "Nos."
  },
  {
@@ -444,6 +399,42 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
+  "modified": "2024-07-01 22:40:07.568793",
+  "name": "Año Último Retimbrado",
+  "title": "Año Último Retimbrado",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-02 13:36:58.753721",
+  "name": "Tipo",
+  "title": "Tipo",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:45:22.487799",
+  "name": "Tipo Instalación",
+  "title": "Tipo Instalación",
+  "uom": "Nos."
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-02-16 20:59:59.143300",
+  "name": "Refrigerante",
+  "title": "Refrigerante",
+  "uom": "NA"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
   "modified": "2024-07-01 19:46:29.366487",
   "name": "Potencia Frigorífica",
   "title": "Potencia Frigorífica",
@@ -457,6 +448,15 @@
   "name": "Potencia Calorífica",
   "title": "Potencia Calorífica",
   "uom": "kW"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Data Type",
+  "modified": "2024-07-01 19:44:39.664651",
+  "name": "kg Refrigerante",
+  "title": "kg Refrigerante",
+  "uom": "kg"
  },
  {
   "description": null,
@@ -480,18 +480,18 @@
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:20.368925",
-  "name": "Marca",
-  "title": "Marca",
+  "modified": "2024-02-16 21:00:09.942474",
+  "name": "Modelo",
+  "title": "Modelo",
   "uom": "NA"
  },
  {
   "description": null,
   "docstatus": 0,
   "doctype": "GM Data Type",
-  "modified": "2024-02-16 21:00:09.942474",
-  "name": "Modelo",
-  "title": "Modelo",
+  "modified": "2024-02-16 21:00:20.368925",
+  "name": "Marca",
+  "title": "Marca",
   "uom": "NA"
  }
 ]

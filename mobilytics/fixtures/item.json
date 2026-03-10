@@ -250249,7 +250249,7 @@
   "serial_no_series": null,
   "shelf_life_in_days": 0,
   "standard_rate": 0.0,
-  "stock_uom": "Unidad(es)",
+  "stock_uom": "Ud",
   "supplier_items": [],
   "taxes": [],
   "total_projected_qty": 0.0,
@@ -250259,7 +250259,7 @@
     "parent": "ainco",
     "parentfield": "uoms",
     "parenttype": "Item",
-    "uom": "Unidad(es)"
+    "uom": "Ud"
    }
   ],
   "valuation_method": "",
@@ -250579,7 +250579,7 @@
   "serial_no_series": null,
   "shelf_life_in_days": 0,
   "standard_rate": 0.0,
-  "stock_uom": "Unidad(es)",
+  "stock_uom": "Ud",
   "supplier_items": [],
   "taxes": [],
   "total_projected_qty": 0.0,
@@ -250589,7 +250589,7 @@
     "parent": "Enfriadora agua agua",
     "parentfield": "uoms",
     "parenttype": "Item",
-    "uom": "Unidad(es)"
+    "uom": "Ud"
    }
   ],
   "valuation_method": "",
@@ -250799,7 +250799,7 @@
   "serial_no_series": null,
   "shelf_life_in_days": 0,
   "standard_rate": 0.0,
-  "stock_uom": "Unidad(es)",
+  "stock_uom": "Ud",
   "supplier_items": [],
   "taxes": [],
   "total_projected_qty": 0.0,
@@ -250809,7 +250809,7 @@
     "parent": "1021123",
     "parentfield": "uoms",
     "parenttype": "Item",
-    "uom": "Unidad(es)"
+    "uom": "Ud"
    }
   ],
   "valuation_method": "",
@@ -250891,7 +250891,7 @@
   "lead_time_days": 0,
   "max_discount": 0.0,
   "min_order_qty": 0.0,
-  "modified": "2026-01-22 14:00:47.073877",
+  "modified": "2026-01-29 10:36:09.416870",
   "name": "#",
   "naming_series": "STO-ITEM-.YYYY.-",
   "no_of_months": 0,
@@ -250899,17 +250899,17 @@
   "opening_stock": 0.0,
   "over_billing_allowance": 100.0,
   "over_delivery_receipt_allowance": 100.0,
-  "purchase_uom": "Unidad(es)",
+  "purchase_uom": "Ud",
   "quality_inspection_template": null,
   "reorder_levels": [],
   "retain_sample": 0,
   "safety_stock": 0.0,
-  "sales_uom": "Unidad(es)",
+  "sales_uom": "Ud",
   "sample_quantity": 0,
   "serial_no_series": null,
   "shelf_life_in_days": 0,
   "standard_rate": 0.0,
-  "stock_uom": "Unidad(es)",
+  "stock_uom": "Ud",
   "supplier_items": [],
   "taxes": [],
   "total_projected_qty": 0.0,
@@ -250919,7 +250919,7 @@
     "parent": "#",
     "parentfield": "uoms",
     "parenttype": "Item",
-    "uom": "Unidad(es)"
+    "uom": "Ud"
    }
   ],
   "valuation_method": "",
@@ -251009,17 +251009,17 @@
   "opening_stock": 0.0,
   "over_billing_allowance": 100.0,
   "over_delivery_receipt_allowance": 100.0,
-  "purchase_uom": "Unidad(es)",
+  "purchase_uom": "Ud",
   "quality_inspection_template": null,
   "reorder_levels": [],
   "retain_sample": 0,
   "safety_stock": 0.0,
-  "sales_uom": "Unidad(es)",
+  "sales_uom": "Ud",
   "sample_quantity": 0,
   "serial_no_series": null,
   "shelf_life_in_days": 0,
   "standard_rate": 0.0,
-  "stock_uom": "Unidad(es)",
+  "stock_uom": "Ud",
   "supplier_items": [],
   "taxes": [],
   "total_projected_qty": 0.0,
@@ -251029,7 +251029,7 @@
     "parent": "i-lanza",
     "parentfield": "uoms",
     "parenttype": "Item",
-    "uom": "Unidad(es)"
+    "uom": "Ud"
    }
   ],
   "valuation_method": "",

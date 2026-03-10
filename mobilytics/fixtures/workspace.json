@@ -245,7 +245,7 @@
   "is_hidden": 0,
   "label": "SISTEMAS I-LANZA",
   "links": [],
-  "modified": "2026-01-22 12:51:57.386498",
+  "modified": "2026-01-28 19:59:42.931720",
   "module": null,
   "name": "SISTEMAS I-LANZA",
   "number_cards": [],
@@ -261,7 +261,7 @@
     "role": "Administrator"
    }
   ],
-  "sequence_id": 18.0,
+  "sequence_id": 19.0,
   "shortcuts": [],
   "title": "SISTEMAS I-LANZA"
  },
@@ -293,7 +293,7 @@
   "is_hidden": 0,
   "label": "GMAO Customer",
   "links": [],
-  "modified": "2026-01-22 12:51:58.792345",
+  "modified": "2026-01-28 19:59:44.147362",
   "module": "",
   "name": "GMAO Customer",
   "number_cards": [],
@@ -437,7 +437,7 @@
   "is_hidden": 0,
   "label": "Recursos Humanos",
   "links": [],
-  "modified": "2026-01-22 12:51:58.731655",
+  "modified": "2026-01-28 19:59:44.122832",
   "module": "",
   "name": "Recursos Humanos",
   "number_cards": [],
@@ -459,7 +459,7 @@
     "role": "HR User"
    }
   ],
-  "sequence_id": 52.0,
+  "sequence_id": 53.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -806,7 +806,7 @@
   "is_hidden": 0,
   "label": "AID Revisar Actividad",
   "links": [],
-  "modified": "2026-01-22 12:51:58.250312",
+  "modified": "2026-01-28 19:59:43.713180",
   "module": "",
   "name": "AID Revisar Actividad",
   "number_cards": [],
@@ -822,7 +822,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 41.0,
+  "sequence_id": 42.0,
   "shortcuts": [],
   "title": "AID Revisar Actividad"
  },
@@ -888,7 +888,7 @@
   "is_hidden": 0,
   "label": "Mobilytics AIoT",
   "links": [],
-  "modified": "2026-01-22 12:51:58.657492",
+  "modified": "2026-01-28 19:59:44.060699",
   "module": "Mobilytics AIoT",
   "name": "Mobilytics AIoT",
   "number_cards": [],
@@ -910,7 +910,7 @@
     "role": "GMAO User"
    }
   ],
-  "sequence_id": 50.0,
+  "sequence_id": 51.0,
   "shortcuts": [],
   "title": "Mobilytics AIoT"
  },
@@ -1847,7 +1847,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2026-01-22 12:51:58.688023",
+  "modified": "2026-01-28 19:59:44.086555",
   "module": "GMAO Settings",
   "name": "GMAO Settings",
   "number_cards": [],
@@ -1863,7 +1863,7 @@
     "role": "GMAO Administrator"
    }
   ],
-  "sequence_id": 51.0,
+  "sequence_id": 52.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -1918,6 +1918,81 @@
  },
  {
   "charts": [],
+  "content": "[{\"id\":\"nSRLdKW8jL\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Escritorio</span>\",\"col\":12}},{\"id\":\"5RaCfGE2_0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Lista Oportunidades\",\"col\":3}},{\"id\":\"XCCavzJm_A\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nueva Oportunidad\",\"col\":3}},{\"id\":\"sPBuhaBxGD\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CRM i-lanza\",\"col\":3}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "angela.laguna@i-lanza.com",
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Escritorio-angela.laguna@i-lanza.com",
+  "links": [],
+  "modified": "2026-01-19 18:25:59.032455",
+  "module": null,
+  "name": "Escritorio-angela.laguna@i-lanza.com",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 0,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 1.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Lista Oportunidades",
+    "link_to": "Lista Oportunidades",
+    "parent": "Escritorio-angela.laguna@i-lanza.com",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "CRM i-lanza",
+    "link_to": "i-lanza CRM",
+    "parent": "Escritorio-angela.laguna@i-lanza.com",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "New",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Nueva Oportunidad",
+    "link_to": "Opportunity",
+    "parent": "Escritorio-angela.laguna@i-lanza.com",
+    "parentfield": "shortcuts",
+    "parenttype": "Workspace",
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "title": "Escritorio"
+ },
+ {
+  "charts": [],
   "content": "[{\"id\":\"WRwf07soR4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">kkkk</span>\",\"col\":12}},{\"id\":\"7HJEuRFy33\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"GR Multi Data\",\"col\":12}}]",
   "custom_blocks": [
    {
@@ -1937,7 +2012,7 @@
   "is_hidden": 0,
   "label": "kkkk",
   "links": [],
-  "modified": "2026-01-22 12:51:57.367724",
+  "modified": "2026-01-28 19:59:42.913247",
   "module": null,
   "name": "kkkk",
   "number_cards": [],
@@ -1946,7 +2021,7 @@
   "quick_lists": [],
   "restrict_to_domain": null,
   "roles": [],
-  "sequence_id": 17.0,
+  "sequence_id": 18.0,
   "shortcuts": [],
   "title": "kkkk"
  },
@@ -2115,7 +2190,7 @@
     "type": "Link"
    }
   ],
-  "modified": "2026-01-22 12:51:57.342947",
+  "modified": "2026-01-28 19:59:42.886954",
   "module": "",
   "name": "Comercial y OT",
   "number_cards": [
@@ -2188,7 +2263,7 @@
     "role": "Sales User"
    }
   ],
-  "sequence_id": 16.0,
+  "sequence_id": 17.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -2301,7 +2376,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2026-01-22 12:51:57.321967",
+  "modified": "2026-01-28 19:59:42.865931",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -2310,7 +2385,7 @@
   "quick_lists": [],
   "restrict_to_domain": null,
   "roles": [],
-  "sequence_id": 15.0,
+  "sequence_id": 16.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -2346,80 +2421,5 @@
    }
   ],
   "title": "AIDUCT Pro"
- },
- {
-  "charts": [],
-  "content": "[{\"id\":\"nSRLdKW8jL\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Escritorio</span>\",\"col\":12}},{\"id\":\"5RaCfGE2_0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Lista Oportunidades\",\"col\":3}},{\"id\":\"XCCavzJm_A\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nueva Oportunidad\",\"col\":3}},{\"id\":\"sPBuhaBxGD\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CRM i-lanza\",\"col\":3}}]",
-  "custom_blocks": [],
-  "docstatus": 0,
-  "doctype": "Workspace",
-  "for_user": "angela.laguna@i-lanza.com",
-  "hide_custom": 0,
-  "icon": null,
-  "indicator_color": "green",
-  "is_hidden": 0,
-  "label": "Escritorio-angela.laguna@i-lanza.com",
-  "links": [],
-  "modified": "2026-01-19 18:25:59.032455",
-  "module": null,
-  "name": "Escritorio-angela.laguna@i-lanza.com",
-  "number_cards": [],
-  "parent_page": "",
-  "public": 0,
-  "quick_lists": [],
-  "restrict_to_domain": null,
-  "roles": [],
-  "sequence_id": 1.0,
-  "shortcuts": [
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Lista Oportunidades",
-    "link_to": "Lista Oportunidades",
-    "parent": "Escritorio-angela.laguna@i-lanza.com",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "Report",
-    "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "CRM i-lanza",
-    "link_to": "i-lanza CRM",
-    "parent": "Escritorio-angela.laguna@i-lanza.com",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "Report",
-    "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "New",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Nueva Oportunidad",
-    "link_to": "Opportunity",
-    "parent": "Escritorio-angela.laguna@i-lanza.com",
-    "parentfield": "shortcuts",
-    "parenttype": "Workspace",
-    "restrict_to_domain": null,
-    "stats_filter": "[]",
-    "type": "DocType",
-    "url": null
-   }
-  ],
-  "title": "Escritorio"
  }
 ]

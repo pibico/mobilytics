@@ -7954,5 +7954,18 @@
   "name": "r3be5v3ns4",
   "source_text": "Probability of quotation award",
   "translated_text": "Probabilidad de adjudicación"
+ },
+ {
+  "context": "Lead",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2026-02-16 14:32:12.234793",
+  "name": "u6sqimf8vk",
+  "source_text": "Job Title",
+  "translated_text": "Asunto"
  }
 ]

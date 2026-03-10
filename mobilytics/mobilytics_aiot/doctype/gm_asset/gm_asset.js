@@ -188,7 +188,7 @@ frappe.ui.form.on('GM Asset', {
     }
   },
   address: function(frm) {
-    if (frm.doc.address) {
+    if (frm.doc.address && !frm.doc.project) {
       // Call the server-side method to get related projects
       frappe.call({
         method: "mobilytics.gmao_settings.utils.get_first_related_project",

@@ -1,14 +1,5 @@
 [
  {
-  "abbreviation": "PD",
-  "description": null,
-  "docstatus": 0,
-  "doctype": "GM Maintenance Type",
-  "modified": "2024-02-16 12:01:08.238064",
-  "name": "Parte Diario",
-  "title": "Parte Diario"
- },
- {
   "abbreviation": "PC",
   "description": null,
   "docstatus": 0,
@@ -18,13 +9,13 @@
   "title": "Presupuesto Cerrado"
  },
  {
-  "abbreviation": "CO",
+  "abbreviation": "PD",
   "description": null,
   "docstatus": 0,
   "doctype": "GM Maintenance Type",
-  "modified": "2024-01-01 19:45:48.101974",
-  "name": "Correctivo",
-  "title": "Correctivo"
+  "modified": "2024-02-16 12:01:08.238064",
+  "name": "Parte Diario",
+  "title": "Parte Diario"
  },
  {
   "abbreviation": "PR",
@@ -34,5 +25,14 @@
   "modified": "2024-01-01 19:38:09.961135",
   "name": "Preventivo",
   "title": "Preventivo"
+ },
+ {
+  "abbreviation": "CO",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "GM Maintenance Type",
+  "modified": "2024-01-01 19:45:48.101974",
+  "name": "Correctivo",
+  "title": "Correctivo"
  }
 ]

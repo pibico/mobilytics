@@ -1941,21 +1941,6 @@
   "docstatus": 0,
   "doctype": "GM Asset Class",
   "equipment": null,
-  "modified": "2024-01-23 17:26:33.341220",
-  "name": "Climatizadores  de aire acondicionado de más de 70 kw",
-  "prefix": "CLIA7",
-  "prefix_counter": 25,
-  "serial": "CLIA70",
-  "system": "HVAC",
-  "title": "Climatizadores  de aire acondicionado de más de 70 kw"
- },
- {
-  "asset_family": null,
-  "digits": 6,
-  "disable": 0,
-  "docstatus": 0,
-  "doctype": "GM Asset Class",
-  "equipment": null,
   "modified": "2025-08-29 10:51:20.421956",
   "name": "Enfriadora Unidad Exterior de menos de 70",
   "prefix": "ENFE7",
@@ -2038,6 +2023,21 @@
   "serial": "ENFA70",
   "system": "HVAC",
   "title": "Enfriadora Unidad Exterior de más de 70kW"
+ },
+ {
+  "asset_family": null,
+  "digits": 6,
+  "disable": 0,
+  "docstatus": 0,
+  "doctype": "GM Asset Class",
+  "equipment": null,
+  "modified": "2024-01-23 17:26:33.341220",
+  "name": "Climatizadores  de aire acondicionado de más de 70 kw",
+  "prefix": "CLIA7",
+  "prefix_counter": 25,
+  "serial": "CLIA70",
+  "system": "HVAC",
+  "title": "Climatizadores  de aire acondicionado de más de 70 kw"
  },
  {
   "asset_family": null,

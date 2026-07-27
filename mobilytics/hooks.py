@@ -209,13 +209,13 @@ fixtures = [
   {
     "dt": "Workspace",
     "filters": {
-      "module": ["in", ["Mobilytics AIoT", "GMAO Settings", ""]]
+      "module": ["in", ["Mobilytics AIoT", "GMAO Settings"]]
     }
   },
   {
     "dt": "Print Format",
     "filters": {
-      "module": ["in", ["Mobilytics AIoT", "GMAO Settings", ""]]
+      "module": ["in", ["Mobilytics AIoT", "GMAO Settings"]]
     }
   },
   {
@@ -230,15 +230,8 @@ fixtures = [
     "dt": "Client Script",
     "filters": {"name": ["like", "gm_%"]}
   },
-  {
-    "dt": "DocType",
-    "filters": {"name": ["in", ["Address", "Stock", "UOM", "Timesheet", "Shift Assignment", "Activity Cost"] ]}
-  },
-  "UOM",
-  "Warehouse",
-  "Item Group",
-  "Translation",
-  "Item",
+  # Removed: DocType (Address, Stock, UOM, etc.) - core ERPNext doctypes, not app fixtures
+  # Removed: UOM, Warehouse, Item Group, Translation, Item - unfiltered site-wide data
   {
     "dt": "Role",
     "filters": {

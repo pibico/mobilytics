@@ -216,6 +216,7 @@
    "options": "\nOpen\nCancelled\nAssigned\nIn Progress\nNot Billable\nFinished"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "delivery_note",
    "fieldtype": "Link",
    "label": "Delivery Note",
@@ -382,7 +383,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-02-27 11:07:43.444488",
+ "modified": "2026-04-06 17:02:39.924636",
  "modified_by": "Administrator",
  "module": "Mobilytics AIoT",
  "name": "GM Work Order",

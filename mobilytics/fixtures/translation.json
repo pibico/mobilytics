@@ -1,5 +1,57 @@
 [
  {
+  "context": "Payment Schedule",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-10-30 08:31:58.400261",
+  "name": "tj2g7ipjs8",
+  "source_text": "Description",
+  "translated_text": "Hito"
+ },
+ {
+  "context": "Quotation",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-12-17 19:20:14.264434",
+  "name": "r2teh51nfe",
+  "source_text": "Estimated Award Date",
+  "translated_text": "Fecha Estimada de Adjudicación"
+ },
+ {
+  "context": "Quotation",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2025-12-17 19:20:59.081365",
+  "name": "r3be5v3ns4",
+  "source_text": "Probability of quotation award",
+  "translated_text": "Probabilidad de adjudicación"
+ },
+ {
+  "context": "Lead",
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "es",
+  "modified": "2026-02-16 14:32:12.234793",
+  "name": "u6sqimf8vk",
+  "source_text": "Job Title",
+  "translated_text": "Asunto"
+ },
+ {
   "context": null,
   "contributed": 0,
   "contribution_docname": null,
@@ -7915,57 +7967,5 @@
   "name": "64igk9i4bm",
   "source_text": "Required By",
   "translated_text": "Fecha entrega solicitada"
- },
- {
-  "context": "Payment Schedule",
-  "contributed": 0,
-  "contribution_docname": null,
-  "contribution_status": "",
-  "docstatus": 0,
-  "doctype": "Translation",
-  "language": "es",
-  "modified": "2025-10-30 08:31:58.400261",
-  "name": "tj2g7ipjs8",
-  "source_text": "Description",
-  "translated_text": "Hito"
- },
- {
-  "context": "Quotation",
-  "contributed": 0,
-  "contribution_docname": null,
-  "contribution_status": "",
-  "docstatus": 0,
-  "doctype": "Translation",
-  "language": "es",
-  "modified": "2025-12-17 19:20:14.264434",
-  "name": "r2teh51nfe",
-  "source_text": "Estimated Award Date",
-  "translated_text": "Fecha Estimada de Adjudicación"
- },
- {
-  "context": "Quotation",
-  "contributed": 0,
-  "contribution_docname": null,
-  "contribution_status": "",
-  "docstatus": 0,
-  "doctype": "Translation",
-  "language": "es",
-  "modified": "2025-12-17 19:20:59.081365",
-  "name": "r3be5v3ns4",
-  "source_text": "Probability of quotation award",
-  "translated_text": "Probabilidad de adjudicación"
- },
- {
-  "context": "Lead",
-  "contributed": 0,
-  "contribution_docname": null,
-  "contribution_status": "",
-  "docstatus": 0,
-  "doctype": "Translation",
-  "language": "es",
-  "modified": "2026-02-16 14:32:12.234793",
-  "name": "u6sqimf8vk",
-  "source_text": "Job Title",
-  "translated_text": "Asunto"
  }
 ]

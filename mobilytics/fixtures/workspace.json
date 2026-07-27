@@ -2012,7 +2012,7 @@
   "is_hidden": 0,
   "label": "kkkk",
   "links": [],
-  "modified": "2026-01-28 19:59:42.913247",
+  "modified": "2025-07-03 18:40:43.766259",
   "module": null,
   "name": "kkkk",
   "number_cards": [],
@@ -2021,7 +2021,7 @@
   "quick_lists": [],
   "restrict_to_domain": null,
   "roles": [],
-  "sequence_id": 18.0,
+  "sequence_id": 4.0,
   "shortcuts": [],
   "title": "kkkk"
  },
@@ -2111,7 +2111,7 @@
     "icon": null,
     "is_query_report": 0,
     "label": "Listas Principales",
-    "link_count": 4,
+    "link_count": 3,
     "link_to": null,
     "link_type": "DocType",
     "onboard": 0,
@@ -2171,26 +2171,9 @@
     "parentfield": "links",
     "parenttype": "Workspace",
     "type": "Link"
-   },
-   {
-    "dependencies": null,
-    "description": null,
-    "hidden": 0,
-    "icon": null,
-    "is_query_report": 0,
-    "label": "Oportunidades",
-    "link_count": 0,
-    "link_to": "Opportunity",
-    "link_type": "DocType",
-    "onboard": 0,
-    "only_for": null,
-    "parent": "Comercial y OT",
-    "parentfield": "links",
-    "parenttype": "Workspace",
-    "type": "Link"
    }
   ],
-  "modified": "2026-01-28 19:59:42.886954",
+  "modified": "2025-07-03 18:40:43.742461",
   "module": "",
   "name": "Comercial y OT",
   "number_cards": [
@@ -2263,7 +2246,7 @@
     "role": "Sales User"
    }
   ],
-  "sequence_id": 17.0,
+  "sequence_id": 3.0,
   "shortcuts": [
    {
     "color": "Grey",
@@ -2376,7 +2359,7 @@
   "is_hidden": 1,
   "label": "AIDUCT Pro",
   "links": [],
-  "modified": "2026-01-28 19:59:42.865931",
+  "modified": "2025-07-03 18:40:43.721935",
   "module": "",
   "name": "AIDUCT Pro",
   "number_cards": [],
@@ -2385,7 +2368,7 @@
   "quick_lists": [],
   "restrict_to_domain": null,
   "roles": [],
-  "sequence_id": 16.0,
+  "sequence_id": 2.0,
   "shortcuts": [
    {
     "color": "Grey",

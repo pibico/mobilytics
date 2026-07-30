@@ -223,10 +223,6 @@ fixtures = [
     "filters": {"name": ["like", "GM%"]}
   },
   {
-    "dt": "Server Script",
-    "filters": {"name": ["like", "gm_%"]}
-  },
-  {
     "dt": "Client Script",
     "filters": {"name": ["like", "gm_%"]}
   },
